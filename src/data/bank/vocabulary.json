@@ -8750,5 +8750,405 @@
     ],
     "correctIndex": 2,
     "explanation": "Omni (all) plus sci (know) gives omniscient, meaning knowing everything."
+  },
+  {
+    "id": "voc-n75",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'arrive'?",
+    "options": [
+      "Reach",
+      "Come",
+      "Leave",
+      "Appear"
+    ],
+    "correctIndex": 2,
+    "explanation": "To arrive is to get to a place, and to leave is to go away from it, so they are opposites."
+  },
+  {
+    "id": "voc-n76",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'polite'?",
+    "options": [
+      "Rude",
+      "Kind",
+      "Quiet",
+      "Shy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Polite means having good manners. Rude means having bad manners, so it is the opposite."
+  },
+  {
+    "id": "voc-n77",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'shallow'?",
+    "options": [
+      "Narrow",
+      "Deep",
+      "Flat",
+      "Wide"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shallow water does not go down far, and deep water goes down a long way."
+  },
+  {
+    "id": "voc-n78",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'accept'?",
+    "options": [
+      "Take",
+      "Agree",
+      "Receive",
+      "Refuse"
+    ],
+    "correctIndex": 3,
+    "explanation": "To accept is to say yes and take something, and to refuse is to say no, so they are opposites."
+  },
+  {
+    "id": "voc-n79",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'always'?",
+    "options": [
+      "Often",
+      "Never",
+      "Sometimes",
+      "Usually"
+    ],
+    "correctIndex": 1,
+    "explanation": "Always means every time. Never means not at any time, so it is the opposite."
+  },
+  {
+    "id": "voc-n80",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'cheap'?",
+    "options": [
+      "Small",
+      "Slow",
+      "Expensive",
+      "Heavy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cheap means costing little money. Expensive means costing a lot, so it is the opposite."
+  },
+  {
+    "id": "voc-n81",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'borrow'?",
+    "options": [
+      "Take",
+      "Keep",
+      "Find",
+      "Lend"
+    ],
+    "correctIndex": 3,
+    "explanation": "When you borrow, you take something for a while. When you lend, you give it to someone for a while, so the words are opposites."
+  },
+  {
+    "id": "voc-n82",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'increase'?",
+    "options": [
+      "Decrease",
+      "Grow",
+      "Gather",
+      "Rise"
+    ],
+    "correctIndex": 0,
+    "explanation": "To increase is to get bigger or more, and to decrease is to get smaller or less."
+  },
+  {
+    "id": "voc-n83",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'lazy'?",
+    "options": [
+      "Sleepy",
+      "Hardworking",
+      "Slow",
+      "Tired"
+    ],
+    "correctIndex": 1,
+    "explanation": "A lazy person does not like to work. A hardworking person works with a lot of effort, so the words are opposites."
+  },
+  {
+    "id": "voc-n84",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'ceiling'?",
+    "options": [
+      "Wall",
+      "Door",
+      "Floor",
+      "Window"
+    ],
+    "correctIndex": 2,
+    "explanation": "The ceiling is the top surface of a room and the floor is the bottom surface, so they are opposites."
+  },
+  {
+    "id": "voc-n85",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'ancient'?",
+    "options": [
+      "Old",
+      "Dusty",
+      "Broken",
+      "Modern"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ancient means from a very long time ago. Modern means of the present time, so it is the opposite."
+  },
+  {
+    "id": "voc-n86",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'gift'?",
+    "options": [
+      "Present",
+      "Prize",
+      "Card",
+      "Toy"
+    ],
+    "correctIndex": 0,
+    "explanation": "A gift and a present both mean something given to a person."
+  },
+  {
+    "id": "voc-n87",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'end'?",
+    "options": [
+      "Start",
+      "Finish",
+      "Middle",
+      "Pause"
+    ],
+    "correctIndex": 1,
+    "explanation": "End and finish both mean to come to a stop or to be done."
+  },
+  {
+    "id": "voc-n88",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'trip'?",
+    "options": [
+      "Home",
+      "Rest",
+      "Map",
+      "Journey"
+    ],
+    "correctIndex": 3,
+    "explanation": "A trip and a journey both mean travel from one place to another."
+  },
+  {
+    "id": "voc-n89",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'tidy'?",
+    "options": [
+      "Neat",
+      "Loud",
+      "Crowded",
+      "Dusty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tidy and neat both describe things that are in good order."
+  },
+  {
+    "id": "voc-n90",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'build'?",
+    "options": [
+      "Break",
+      "Construct",
+      "Paint",
+      "Clean"
+    ],
+    "correctIndex": 1,
+    "explanation": "To build and to construct both mean to make something by putting parts together."
+  },
+  {
+    "id": "voc-n91",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'grab'?",
+    "options": [
+      "Drop",
+      "Toss",
+      "Hide",
+      "Snatch"
+    ],
+    "correctIndex": 3,
+    "explanation": "Grab and snatch both mean to take hold of something quickly."
+  },
+  {
+    "id": "voc-n92",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'gather'?",
+    "options": [
+      "Collect",
+      "Scatter",
+      "Spend",
+      "Hide"
+    ],
+    "correctIndex": 0,
+    "explanation": "To gather things and to collect them both mean to bring them together."
+  },
+  {
+    "id": "voc-n93",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'pal'?",
+    "options": [
+      "Enemy",
+      "Teacher",
+      "Friend",
+      "Stranger"
+    ],
+    "correctIndex": 2,
+    "explanation": "A pal is another word for a friend."
+  },
+  {
+    "id": "voc-n94",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'rest'?",
+    "options": [
+      "Run",
+      "Work",
+      "Climb",
+      "Relax"
+    ],
+    "correctIndex": 3,
+    "explanation": "To rest and to relax both mean to stop working and take it easy."
+  },
+  {
+    "id": "voc-n95",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'reply'?",
+    "options": [
+      "Answer",
+      "Ask",
+      "Wonder",
+      "Forget"
+    ],
+    "correctIndex": 0,
+    "explanation": "To reply and to answer both mean to say something back to a person."
+  },
+  {
+    "id": "voc-n96",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'silly'?",
+    "options": [
+      "Sad",
+      "Foolish",
+      "Careful",
+      "Angry"
+    ],
+    "correctIndex": 1,
+    "explanation": "Silly and foolish both describe acting in a way that is not sensible."
+  },
+  {
+    "id": "voc-n97",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'ruin'?",
+    "options": [
+      "Fix",
+      "Build",
+      "Destroy",
+      "Save"
+    ],
+    "correctIndex": 2,
+    "explanation": "To ruin something and to destroy it both mean to damage it so badly that it is spoiled."
+  },
+  {
+    "id": "voc-n98",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'calm'?",
+    "options": [
+      "Loud",
+      "Busy",
+      "Angry",
+      "Peaceful"
+    ],
+    "correctIndex": 3,
+    "explanation": "Calm and peaceful both describe being quiet and relaxed."
+  },
+  {
+    "id": "voc-n99",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'enjoy'?",
+    "options": [
+      "Fear",
+      "Forget",
+      "Like",
+      "Avoid"
+    ],
+    "correctIndex": 2,
+    "explanation": "To enjoy something and to like it both mean it gives you pleasure."
   }
 ]
