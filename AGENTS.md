@@ -71,7 +71,9 @@ Notes: the build emits one ~2.2 MB chunk and a Vite size warning plus a Babel "d
 ├── wrangler.toml                                 # Worker "quizzy": serves ./dist, SPA fallback
 ├── index.html  vite.config.ts (also Vitest config)  eslint.config.js  tsconfig*.json
 ├── package.json  package-lock.json               # wrangler + test libs are pinned devDependencies
-├── public/vite.svg  public/_headers              # favicon / security headers and cache rules (served by the Worker)
+├── public/                                       # served as-is: _headers (security + cache rules), favicon.ico, icon-192/512.png,
+│                                                 #   apple-touch-icon.png, site.webmanifest
+├── design/icon-source.webp                       # full-size source art for the icons (not deployed)
 └── src/
     ├── main.tsx  App.tsx                         # entry + route table
     ├── subjects.ts  safeDecode.ts                # subject display names / safe URL decoding
@@ -146,7 +148,7 @@ A required check name must match the CI job `name:` exactly; if you rename a job
 
 ## 6. Testing
 
-`npm test` runs everything (Vitest, jsdom). CI runs it on every PR. Current suite (47 tests):
+`npm test` runs everything (Vitest, jsdom). CI runs it on every PR. Current suite (50 tests):
 
 | File | Covers |
 |---|---|
@@ -156,6 +158,7 @@ A required check name must match the CI job `name:` exactly; if you rename a job
 | `src/pages/QuizFlow.test.tsx` | whole quiz -> feedback -> saved attempt -> results; single-answer rule; empty topic; unknown result id |
 | `src/pages/AppRoutes.test.tsx` | home subject -> level -> topic flow; disclaimer and privacy footer links, pages and routes; Progress and History subject names |
 | `src/privacy.test.ts` | guards the promises in `PRIVACY.md`: no cookies, beacons, network calls or tracking vendors in app code, nothing external in `index.html`, same-origin-only security policy |
+| `src/site.test.ts` | every icon and file linked from `index.html` and the web app manifest exists in `public/` |
 | `src/legal.test.ts` | every package that ships to visitors has a permissive license; `LICENSE`, the data notice and the legal texts exist |
 
 Conventions: tests sit next to the code (`*.test.ts(x)`); import from `vitest` explicitly (no globals); `localStorage`

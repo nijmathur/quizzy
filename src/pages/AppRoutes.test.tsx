@@ -38,6 +38,13 @@ describe('disclaimer', () => {
     expect(screen.getByText(/Not affiliated|not affiliated/i)).toBeInTheDocument();
   });
 
+  it('shows the app logo in the navigation as a decorative image', () => {
+    const { container } = render(<MemoryRouter><Layout><div>content</div></Layout></MemoryRouter>);
+    const logo = container.querySelector('nav img');
+    expect(logo).toHaveAttribute('src', '/icon-192.png');
+    expect(logo).toHaveAttribute('alt', '');
+  });
+
   it('footer also links to the privacy notice', () => {
     render(<MemoryRouter><Layout><div>content</div></Layout></MemoryRouter>);
     expect(screen.getByRole('link', { name: 'Privacy notice' })).toHaveAttribute('href', '/privacy');
