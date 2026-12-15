@@ -88,7 +88,8 @@ src/
   data/                    the question bank (large generated files) and its integrity tests
   types/                   shared TypeScript types
   test/setup.ts            Vitest setup
-public/_headers            security headers and caching rules
+public/                    security headers and caching rules, icons, web app manifest
+design/                    source art for the icons (not deployed)
 .github/                   CI workflow, code owners, issue and pull request templates
 docs/                      SRS.md, Arch.md, runbook.md
 ```
