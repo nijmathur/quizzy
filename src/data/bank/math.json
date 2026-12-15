@@ -4,7 +4,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Numbers & Counting",
+    "topic": "Addition",
     "question": "What is 47 + 36?",
     "options": [
       "73",
@@ -20,7 +20,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Numbers & Counting",
+    "topic": "Place Value",
     "question": "What is the value of the digit 5 in the number 352?",
     "options": [
       "5",
@@ -36,7 +36,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Numbers & Counting",
+    "topic": "Skip Counting",
     "question": "Which number comes next in the sequence: 5, 10, 15, 20, ___?",
     "options": [
       "22",
@@ -52,7 +52,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Numbers & Counting",
+    "topic": "Multiplication",
     "question": "What is 8 × 7?",
     "options": [
       "54",
@@ -68,7 +68,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Numbers & Counting",
+    "topic": "Subtraction",
     "question": "Sam has 15 apples. He gives away 6. How many does he have left?",
     "options": [
       "21",
@@ -84,7 +84,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Fractions (Basic)",
+    "topic": "Fractions",
     "question": "A pizza is cut into 4 equal slices. You eat 1 slice. What fraction did you eat?",
     "options": [
       "1/2",
@@ -100,7 +100,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Fractions (Basic)",
+    "topic": "Fractions",
     "question": "Which fraction is larger: 1/2 or 1/4?",
     "options": [
       "1/4",
@@ -116,7 +116,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Fractions (Basic)",
+    "topic": "Fractions",
     "question": "What is 1/2 + 1/2?",
     "options": [
       "1/4",
@@ -132,7 +132,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Geometry (Basic)",
+    "topic": "Geometry",
     "question": "How many sides does a triangle have?",
     "options": [
       "2",
@@ -148,7 +148,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Geometry (Basic)",
+    "topic": "Geometry",
     "question": "What is the area of a rectangle that is 4 units long and 3 units wide?",
     "options": [
       "7 square units",
@@ -164,7 +164,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Time & Measurement",
+    "topic": "Measurement – Time",
     "question": "How many minutes are in one hour?",
     "options": [
       "30",
@@ -180,7 +180,7 @@
     "subject": "math",
     "level": "MB1",
     "gradeRange": "Grades K-3",
-    "topic": "Time & Measurement",
+    "topic": "Measurement – Time",
     "question": "If a pencil is 15 centimeters long and a pen is 12 centimeters long, how much longer is the pencil?",
     "options": [
       "2 cm",
@@ -196,7 +196,7 @@
     "subject": "math",
     "level": "MB2",
     "gradeRange": "Grades 4-5",
-    "topic": "Fractions & Decimals",
+    "topic": "Fractions",
     "question": "What is 3/4 + 1/4?",
     "options": [
       "4/8",
@@ -212,7 +212,7 @@
     "subject": "math",
     "level": "MB2",
     "gradeRange": "Grades 4-5",
-    "topic": "Fractions & Decimals",
+    "topic": "Fractions",
     "question": "What is 0.75 as a fraction in simplest form?",
     "options": [
       "75/10",
@@ -228,7 +228,7 @@
     "subject": "math",
     "level": "MB2",
     "gradeRange": "Grades 4-5",
-    "topic": "Fractions & Decimals",
+    "topic": "Fractions",
     "question": "What is 2.5 × 4?",
     "options": [
       "8",
@@ -244,7 +244,7 @@
     "subject": "math",
     "level": "MB2",
     "gradeRange": "Grades 4-5",
-    "topic": "Fractions & Decimals",
+    "topic": "Fractions",
     "question": "Order these from least to greatest: 0.3, 1/4, 0.35",
     "options": [
       "0.3, 0.35, 1/4",
@@ -322,9 +322,9 @@
   {
     "id": "m2-alg-1",
     "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Algebra & Equations",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
     "question": "Solve for x: x + 7 = 15",
     "options": [
       "x = 6",
@@ -338,9 +338,9 @@
   {
     "id": "m2-alg-2",
     "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Algebra & Equations",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
     "question": "Solve for y: 3y = 24",
     "options": [
       "y = 6",
@@ -356,7 +356,7 @@
     "subject": "math",
     "level": "MB2",
     "gradeRange": "Grades 4-5",
-    "topic": "Algebra & Equations",
+    "topic": "Order of Operations",
     "question": "What is the value of 3² (3 squared)?",
     "options": [
       "6",
@@ -372,7 +372,7 @@
     "subject": "math",
     "level": "MB2",
     "gradeRange": "Grades 4-5",
-    "topic": "Geometry",
+    "topic": "Triangles",
     "question": "In a right triangle with legs of 3 and 4, what is the length of the hypotenuse?",
     "options": [
       "5",
@@ -388,7 +388,7 @@
     "subject": "math",
     "level": "MB2",
     "gradeRange": "Grades 4-5",
-    "topic": "Geometry",
+    "topic": "Area and Perimeter",
     "question": "What is the area of a square with side length 6 cm?",
     "options": [
       "12 cm²",
@@ -402,9 +402,9 @@
   {
     "id": "m2-set-1",
     "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Sets & Logic",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Probability",
     "question": "Set A = {1, 2, 3} and Set B = {2, 3, 4}. What is A ∩ B (A intersection B)?",
     "options": [
       "{1, 2, 3, 4}",
@@ -418,8 +418,8 @@
   {
     "id": "m2-prob-1",
     "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
     "topic": "Probability",
     "question": "A bag has 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?",
     "options": [
@@ -436,7 +436,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Ratios & Proportions",
+    "topic": "Ratios – Advanced",
     "question": "If the ratio of boys to girls in a class is 3:5 and there are 24 boys, how many girls are there?",
     "options": [
       "30",
@@ -452,7 +452,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Ratios & Proportions",
+    "topic": "Ratios – Advanced",
     "question": "What is 15% expressed as a simplified fraction?",
     "options": [
       "15/100",
@@ -468,7 +468,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Squares & Square Roots",
+    "topic": "Square Roots",
     "question": "What is √144?",
     "options": [
       "11",
@@ -484,7 +484,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Squares & Square Roots",
+    "topic": "Square Roots",
     "question": "Which of the following is an irrational number?",
     "options": [
       "√4",
@@ -564,7 +564,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Geometry (Advanced)",
+    "topic": "Volume",
     "question": "What is the volume of a cylinder with radius 3 and height 5? (Use π ≈ 3.14)",
     "options": [
       "47.1",
@@ -580,7 +580,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Geometry (Advanced)",
+    "topic": "Pythagorean Theorem",
     "question": "In a right triangle, sin(θ) is defined as:",
     "options": [
       "Adjacent / Hypotenuse",
@@ -596,7 +596,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Geometry (Advanced)",
+    "topic": "Geometry – Surface Area",
     "question": "What is the surface area of a cube with side length 4 cm?",
     "options": [
       "16 cm²",
@@ -644,7 +644,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Probability & Combinations",
+    "topic": "Permutations",
     "question": "How many ways can you arrange 3 different books on a shelf?",
     "options": [
       "3",
@@ -660,7 +660,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Probability & Combinations",
+    "topic": "Probability",
     "question": "If you flip a fair coin twice, what is the probability of getting two heads?",
     "options": [
       "1/4",
@@ -676,7 +676,7 @@
     "subject": "math",
     "level": "MB3",
     "gradeRange": "Grades 6-8",
-    "topic": "Logic & Sets",
+    "topic": "Probability",
     "question": "In a Venn diagram, the area where two circles overlap represents:",
     "options": [
       "The union of two sets",

@@ -95,7 +95,7 @@ with a dynamic import, so Vite builds each subject as its own file and the brows
 | `brainBee.json` (neuroscience) | 20 | ~3 KB |
 | `computerScience.json` | 20 | ~3 KB |
 
-Total **5,782** questions; 7 subjects, 14 subject/level pairs, ~190 topics (1-108 questions per topic, median 5). The app itself is
+Total **5,782** questions; 7 subjects, 14 subject/level pairs, 119 topics listed in `src/data/topics.ts` (1-108 questions per topic). The app itself is
 ~276 KB (~87 KB gzip) without any questions.
 
 ### 4.2 Integrity

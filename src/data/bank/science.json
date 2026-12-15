@@ -244,7 +244,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Habitats",
+    "topic": "Ecosystems",
     "question": "Which habitat is known for its very hot, dry conditions and receives less than 10 inches of rain per year?",
     "options": [
       "Wetlands",
@@ -260,7 +260,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Habitats",
+    "topic": "Ecosystems",
     "question": "What type of habitat is found in cold polar regions and is covered mostly with ice and snow?",
     "options": [
       "Desert",
@@ -276,7 +276,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Habitats",
+    "topic": "Ecosystems",
     "question": "A coral reef is found in which type of environment?",
     "options": [
       "Fresh water rivers",
@@ -292,7 +292,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Habitats",
+    "topic": "Ecosystems",
     "question": "Wetlands are habitats that:",
     "options": [
       "Are extremely dry year-round",
@@ -308,7 +308,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Habitats",
+    "topic": "Ecosystems",
     "question": "Why might an animal's habitat change?",
     "options": [
       "Because the animal grows larger",
@@ -404,7 +404,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Geology",
+    "topic": "Rocks & Earth",
     "question": "Earth has seasons because:",
     "options": [
       "The Earth moves closer to and farther from the Sun throughout the year",
@@ -420,7 +420,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Geology",
+    "topic": "Rocks & Earth",
     "question": "Which type of rock is formed when molten lava cools and hardens?",
     "options": [
       "Sedimentary",
@@ -436,7 +436,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Geology",
+    "topic": "Rocks & Earth",
     "question": "The \"3 Rs\" of conservation stand for:",
     "options": [
       "Read, Recite, Repeat",
@@ -452,7 +452,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Geology",
+    "topic": "Rocks & Earth",
     "question": "What is erosion?",
     "options": [
       "The building up of mountains",
@@ -468,7 +468,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Geology",
+    "topic": "Rocks & Earth",
     "question": "What is a peninsula?",
     "options": [
       "A body of land completely surrounded by water",
@@ -724,7 +724,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Force & Motion",
+    "topic": "Forces & Motion",
     "question": "What is gravity?",
     "options": [
       "A force that pushes objects away from Earth",
@@ -740,7 +740,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Force & Motion",
+    "topic": "Forces & Motion",
     "question": "A ramp used to move objects up or down is which type of simple machine?",
     "options": [
       "Pulley",
@@ -756,7 +756,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Force & Motion",
+    "topic": "Forces & Motion",
     "question": "A seesaw is an example of which simple machine?",
     "options": [
       "Pulley",
@@ -772,7 +772,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Force & Motion",
+    "topic": "Forces & Motion",
     "question": "Which simple machine uses a rope and a wheel to lift objects?",
     "options": [
       "Wedge",
@@ -788,7 +788,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Force & Motion",
+    "topic": "Forces & Motion",
     "question": "What is the position of an object?",
     "options": [
       "How fast the object is moving",
@@ -804,7 +804,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Energy",
+    "topic": "Energy, Light and Sound",
     "question": "A ball sitting at the top of a hill has what type of energy?",
     "options": [
       "Kinetic energy",
@@ -820,7 +820,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Energy",
+    "topic": "Energy, Light and Sound",
     "question": "What does a conductor allow?",
     "options": [
       "It blocks electricity from flowing",
@@ -836,7 +836,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Energy",
+    "topic": "Energy, Light and Sound",
     "question": "Sound travels as:",
     "options": [
       "Light waves",
@@ -852,7 +852,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Energy",
+    "topic": "Energy, Light and Sound",
     "question": "What happens when light passes through a prism?",
     "options": [
       "It becomes brighter",
@@ -868,7 +868,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Energy",
+    "topic": "Energy, Light and Sound",
     "question": "North and south poles of two magnets will:",
     "options": [
       "Repel each other",
@@ -964,7 +964,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Living Things",
+    "topic": "Animals",
     "question": "Which of the following is NOT a basic need of all living things?",
     "options": [
       "Water",
@@ -980,7 +980,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Living Things",
+    "topic": "Plants",
     "question": "A plant life cycle begins with:",
     "options": [
       "A flower",
@@ -996,7 +996,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Living Things",
+    "topic": "Animals",
     "question": "How do young offspring of most mammals come into the world?",
     "options": [
       "They hatch from eggs",
@@ -1012,7 +1012,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Living Things",
+    "topic": "Animals",
     "question": "The life cycle stage where a caterpillar transforms into a butterfly is called:",
     "options": [
       "Germination",
@@ -1028,7 +1028,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Living Things",
+    "topic": "Animals",
     "question": "Animals can be classified by:",
     "options": [
       "Their color only",
@@ -1044,7 +1044,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Changes in Ecosystems",
+    "topic": "Ecosystems",
     "question": "When humans cut down forests to build homes, it is called:",
     "options": [
       "Erosion",
@@ -1060,7 +1060,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Changes in Ecosystems",
+    "topic": "Ecosystems",
     "question": "Trilobites are an example of:",
     "options": [
       "An endangered living animal",
@@ -1076,7 +1076,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Changes in Ecosystems",
+    "topic": "Ecosystems",
     "question": "What is a fossil?",
     "options": [
       "A living animal found in a museum",
@@ -1092,7 +1092,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Changes in Ecosystems",
+    "topic": "Ecosystems",
     "question": "Pollution of a river can affect the ecosystem by:",
     "options": [
       "Making the river flow faster",
@@ -1108,7 +1108,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Changes in Ecosystems",
+    "topic": "Ecosystems",
     "question": "What is a scientist who studies fossils called?",
     "options": [
       "Meteorologist",
@@ -1124,7 +1124,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Cells",
+    "topic": "Cell Biology",
     "question": "Which organelle is called the \"powerhouse of the cell\" because it produces energy?",
     "options": [
       "Nucleus",
@@ -1140,7 +1140,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Cells",
+    "topic": "Cell Biology",
     "question": "Which structure is found in plant cells but NOT in animal cells?",
     "options": [
       "Nucleus",
@@ -1156,7 +1156,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Cells",
+    "topic": "Cell Biology",
     "question": "The correct order from smallest to largest level of organization in living things is:",
     "options": [
       "Organ → Tissue → Cell → Organ system",
@@ -1172,7 +1172,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Cells",
+    "topic": "Cell Biology",
     "question": "What is the function of the cell membrane?",
     "options": [
       "To produce energy for the cell",
@@ -1188,7 +1188,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Cells",
+    "topic": "Cell Biology",
     "question": "Which organelle contains the DNA of a cell?",
     "options": [
       "Ribosome",
@@ -1284,7 +1284,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Plants (ISC)",
+    "topic": "Classification",
     "question": "Vascular plants differ from non-vascular plants because they have:",
     "options": [
       "No roots",
@@ -1300,7 +1300,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Plants (ISC)",
+    "topic": "Photosynthesis",
     "question": "What is transpiration in plants?",
     "options": [
       "The absorption of water by roots",
@@ -1316,7 +1316,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Plants (ISC)",
+    "topic": "Classification",
     "question": "Gymnosperms and angiosperms are both seed plants. What is the key difference?",
     "options": [
       "Gymnosperms have flowers; angiosperms do not",
@@ -1332,7 +1332,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Plants (ISC)",
+    "topic": "Classification",
     "question": "Which type of plant reproduces using spores and does NOT produce seeds?",
     "options": [
       "Rose",
@@ -1348,7 +1348,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Plants (ISC)",
+    "topic": "Classification",
     "question": "Vegetative propagation is a type of asexual reproduction. Which of the following is an example?",
     "options": [
       "A bee pollinating a flower",
@@ -1364,7 +1364,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Animals (ISC)",
+    "topic": "Classification",
     "question": "Which group of invertebrates has a hard exoskeleton and jointed legs?",
     "options": [
       "Mollusks",
@@ -1380,7 +1380,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Animals (ISC)",
+    "topic": "Classification",
     "question": "Starfish (sea stars) belong to which invertebrate group?",
     "options": [
       "Mollusks",
@@ -1396,7 +1396,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Animals (ISC)",
+    "topic": "Classification",
     "question": "Which of the following is a cold-blooded vertebrate?",
     "options": [
       "Dog",
@@ -1412,7 +1412,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Animals (ISC)",
+    "topic": "Classification",
     "question": "Jellyfish and sea anemones belong to which invertebrate group?",
     "options": [
       "Echinoderms",
@@ -1428,7 +1428,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Animals (ISC)",
+    "topic": "Classification",
     "question": "What are warm-blooded animals also called?",
     "options": [
       "Ectotherms",
@@ -1444,7 +1444,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Life Processes (ISC)",
+    "topic": "Human Body",
     "question": "In the circulatory system, which blood vessel carries oxygen-rich blood AWAY from the heart?",
     "options": [
       "Veins",
@@ -1460,7 +1460,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Life Processes (ISC)",
+    "topic": "Cell Biology",
     "question": "A dominant trait is best described as:",
     "options": [
       "A trait that only appears in females",
@@ -1476,7 +1476,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Life Processes (ISC)",
+    "topic": "Classification",
     "question": "Complete metamorphosis in butterflies goes through which stages in order?",
     "options": [
       "Egg → Larva → Pupa → Adult",
@@ -1492,7 +1492,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Life Processes (ISC)",
+    "topic": "Photosynthesis",
     "question": "What is a plant tropism?",
     "options": [
       "The process by which plants make seeds",
@@ -1508,7 +1508,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Life Processes (ISC)",
+    "topic": "Human Body",
     "question": "Which organ is the main site of gas exchange (oxygen in, carbon dioxide out) in the human body?",
     "options": [
       "Heart",
@@ -1524,7 +1524,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Ecosystems (ISC)",
+    "topic": "Ecosystems",
     "question": "Which of the following is an ABIOTIC factor in an ecosystem?",
     "options": [
       "Grass",
@@ -1540,7 +1540,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Ecosystems (ISC)",
+    "topic": "Ecosystems",
     "question": "A relationship where both organisms benefit is called:",
     "options": [
       "Parasitism",
@@ -1556,7 +1556,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Ecosystems (ISC)",
+    "topic": "Ecosystems",
     "question": "Which of the Earth's major biomes is characterized by the HIGHEST biodiversity and receives the most rainfall?",
     "options": [
       "Desert",
@@ -1572,7 +1572,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Ecosystems (ISC)",
+    "topic": "Ecosystems",
     "question": "In parasitism, what happens to the host?",
     "options": [
       "The host benefits while the parasite is unaffected",
@@ -1588,7 +1588,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Ecosystems (ISC)",
+    "topic": "Ecosystems",
     "question": "Primary succession occurs when:",
     "options": [
       "An existing ecosystem is disturbed by fire and recovers",
@@ -1604,7 +1604,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Geology (ISC)",
+    "topic": "Rocks and Minerals",
     "question": "The theory of plate tectonics states that:",
     "options": [
       "Earth's core is solid iron",
@@ -1620,7 +1620,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Geology (ISC)",
+    "topic": "Rocks and Minerals",
     "question": "Which type of fossil forms when an organism leaves an impression in sediment, which then hardens?",
     "options": [
       "Amber fossil",
@@ -1636,7 +1636,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Geology (ISC)",
+    "topic": "Rocks and Minerals",
     "question": "Which layer of Earth is made of liquid iron and nickel and creates Earth's magnetic field?",
     "options": [
       "Crust",
@@ -1652,7 +1652,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Geology (ISC)",
+    "topic": "Rocks and Minerals",
     "question": "What is the rock cycle?",
     "options": [
       "The process by which the Moon affects tides",
@@ -1668,7 +1668,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Geology (ISC)",
+    "topic": "Rocks and Minerals",
     "question": "What are renewable energy sources?",
     "options": [
       "Coal, oil, and natural gas",
@@ -1684,7 +1684,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Earth & Space (ISC)",
+    "topic": "Solar System",
     "question": "Spring tides (the highest tides) occur when:",
     "options": [
       "Only the Moon aligns with Earth",
@@ -1700,7 +1700,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Earth & Space (ISC)",
+    "topic": "Solar System",
     "question": "What does the life cycle of a star like our Sun end as?",
     "options": [
       "A black hole",
@@ -1716,7 +1716,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Earth & Space (ISC)",
+    "topic": "Solar System",
     "question": "A light year is a unit that measures:",
     "options": [
       "Time (how long light takes to travel)",
@@ -1732,7 +1732,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Earth & Space (ISC)",
+    "topic": "Solar System",
     "question": "The Big Bang Theory proposes that the universe:",
     "options": [
       "Has always existed and never changes",
@@ -1748,7 +1748,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Earth & Space (ISC)",
+    "topic": "Solar System",
     "question": "What are the colors of stars related to?",
     "options": [
       "Their size only",
@@ -1764,7 +1764,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Weather (ISC)",
+    "topic": "Earth Science",
     "question": "Which layer of Earth's atmosphere contains the ozone layer?",
     "options": [
       "Troposphere",
@@ -1780,7 +1780,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Weather (ISC)",
+    "topic": "Earth Science",
     "question": "What is the Coriolis effect?",
     "options": [
       "The warming of Earth's surface by the Sun",
@@ -1796,7 +1796,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Weather (ISC)",
+    "topic": "Earth Science",
     "question": "El Niño is a climate pattern characterized by:",
     "options": [
       "Unusually cold Pacific Ocean temperatures near the equator",
@@ -1812,7 +1812,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Weather (ISC)",
+    "topic": "Earth Science",
     "question": "A cold front brings:",
     "options": [
       "Warm, calm weather moving in from the west",
@@ -1828,7 +1828,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Weather (ISC)",
+    "topic": "Earth Science",
     "question": "Trade winds blow from the:",
     "options": [
       "Poles toward the equator, from east to west in tropical regions",
@@ -1844,7 +1844,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Disasters",
+    "topic": "Earth Science",
     "question": "The \"Ring of Fire\" is:",
     "options": [
       "A chain of volcanoes and earthquake zones surrounding the Pacific Ocean",
@@ -1860,7 +1860,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Disasters",
+    "topic": "Earth Science",
     "question": "A tsunami is most commonly caused by:",
     "options": [
       "Very strong ocean winds",
@@ -1876,7 +1876,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Disasters",
+    "topic": "Earth Science",
     "question": "What is the difference between lava and magma?",
     "options": [
       "They are the same thing",
@@ -1892,7 +1892,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Disasters",
+    "topic": "Earth Science",
     "question": "Hurricanes form over:",
     "options": [
       "Cold polar seas",
@@ -1908,7 +1908,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Disasters",
+    "topic": "Earth Science",
     "question": "Seismic waves from an earthquake are recorded by which instrument?",
     "options": [
       "Barometer",
@@ -1924,7 +1924,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Matter (ISC)",
+    "topic": "Matter",
     "question": "What are the main components of an atom?",
     "options": [
       "Electrons, neutrons, and photons",
@@ -1940,7 +1940,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Matter (ISC)",
+    "topic": "Matter",
     "question": "What does pH measure?",
     "options": [
       "The temperature of a solution",
@@ -1956,7 +1956,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Matter (ISC)",
+    "topic": "Matter",
     "question": "Sublimation is the process by which a substance:",
     "options": [
       "Changes from liquid to gas",
@@ -1972,7 +1972,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Matter (ISC)",
+    "topic": "Matter",
     "question": "The Law of Conservation of Mass states that:",
     "options": [
       "Mass increases during chemical reactions",
@@ -1988,7 +1988,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Matter (ISC)",
+    "topic": "Matter",
     "question": "A solution is a type of mixture where:",
     "options": [
       "The components can be easily seen and separated",
@@ -2004,7 +2004,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Forces (ISC)",
+    "topic": "Forces",
     "question": "Newton's First Law of Motion states that:",
     "options": [
       "Force equals mass times acceleration",
@@ -2020,7 +2020,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Forces (ISC)",
+    "topic": "Forces",
     "question": "If force = 10 N and mass = 2 kg, what is the acceleration? (F = ma)",
     "options": [
       "5 m/s²",
@@ -2036,7 +2036,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Forces (ISC)",
+    "topic": "Forces",
     "question": "Newton's Third Law states that:",
     "options": [
       "Heavier objects fall faster",
@@ -2052,7 +2052,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Forces (ISC)",
+    "topic": "Forces",
     "question": "Speed is defined as:",
     "options": [
       "Distance × Time",
@@ -2068,7 +2068,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Forces (ISC)",
+    "topic": "Forces",
     "question": "Which of the following is an example of a compound machine?",
     "options": [
       "A single lever",
@@ -2084,7 +2084,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Energy (ISC)",
+    "topic": "Energy",
     "question": "In a series circuit, if one bulb burns out:",
     "options": [
       "Only that bulb goes out; others stay on",
@@ -2100,7 +2100,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Energy (ISC)",
+    "topic": "Energy",
     "question": "The electromagnetic spectrum includes, from lowest to highest energy:",
     "options": [
       "Radio → Microwave → Infrared → Visible light → UV → X-ray → Gamma",
@@ -2116,7 +2116,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Energy (ISC)",
+    "topic": "Energy",
     "question": "The Doppler effect explains why:",
     "options": [
       "Sound travels faster in water than in air",
@@ -2132,7 +2132,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Energy (ISC)",
+    "topic": "Energy",
     "question": "Heat transfer through direct contact between objects is called:",
     "options": [
       "Convection",
@@ -2148,7 +2148,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Energy (ISC)",
+    "topic": "Energy",
     "question": "An electromagnet differs from a permanent magnet because:",
     "options": [
       "Electromagnets are always stronger",
@@ -2244,7 +2244,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Genetics & Inheritance",
+    "topic": "Genetics",
     "question": "In a Punnett square, if both parents are heterozygous (Bb × Bb), what percentage of offspring will show the recessive trait (bb)?",
     "options": [
       "0%",
@@ -2260,7 +2260,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Genetics & Inheritance",
+    "topic": "Genetics",
     "question": "Genetic engineering involves:",
     "options": [
       "Selectively breeding animals over generations",
@@ -2276,7 +2276,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Genetics & Inheritance",
+    "topic": "Genetics",
     "question": "Color blindness is a sex-linked trait carried on the X chromosome. Why are males more commonly color blind?",
     "options": [
       "Males have stronger immune systems",
@@ -2292,7 +2292,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Genetics & Inheritance",
+    "topic": "Genetics",
     "question": "A mutation is:",
     "options": [
       "A change in an organism's behavior",
@@ -2308,7 +2308,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Genetics & Inheritance",
+    "topic": "Genetics",
     "question": "Darwin's theory of natural selection states that:",
     "options": [
       "All species were created at the same time and do not change",
@@ -2324,7 +2324,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Ecosystems (SSC)",
+    "topic": "Ecosystems",
     "question": "Carrying capacity refers to:",
     "options": [
       "How much weight an ecosystem can physically hold",
@@ -2340,7 +2340,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Ecosystems (SSC)",
+    "topic": "Ecosystems",
     "question": "Vestigial structures are:",
     "options": [
       "Structures that have evolved recently",
@@ -2356,7 +2356,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Ecosystems (SSC)",
+    "topic": "Ecosystems",
     "question": "Estivation is similar to hibernation except it occurs during:",
     "options": [
       "Winter, in response to cold",
@@ -2372,7 +2372,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Ecosystems (SSC)",
+    "topic": "Ecosystems",
     "question": "Radiometric dating is used to:",
     "options": [
       "Measure the brightness of distant stars",
@@ -2388,7 +2388,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Ecosystems (SSC)",
+    "topic": "Ecosystems",
     "question": "Biodiversity refers to:",
     "options": [
       "The total number of individual organisms in an ecosystem",
@@ -2404,7 +2404,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Plate Tectonics",
+    "topic": "Earth Science",
     "question": "At a convergent boundary where an oceanic plate meets a continental plate, what typically happens?",
     "options": [
       "The plates slide past each other horizontally",
@@ -2420,7 +2420,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Plate Tectonics",
+    "topic": "Earth Science",
     "question": "What is seafloor spreading?",
     "options": [
       "The erosion of coastlines by ocean waves",
@@ -2436,7 +2436,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Plate Tectonics",
+    "topic": "Earth Science",
     "question": "The Richter scale measures:",
     "options": [
       "The depth of an earthquake's focus",
@@ -2452,7 +2452,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Plate Tectonics",
+    "topic": "Earth Science",
     "question": "Homologous structures are:",
     "options": [
       "Structures that look the same and have the same function in different species",
@@ -2468,7 +2468,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Plate Tectonics",
+    "topic": "Earth Science",
     "question": "The evidence Alfred Wegener used for continental drift included:",
     "options": [
       "Satellite images of moving continents",
@@ -2484,7 +2484,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Oceans",
+    "topic": "Earth Science",
     "question": "The Gulf Stream is:",
     "options": [
       "A deep cold current in the Pacific Ocean",
@@ -2500,7 +2500,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Oceans",
+    "topic": "Earth Science",
     "question": "Upwelling in oceans occurs when:",
     "options": [
       "Warm surface water sinks to the bottom",
@@ -2516,7 +2516,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Oceans",
+    "topic": "Earth Science",
     "question": "Neap tides are weaker tides that occur when:",
     "options": [
       "The Sun, Earth, and Moon align during full or new moon",
@@ -2532,7 +2532,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Oceans",
+    "topic": "Earth Science",
     "question": "What is desalination?",
     "options": [
       "The process of adding salt to ocean water",
@@ -2548,7 +2548,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Oceans",
+    "topic": "Earth Science",
     "question": "In the ocean ecosystem, plankton are:",
     "options": [
       "Large marine mammals that drift with currents",
@@ -2564,7 +2564,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Weather & Climate (SSC)",
+    "topic": "Earth Science",
     "question": "An occluded front forms when:",
     "options": [
       "Two cold air masses meet",
@@ -2580,7 +2580,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Weather & Climate (SSC)",
+    "topic": "Earth Science",
     "question": "Acid rain is caused by:",
     "options": [
       "Rainwater mixing with sea salt",
@@ -2596,7 +2596,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Weather & Climate (SSC)",
+    "topic": "Earth Science",
     "question": "The Hertzsprung-Russell (H-R) diagram plots stars by:",
     "options": [
       "Age vs. mass",
@@ -2612,7 +2612,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Weather & Climate (SSC)",
+    "topic": "Earth Science",
     "question": "Global warming is primarily driven by:",
     "options": [
       "Increased solar output",
@@ -2628,7 +2628,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Weather & Climate (SSC)",
+    "topic": "Earth Science",
     "question": "Jet streams are:",
     "options": [
       "Ocean surface currents near the poles",
@@ -2644,7 +2644,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Chemistry & Periodic Table",
+    "topic": "Chemistry",
     "question": "The atomic number of an element represents:",
     "options": [
       "The number of neutrons in the nucleus",
@@ -2660,7 +2660,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Chemistry & Periodic Table",
+    "topic": "Chemistry",
     "question": "Elements in the same GROUP (column) of the periodic table have similar chemical properties because they have:",
     "options": [
       "The same atomic mass",
@@ -2676,7 +2676,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Chemistry & Periodic Table",
+    "topic": "Chemistry",
     "question": "An exothermic reaction is one that:",
     "options": [
       "Absorbs heat from the surroundings",
@@ -2692,7 +2692,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Chemistry & Periodic Table",
+    "topic": "Chemistry",
     "question": "Isotopes of the same element have:",
     "options": [
       "The same number of neutrons but different numbers of protons",
@@ -2708,7 +2708,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Chemistry & Periodic Table",
+    "topic": "Chemistry",
     "question": "What is half-life?",
     "options": [
       "The time it takes for all of a radioactive sample to decay",
@@ -2724,7 +2724,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Forces & Energy (SSC)",
+    "topic": "Physics – Forces & Waves",
     "question": "The law of conservation of momentum states that:",
     "options": [
       "Momentum is lost whenever objects collide",
@@ -2740,7 +2740,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Forces & Energy (SSC)",
+    "topic": "Physics – Forces & Waves",
     "question": "Archimedes' Principle states that a buoyant force on an object equals:",
     "options": [
       "The weight of the object",
@@ -2756,7 +2756,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Forces & Energy (SSC)",
+    "topic": "Physics – Electricity",
     "question": "Ohm's Law relates voltage (V), current (I), and resistance (R) as:",
     "options": [
       "V = I + R",
@@ -2772,7 +2772,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Forces & Energy (SSC)",
+    "topic": "Physics – Forces & Waves",
     "question": "Constructive interference of waves occurs when:",
     "options": [
       "Two waves cancel each other out",
@@ -2788,7 +2788,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Forces & Energy (SSC)",
+    "topic": "Astronomy",
     "question": "The Red Shift observed in distant galaxies provides evidence that:",
     "options": [
       "Distant galaxies are moving toward Earth",
@@ -3076,7 +3076,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "States of Matter",
+    "topic": "Matter",
     "question": "Which state of matter has a definite shape and definite volume?",
     "options": [
       "Gas",
@@ -3092,7 +3092,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "States of Matter",
+    "topic": "Matter",
     "question": "What happens to water when heated to 100°C at sea level?",
     "options": [
       "It freezes",
@@ -3108,7 +3108,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "States of Matter",
+    "topic": "Matter",
     "question": "What is the change from a gas directly to a solid called?",
     "options": [
       "Freezing",
@@ -3124,7 +3124,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Human Body",
+    "topic": "Human Body & Health",
     "question": "Which organ pumps blood through the body?",
     "options": [
       "Lungs",
@@ -3140,7 +3140,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Human Body",
+    "topic": "Human Body & Health",
     "question": "How many bones does an adult human body have?",
     "options": [
       "106",
@@ -3156,7 +3156,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Human Body",
+    "topic": "Human Body & Health",
     "question": "Which organ do we use to smell?",
     "options": [
       "Eyes",
@@ -3204,7 +3204,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Earth",
+    "topic": "Rocks & Earth",
     "question": "What is the top layer of Earth's surface on which we live called?",
     "options": [
       "Mantle",
@@ -3220,7 +3220,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Earth",
+    "topic": "Rocks & Earth",
     "question": "Which natural resource do we get by burning coal, oil, and natural gas?",
     "options": [
       "Solar energy",
@@ -3236,7 +3236,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Simple Machines",
+    "topic": "Forces & Motion",
     "question": "Which simple machine consists of a wheel and a rope that makes lifting heavy objects easier?",
     "options": [
       "Lever",
@@ -3252,7 +3252,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Light and Sound",
+    "topic": "Energy, Light and Sound",
     "question": "What happens to light when it passes from air into water?",
     "options": [
       "It speeds up",
@@ -3268,7 +3268,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Light and Sound",
+    "topic": "Energy, Light and Sound",
     "question": "Which color of light has the longest wavelength in the visible spectrum?",
     "options": [
       "Violet",
@@ -3284,7 +3284,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Magnets",
+    "topic": "Forces & Motion",
     "question": "What happens when you bring two north poles of magnets together?",
     "options": [
       "They attract",
@@ -3332,7 +3332,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Energy",
+    "topic": "Energy, Light and Sound",
     "question": "Which of these is an example of renewable energy?",
     "options": [
       "Coal",
@@ -3748,7 +3748,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Weather",
+    "topic": "Earth Science",
     "question": "What instrument is used to measure air pressure?",
     "options": [
       "Thermometer",
@@ -3764,7 +3764,7 @@
     "subject": "science",
     "level": "ISC",
     "gradeRange": "Grades 4-5",
-    "topic": "Weather",
+    "topic": "Earth Science",
     "question": "What is relative humidity a measure of?",
     "options": [
       "Air temperature",
@@ -4036,7 +4036,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Physics – Forces",
+    "topic": "Physics – Forces & Waves",
     "question": "Newton's 2nd law: F = ma. A 10 kg object accelerates at 3 m/s². What is the net force?",
     "options": [
       "3.3 N",
@@ -4052,7 +4052,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Physics – Forces",
+    "topic": "Physics – Forces & Waves",
     "question": "Which of Newton's laws states that for every action there is an equal and opposite reaction?",
     "options": [
       "First law",
@@ -4068,7 +4068,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Physics – Forces",
+    "topic": "Physics – Forces & Waves",
     "question": "What is Newton's first law of motion also known as?",
     "options": [
       "Law of acceleration",
@@ -4116,7 +4116,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Plate Tectonics",
+    "topic": "Earth Science",
     "question": "At which type of plate boundary do two plates move away from each other?",
     "options": [
       "Convergent",
@@ -4132,7 +4132,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Plate Tectonics",
+    "topic": "Earth Science",
     "question": "What is the Richter scale used to measure?",
     "options": [
       "Wind speed",
@@ -4148,7 +4148,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Plate Tectonics",
+    "topic": "Earth Science",
     "question": "What is the theory that Earth's continents were once joined in a single landmass called?",
     "options": [
       "Plate tectonics",
@@ -4196,7 +4196,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Waves",
+    "topic": "Physics – Forces & Waves",
     "question": "Which type of electromagnetic wave has the highest frequency?",
     "options": [
       "Radio waves",
@@ -4212,7 +4212,7 @@
     "subject": "science",
     "level": "SSC",
     "gradeRange": "Grades 6-8",
-    "topic": "Waves",
+    "topic": "Physics – Forces & Waves",
     "question": "What is the speed of light in a vacuum?",
     "options": [
       "300,000 km/s",
@@ -4532,7 +4532,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Earth",
+    "topic": "Rocks & Earth",
     "question": "What are the large pieces of Earth's crust that move very slowly called?",
     "options": [
       "Landmasses",
@@ -4548,7 +4548,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Earth",
+    "topic": "Rocks & Earth",
     "question": "What covers most of Earth's surface?",
     "options": [
       "Water (oceans)",
@@ -4564,7 +4564,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Earth",
+    "topic": "Rocks & Earth",
     "question": "What is the study of Earth's physical features and processes called?",
     "options": [
       "Biology",
@@ -4580,7 +4580,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Human Body",
+    "topic": "Human Body & Health",
     "question": "What is the human body's hardest substance?",
     "options": [
       "Fingernail",
@@ -4596,7 +4596,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Human Body",
+    "topic": "Human Body & Health",
     "question": "Which nutrient is the body's main source of energy?",
     "options": [
       "Vitamins",
@@ -4612,7 +4612,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Magnets",
+    "topic": "Forces & Motion",
     "question": "What is Earth's magnetic field used for?",
     "options": [
       "Navigation with a compass",
@@ -4628,7 +4628,7 @@
     "subject": "science",
     "level": "JSC",
     "gradeRange": "Grades 1-3",
-    "topic": "Magnets",
+    "topic": "Forces & Motion",
     "question": "What do we call the region where Earth's magnetic field protects us from solar wind?",
     "options": [
       "Atmosphere",

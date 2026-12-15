@@ -89,6 +89,7 @@ the largest data files; both are expected. `dist/` and `node_modules/` are gitig
     └── data/
         ├── bank/<subject>.json                   # the built-in questions, one file per subject (math and science ~1 MB)
         ├── bank/index.ts                         # loads a subject's file on demand (one download per subject)
+        ├── topics.ts                             # the approved topic names per subject/level, and old names -> new
         ├── questions.test.ts                     # data integrity tests (run on all 5,782 questions)
         ├── knownDataIssues.ts                    # ids with leaked authoring text; empty and must stay empty
         └── (no other files: the old temp_*.json batches and helper scripts were removed)
@@ -147,7 +148,7 @@ A required check name must match the CI job `name:` exactly; if you rename a job
 
 ## 6. Testing
 
-`npm test` runs everything (Vitest, jsdom). CI runs it on every PR. Current suite (60 tests):
+`npm test` runs everything (Vitest, jsdom). CI runs it on every PR. Current suite (63 tests):
 
 | File | Covers |
 |---|---|
@@ -184,7 +185,7 @@ Manual smoke test: `npm run dev` -> complete a quiz -> results/history/progress 
 ## 8. Data (large dataset) and how questions are loaded
 
 The built-in bank is **5,782 questions** in `src/data/bank/<subject>.json`: science 1,908, math 3,159, geography 72, vocabulary 473,
-spelling 130, neuroscience 20, computer science 20; ~190 topics (1-108 questions each). Each file is a JSON array of question objects.
+spelling 130, neuroscience 20, computer science 20; 119 topics (1-108 questions each; the target is at least 60, see issue #3). Each file is a JSON array of question objects.
 The app downloads a subject's file only when that subject is opened, and never copies it into browser storage.
 
 ```ts
@@ -193,6 +194,7 @@ interface Question { id; subject; level; gradeRange; topic; question; options: s
 Levels: JSC/ISC/SSC (science), MB1/MB2/MB3 (math), JGB/SGB (geography), JSB/SSB (vocabulary **and** spelling), CS, BB - always filter by subject **and** level.
 
 **Rules for data changes**
+- **Topics:** every question must use a topic listed in `src/data/topics.ts` for its subject and level (a test enforces it). Do not invent topics. Adding one is a deliberate change: add it there, with enough questions. If you rename or merge a topic, add the old name to `RENAMED_TOPICS` so old progress and history links keep working.
 - **Provenance:** only add questions that were written for this project or that the owner has the right to publish. Never paste questions from exams, books or websites. State the source (own work, or a license or permission) in the PR description.
 - Ids are globally unique (prefixes: `s-…`, `m3-…`, `isc-…`, `jsc-new-N`, `isc-new-N`, `ssc-new-N`, `mb1mb2-new-N`, `mb3geo-new-N`, `vscsbb-new-N`,
   `mb1-bulk-N`, `mb2-bulk-N`, `isc2-bulk-N`, `ssc2-bulk-N`; user-created ones are UUIDs). Use a new prefix for a new batch.
