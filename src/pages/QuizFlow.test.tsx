@@ -84,4 +84,20 @@ describe('quiz flow', () => {
     renderApp('/quiz/math/MB1/%E0%A4%A');
     expect(screen.getByText('No questions found for this topic.')).toBeInTheDocument();
   });
+
+  it('shows 15 questions from a bigger topic, and the next quiz on that topic picks different ones', () => {
+    const many = Array.from({ length: 30 }, (_, i) => mk(100 + i, 0));
+    localStorage.setItem('quiz_questions', JSON.stringify(many));
+    localStorage.setItem(SEED_VERSION_KEY, String(SEED_VERSION));
+
+    const first = renderApp('/quiz/math/MB1/Test%20Topic');
+    expect(screen.getByText('Question 1 of 15')).toBeInTheDocument();
+    const seenAfterFirst: string[] = JSON.parse(localStorage.getItem('quiz_seen') ?? '{}')['math|MB1|Test Topic'];
+    expect(seenAfterFirst).toHaveLength(15);
+    first.unmount();
+
+    renderApp('/quiz/math/MB1/Test%20Topic');
+    const seenAfterSecond: string[] = JSON.parse(localStorage.getItem('quiz_seen') ?? '{}')['math|MB1|Test Topic'];
+    expect(new Set(seenAfterSecond).size).toBe(30); // the second quiz used the other 15
+  });
 });

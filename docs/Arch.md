@@ -75,7 +75,7 @@ not across browser tabs). This is acceptable because pages mount one at a time; 
 in one mounted component is visible in another.
 
 ### 3.3 Quiz lifecycle
-1. `QuizPage` mounts -> reads the topic's questions -> shuffles them once (Fisher–Yates) in a lazy `useState` initialiser.
+1. `QuizPage` mounts -> reads the topic's questions -> `pickQuizQuestions` (in `src/quizSelection.ts`) picks 15 in a lazy `useState` initialiser: unseen questions first, then the ones seen longest ago, shuffled (Fisher-Yates). An effect then records the shown ids in `quiz_seen`.
 2. The user answers each question (first answer only), sees feedback, advances.
 3. On the last question -> `saveAttempt` (UUID id, ISO date, a full copy of the questions and answers) -> navigate to `/results/:id`.
 
@@ -106,6 +106,7 @@ The intermediate batch files and helper scripts used to build the bank are no lo
 | `quiz_questions` | `useQuestions` | whole bank + user changes | ~2.0 M characters |
 | `quiz_seed_version` | `useQuestions` | integer | tiny |
 | `quiz_history` | `useProgress` | attempts, each with copies of its questions | unbounded |
+| `quiz_seen` | `quizSelection.ts` | per topic, ids of questions already shown | at most one id per question |
 
 The commonly cited per-origin limit is ~5 M characters, so the bank alone uses about 40%. This is the main scaling
 limit of the design ([section 8](#section-8)).
@@ -217,7 +218,7 @@ this replaces the former `public/_redirects`.
   subject into lazily imported chunks (`import()`).
 - **`localStorage`:** bank (~2.0 M chars) + history (full copies of questions per attempt) approach the ~5 M character limit.
   Mitigations, in order: store question **ids** (not copies) in attempts; cap history length; move to IndexedDB.
-- **Quiz size:** whole-topic quizzes (up to 108 questions); a "number of questions" option would help.
+- **Quiz size:** 15 questions per session, unseen first. With at least 60 questions per topic, about 4 sessions in a row have no repeats.
 - **Concurrency/traffic:** static assets on Cloudflare's edge; no server scaling concerns.
 
 <a id="section-9"></a>

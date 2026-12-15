@@ -1,19 +1,10 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useQuestions } from '../hooks/useQuestions';
 import { useProgress } from '../hooks/useProgress';
 import { safeDecode } from '../safeDecode';
+import { getSeenIds, markSeen, pickQuizQuestions, topicKey } from '../quizSelection';
 import type { Question } from '../types';
-
-// Fisher–Yates (unbiased, unlike sort(() => Math.random() - 0.5))
-function shuffle<T>(items: T[]): T[] {
-  const a = [...items];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
 
 export default function QuizPage() {
   const { subject, level, topic } = useParams<{ subject: string; level: string; topic: string }>();
@@ -21,11 +12,19 @@ export default function QuizPage() {
   const { getByTopic } = useQuestions();
   const { saveAttempt } = useProgress();
 
-  // Shuffled once when the quiz mounts, so editing the question bank mid-quiz can't reshuffle it.
-  // (Navigating to another topic or "Try Again" remounts this page, which reshuffles.)
+  const key = subject && level && topic ? topicKey(subject, level, safeDecode(topic)) : '';
+
+  // Picked once when the quiz mounts (15 questions, unseen ones first), so editing the question bank
+  // mid-quiz can't change it. Navigating to another topic or "Try Again" remounts this page.
   const [quizQuestions] = useState<Question[]>(() =>
-    subject && level && topic ? shuffle(getByTopic(subject, level, safeDecode(topic))) : []
+    subject && level && topic ? pickQuizQuestions(getByTopic(subject, level, safeDecode(topic)), getSeenIds(key)) : []
   );
+
+  // Remember what was shown, so the next session picks different questions. Done in an effect, not while
+  // picking, so it happens once per shown quiz. Recording the same ids twice is harmless.
+  useEffect(() => {
+    if (key && quizQuestions.length > 0) markSeen(key, quizQuestions.map(q => q.id));
+  }, [key, quizQuestions]);
   const [current, setCurrent] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [answers, setAnswers] = useState<number[]>([]);

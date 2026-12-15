@@ -5,6 +5,7 @@ All notable changes to this project are listed here, newest first. The format fo
 ## Unreleased
 
 ### Added
+- Quizzes are now 15 questions. Questions you haven't seen in a topic come first, and repeats only start once the whole topic has been used. The privacy notice lists the new saved item.
 - App icon: browser tab icon, home-screen icons, a web app manifest, and a small logo next to the name in the navigation bar. Made from the clipboard part of the source art in `design/`, with image metadata removed.
 - A license and privacy check for every change (AGENTS.md, PR template, CONTRIBUTING), and a test that fails if anything shipped to visitors has a non-permissive license.
 - Privacy notice, shown in the app at `/privacy` and linked from every page. It states that the app collects no personal information, sets no cookies and uses no analytics.

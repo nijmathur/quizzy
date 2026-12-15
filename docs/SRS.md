@@ -77,7 +77,7 @@ in the browser. See [Arch.md](Arch.md) for the design.
 ### 3.2 Taking a quiz
 | ID | Requirement | Pri | Test |
 |---|---|---|---|
-| FR-10 | A quiz shall consist of **all** questions of the chosen topic, in random order, shuffled once when the quiz starts. | M | `QuizFlow.test.tsx` |
+| FR-10 | A quiz shall consist of up to 15 questions from the chosen topic, in random order, picked once when the quiz starts. Questions the student has not seen yet in that topic come first; seen ones are reused only when fewer than 15 are left, oldest first. | M | `quizSelection.test.ts`, `QuizFlow.test.tsx` |
 | FR-11 | The quiz shall show the current position ("Question n of N"), a progress bar and the topic/level. | M | `QuizFlow.test.tsx` |
 | FR-12 | Each question shall show its options labelled A, B, C… | M | `QuizFlow.test.tsx` |
 | FR-13 | After the user selects an option, the app shall immediately show whether it was correct, mark the correct option, and show the explanation. | M | `QuizFlow.test.tsx` |
@@ -148,6 +148,7 @@ These rules are enforced automatically by `src/data/questions.test.ts` (**NFR-30
 | `quiz_questions` | Full question array (built-in plus user changes) |
 | `quiz_seed_version` | Seed version last applied |
 | `quiz_history` | Array of attempts, each embedding full copies of its questions |
+| `quiz_seen` | Per topic, the ids of questions already shown (oldest first), used to avoid repeats |
 
 ## 5. External interface requirements
 - **User interface:** responsive web UI (Tailwind) intended to work from phone width to desktop (not yet verified on a device matrix); native buttons/inputs for keyboard operation.
@@ -191,7 +192,7 @@ docs are updated; and, for data changes, the data tests pass without adding entr
 ## 9. Known limitations and deviations
 1. **Content quality:** the question bank was largely machine-generated. Two rounds of data checks found and fixed 59 questions with duplicate options, wrong answer keys or broken wording, so other errors may remain. Answer keys have not been independently reviewed.
 2. **Storage:** `quiz_history` stores full question copies without a size limit (a full browser store stops history saving, but the app keeps working); the bank itself uses roughly half of a typical `localStorage` quota.
-3. **Quiz length:** a quiz is the whole topic (1 to 108 questions); there is no question-count option or timer.
+3. **Quiz length:** a quiz is 15 questions (fewer if the topic is smaller); there is no option to change the length and no timer.
 4. **Seed deletions in Admin:** deleting a built-in question is not permanent; it returns on the next load.
 5. **Accessibility** has not been formally audited.
 6. Tests do not cover the Admin form; Progress and History have only a subject-label test.

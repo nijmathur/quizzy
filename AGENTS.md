@@ -15,7 +15,7 @@ spelling, computer science and neuroscience, grades K-8.
   automatically** (Cloudflare builds from the connected GitHub repo). Nobody deploys by hand.
 - Legal: the app is provided "as is" with a disclaimer (`DISCLAIMER.md`, footer on every page, route `/disclaimer`).
 
-User flow: `/` pick subject -> level -> topic -> `/quiz/:subject/:level/:topic` (whole topic, shuffled, instant feedback) ->
+User flow: `/` pick subject -> level -> topic -> `/quiz/:subject/:level/:topic` (15 questions, unseen ones first, instant feedback) ->
 `/results/:id`; also `/progress`, `/history`, `/admin` (edit the bank in your own browser), `/disclaimer`.
 
 ## 2. The rules that matter most
@@ -148,12 +148,13 @@ A required check name must match the CI job `name:` exactly; if you rename a job
 
 ## 6. Testing
 
-`npm test` runs everything (Vitest, jsdom). CI runs it on every PR. Current suite (50 tests):
+`npm test` runs everything (Vitest, jsdom). CI runs it on every PR. Current suite (59 tests):
 
 | File | Covers |
 |---|---|
 | `src/data/questions.test.ts` | all 5,782 questions: unique ids, no holes, non-empty text, ≥ 2 distinct options, valid `correctIndex`, valid level/subject, grade-range format, no *new* leaked-reasoning explanations, `knownDataIssues.ts` not stale (the list is empty) |
 | `src/hooks/useQuestions.test.tsx` | first load, corrupt/`null` storage, appending new seed ids, `SEED_VERSION` re-sync (refresh stale, keep edited + custom, drop removed, runs once), CRUD, reset, topic queries |
+| `src/quizSelection.test.ts` | 15-question picking: no repeats until a topic is used up, oldest seen reused first, small topics, corrupt `quiz_seen` storage |
 | `src/hooks/useProgress.test.tsx` | save attempt, ordering, persistence, per-topic best/last/attempts, clear |
 | `src/pages/QuizFlow.test.tsx` | whole quiz -> feedback -> saved attempt -> results; single-answer rule; empty topic; unknown result id |
 | `src/pages/AppRoutes.test.tsx` | home subject -> level -> topic flow; disclaimer and privacy footer links, pages and routes; Progress and History subject names |
@@ -301,7 +302,7 @@ The code is MIT licensed, and the app tells visitors, many of them children, tha
 
 ## 11. Known issues
 
-1. A quiz is the whole topic (up to 108 questions); there is no length option or timer.
+1. A quiz is 15 questions (fewer for small topics); there is no length option or timer. Which questions were shown is kept per topic in `quiz_seen`.
 2. Results only exist in the browser that produced them. History stores full question copies and is unbounded, so heavy users can fill browser storage (the app copes, but old history may stop saving).
 3. The Admin page and some Progress and History behavior have little automated coverage.
 4. Grade-range labels in the data are inconsistent (for example one subject has both `Grades 6-8` and `Grades 6-12`); only the format is tested.
