@@ -5,6 +5,7 @@ All notable changes to this project are listed here, newest first. The format fo
 ## Unreleased
 
 ### Added
+- 358 new Neuroscience questions, so every Neuroscience topic now has at least 60. They were written for this project, and each one was checked separately for a correct answer, topic fit and grade level. Doubtful ones were dropped.
 - Quizzes are now 15 questions. Questions you haven't seen in a topic come first, and repeats only start once the whole topic has been used. The privacy notice lists the new saved item.
 - App icon: browser tab icon, home-screen icons, a web app manifest, and a small logo next to the name in the navigation bar. Made from the clipboard part of the source art in `design/`, with image metadata removed.
 - A license and privacy check for every change (AGENTS.md, PR template, CONTRIBUTING), and a test that fails if anything shipped to visitors has a non-permissive license.
