@@ -1,0 +1,56 @@
+name: CI
+
+# Merge gates for `main`. Both jobs are REQUIRED status checks in the branch protection rules, so a PR cannot be merged
+# unless they pass. This workflow never deploys and has no access to any secret: Cloudflare (Workers Builds, connected
+# to this repo) builds and deploys automatically when a PR is merged to `main`.
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main] # post-merge sanity run; deployment itself is done by Cloudflare
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  branch-name:
+    name: Branch name
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Require feature/ or hotfix/ prefix
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          if [[ "$HEAD_REF" =~ ^(feature|hotfix)/[a-z0-9][a-z0-9._/-]*$ ]]; then
+            echo "OK: branch '$HEAD_REF'"
+          else
+            echo "::error::Branch '$HEAD_REF' is not allowed. Use 'feature/<short-description>' for normal work or 'hotfix/<short-description>' for urgent production fixes (lowercase letters, digits, '.', '_', '-', '/')."
+            exit 1
+          fi
+
+  verify:
+    name: Lint, test and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Tests
+        run: npm test
+      - name: Type-check and build
+        run: npm run build

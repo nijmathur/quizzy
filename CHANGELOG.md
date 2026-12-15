@@ -1,0 +1,51 @@
+# Changelog
+
+All notable changes to this project are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com). The project does not use version numbers yet, so entries are grouped by date.
+
+## Unreleased
+
+### Added
+- A license and privacy check for every change (AGENTS.md, PR template, CONTRIBUTING), and a test that fails if anything shipped to visitors has a non-permissive license.
+- Privacy notice, shown in the app at `/privacy` and linked from every page. It states that the app collects no personal information, sets no cookies and uses no analytics.
+- A test that fails if code adds cookies, network calls or tracking, or loosens the security policy, so the privacy notice stays true.
+- MIT License for the code (`LICENSE`). The question data in `src/data/` is not covered; see `src/data/LICENSE.md`.
+- Governing law section in the disclaimer (State of Georgia, United States).
+- Security headers for every page (content security policy, no framing, no MIME sniffing, restricted browser features, HSTS) and long caching for built files.
+- Security policy, contributing guide, runbook, changelog, issue templates, code owners and `.editorconfig`.
+- GitHub secret scanning, push protection and Dependabot alerts turned on.
+
+### Changed
+- The runbook explains how to tell whether a merge deployed.
+- Screens use plain words instead of emoji and symbols. Subject names no longer say "Bee", and the app no longer names any specific competition organizer.
+- Progress and History now show the correct subject name (they used to say "Math Bee" for everything except science).
+- Dependencies updated to fix known vulnerabilities in `react-router` and `uuid`.
+- The disclaimer wording was reviewed: it no longer names a domain or organization, says exactly what data the app does and does not collect, and has a clear route for rights-holder requests.
+- `SEED_VERSION` is now 3.
+
+### Fixed
+- 40 questions that had wrong answer keys, broken wording or leftover working notes in the explanation.
+- A malformed link such as `/quiz/math/MB1/%E0%A4%A` no longer blanks the page.
+- Corrupt or full browser storage no longer breaks Progress and History.
+
+### Removed
+- Unused template files and the leftover data batch files and helper scripts.
+- 600 geography and neuroscience questions whose reuse rights could not be confirmed. The bank is now 5,782 questions. `SEED_VERSION` is 4, so browsers that stored the old ones drop them.
+
+## 2026-12-15
+
+### Added
+- Automated tests (Vitest): question data checks, storage and seed-sync behavior, quiz history, a full quiz flow.
+- CI with two required checks, `Branch name` and `Lint, test and build`.
+- Branch rules on `main`: pull request required, checks required, no direct pushes, no force pushes.
+- Disclaimer and terms of use, shown in the footer of every page and at `/disclaimer`.
+- README, `docs/SRS.md`, `docs/Arch.md` and `AGENTS.md`.
+
+### Changed
+- Hosting moved from a Cloudflare Pages project to a Cloudflare Worker with static assets. Cloudflare builds and deploys when a pull request is merged to `main`.
+- The quiz now shuffles once when it starts (Fisher-Yates) instead of inside an effect.
+- Question loading survives bad or full browser storage. When `SEED_VERSION` goes up, stored built-in questions are refreshed, and questions you added or edited are kept.
+
+### Fixed
+- The app crashed on first load because of a stray comma in `bulkQuestions.ts`.
+- 19 questions had duplicate answer options. Three of them had the wrong answer marked (`mb2-bulk-583`, `mb2-bulk-735`, `mb3geo-new-790`). `SEED_VERSION` is now 2 so existing users get the corrections.
+
