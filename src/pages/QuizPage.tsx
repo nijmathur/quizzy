@@ -5,6 +5,7 @@ import { useProgress } from '../hooks/useProgress';
 import { safeDecode } from '../safeDecode';
 import { getSeenIds, markSeen, pickQuizQuestions, topicKey } from '../quizSelection';
 import { isSubject } from '../data/bank';
+import { RENAMED_TOPICS } from '../data/topics';
 import type { Question } from '../types';
 
 export default function QuizPage() {
@@ -18,9 +19,12 @@ export default function QuizPage() {
   if (status === 'error') {
     return <p className="text-center py-20 text-slate-500">The questions could not be loaded. Check your connection and reload the page.</p>;
   }
-  const pool = subject && level && topic ? getByTopic(subject, level, decodedTopic) : [];
+  // An old link (from progress or history) may use a topic name that was folded into another topic.
+  const renamed = RENAMED_TOPICS[`${subject}/${level}/${decodedTopic}`];
+  const quizTopic = renamed ?? decodedTopic;
+  const pool = subject && level && topic ? getByTopic(subject, level, quizTopic) : [];
   // The key remounts the session for a different topic, which picks a new set of questions.
-  return <QuizSession key={`${subject}|${level}|${decodedTopic}`} subject={subject ?? ''} level={level ?? ''} topic={decodedTopic} pool={pool} />;
+  return <QuizSession key={`${subject}|${level}|${quizTopic}`} subject={subject ?? ''} level={level ?? ''} topic={quizTopic} pool={pool} />;
 }
 
 function QuizSession({ subject, level, topic, pool }: { subject: string; level: string; topic: string; pool: Question[] }) {

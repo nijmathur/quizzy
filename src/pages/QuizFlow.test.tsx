@@ -100,4 +100,10 @@ describe('quiz flow', () => {
     const seenAfterSecond: string[] = JSON.parse(localStorage.getItem('quiz_seen') ?? '{}')['math|MB1|Test Topic'];
     expect(new Set(seenAfterSecond).size).toBe(30); // the second quiz used the other 15
   });
+
+  it('an old link to a topic that was folded into another one still opens a quiz', async () => {
+    renderApp('/quiz/science/ISC/Cells');
+    expect(await screen.findByText(/Question 1 of 15/)).toBeInTheDocument();
+    expect(screen.getByText(/Cell Biology - ISC/)).toBeInTheDocument();
+  });
 });

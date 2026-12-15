@@ -4,7 +4,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Neuron Structure",
+    "topic": "Neurons & Synapses",
     "question": "What is the long tail-like fiber of a neuron that transmits signals away from the cell body?",
     "options": [
       "Dendrite",
@@ -36,7 +36,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Neurotransmitters",
+    "topic": "Neurons & Synapses",
     "question": "Which neurotransmitter is associated with reward, pleasure, and motivation?",
     "options": [
       "Serotonin",
@@ -52,7 +52,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Memory",
+    "topic": "Memory & Learning",
     "question": "Which brain structure is crucial for forming new long-term memories?",
     "options": [
       "Amygdala",
@@ -84,7 +84,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Synapses",
+    "topic": "Neurons & Synapses",
     "question": "What is the tiny gap between two neurons where chemical signals are transmitted?",
     "options": [
       "Axon terminal",
@@ -100,7 +100,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Brain Lobes",
+    "topic": "Brain Structure",
     "question": "Which lobe of the brain is primarily responsible for processing vision?",
     "options": [
       "Frontal lobe",
@@ -116,7 +116,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Brain Lobes",
+    "topic": "Brain Structure",
     "question": "Which brain lobe handles decision-making, personality, and voluntary motor movement?",
     "options": [
       "Frontal lobe",
@@ -132,7 +132,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Neurotransmitters",
+    "topic": "Neurons & Synapses",
     "question": "Which neurotransmitter is the primary inhibitory transmitter in the brain, calming neural activity?",
     "options": [
       "Glutamate",
@@ -164,7 +164,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Neuron Structure",
+    "topic": "Neurons & Synapses",
     "question": "What is the function of dendrites in a neuron?",
     "options": [
       "Transmit signals away from the cell body",
@@ -180,7 +180,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Brain",
+    "topic": "Brain Structure",
     "question": "What is the corpus callosum?",
     "options": [
       "A brain chemical",
@@ -196,7 +196,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Neurotransmitters",
+    "topic": "Neurons & Synapses",
     "question": "Which neurotransmitter is involved in muscle contraction and learning?",
     "options": [
       "Dopamine",
@@ -212,7 +212,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Brain",
+    "topic": "Brain Structure",
     "question": "What does the amygdala primarily control?",
     "options": [
       "Balance and coordination",
@@ -228,7 +228,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Myelin",
+    "topic": "Neurons & Synapses",
     "question": "What is the function of the myelin sheath around an axon?",
     "options": [
       "Produces neurotransmitters",
@@ -260,7 +260,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Brain Development",
+    "topic": "Memory & Learning",
     "question": "Which part of the brain is the last to fully develop, typically not until the mid-20s?",
     "options": [
       "Cerebellum",
@@ -292,7 +292,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Neurological Conditions",
+    "topic": "Brain Health",
     "question": "What condition involves a progressive loss of neurons, particularly affecting memory and cognition, most common in older adults?",
     "options": [
       "Parkinson's disease",
@@ -308,7 +308,7 @@
     "subject": "brainBee",
     "level": "BB",
     "gradeRange": "Grades 6-8",
-    "topic": "Neuroplasticity",
+    "topic": "Memory & Learning",
     "question": "What is neuroplasticity?",
     "options": [
       "The brain's ability to grow new skull bone",

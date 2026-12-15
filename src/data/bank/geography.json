@@ -164,7 +164,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades 1-3",
-    "topic": "Basic World Geography",
+    "topic": "World Countries",
     "question": "Which is the longest river in the world?",
     "options": [
       "Amazon River",
@@ -180,7 +180,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades 1-3",
-    "topic": "Basic World Geography",
+    "topic": "World Countries",
     "question": "What is the capital of France?",
     "options": [
       "London",
@@ -196,7 +196,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades 1-3",
-    "topic": "Basic World Geography",
+    "topic": "World Countries",
     "question": "Which mountain range is the highest in the world?",
     "options": [
       "The Andes",
@@ -212,7 +212,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades 1-3",
-    "topic": "Basic World Geography",
+    "topic": "World Countries",
     "question": "What is the capital of China?",
     "options": [
       "Shanghai",
@@ -228,7 +228,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades 1-3",
-    "topic": "Basic World Geography",
+    "topic": "World Countries",
     "question": "Which continent is the country of Brazil located on?",
     "options": [
       "North America",
@@ -484,7 +484,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Cultural & Regional Geography",
+    "topic": "Human & Cultural Geography",
     "question": "The Nile River flows through Egypt and empties into the:",
     "options": [
       "Red Sea",
@@ -500,7 +500,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Cultural & Regional Geography",
+    "topic": "Human & Cultural Geography",
     "question": "Which country is home to the Amazon Rainforest, the world's largest tropical rainforest?",
     "options": [
       "Venezuela",
@@ -516,7 +516,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Cultural & Regional Geography",
+    "topic": "Human & Cultural Geography",
     "question": "The Panama Canal connects which two oceans?",
     "options": [
       "Atlantic and Indian Oceans",
@@ -532,7 +532,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Cultural & Regional Geography",
+    "topic": "Human & Cultural Geography",
     "question": "The Suez Canal connects the Mediterranean Sea to the:",
     "options": [
       "Red Sea (and thus the Indian Ocean)",
@@ -548,7 +548,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Cultural & Regional Geography",
+    "topic": "Human & Cultural Geography",
     "question": "Which continent has the most countries?",
     "options": [
       "Asia",
@@ -564,7 +564,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "USA",
+    "topic": "US States & Capitals",
     "question": "Which is the largest U.S. state by area?",
     "options": [
       "Texas",
@@ -580,7 +580,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "India",
+    "topic": "World Countries",
     "question": "What is the capital city of India?",
     "options": [
       "Mumbai",
@@ -596,7 +596,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "Map Skills",
+    "topic": "Maps & Landforms",
     "question": "On a compass, which direction is opposite to North?",
     "options": [
       "East",
@@ -612,7 +612,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "Landforms",
+    "topic": "Maps & Landforms",
     "question": "What is the name for a large flowing body of freshwater that empties into the sea?",
     "options": [
       "Lake",
@@ -628,7 +628,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "Landforms",
+    "topic": "Maps & Landforms",
     "question": "What do we call a large area of flat land higher than the surrounding land?",
     "options": [
       "Valley",
@@ -644,7 +644,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "Continents",
+    "topic": "Continents & Oceans",
     "question": "On which continent is the Amazon rainforest located?",
     "options": [
       "Africa",
@@ -660,7 +660,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "Countries",
+    "topic": "World Countries",
     "question": "Which country is known as the 'Land of the Rising Sun'?",
     "options": [
       "China",
@@ -676,7 +676,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "USA",
+    "topic": "US States & Capitals",
     "question": "On which coast of the United States is California located?",
     "options": [
       "East",
@@ -692,7 +692,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "World",
+    "topic": "World Countries",
     "question": "Which is the smallest continent?",
     "options": [
       "Europe",
@@ -708,7 +708,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "India",
+    "topic": "World Countries",
     "question": "Which ocean lies to the south of India?",
     "options": [
       "Atlantic Ocean",
@@ -740,7 +740,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "World",
+    "topic": "World Countries",
     "question": "Which mountain range separates Europe from Asia?",
     "options": [
       "Alps",
@@ -756,7 +756,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "USA",
+    "topic": "US States & Capitals",
     "question": "How many states make up the United States of America?",
     "options": [
       "48",
@@ -772,7 +772,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "World",
+    "topic": "World Countries",
     "question": "What is the largest country in the world by land area?",
     "options": [
       "China",
@@ -788,7 +788,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "India",
+    "topic": "World Countries",
     "question": "What is the longest river in India?",
     "options": [
       "Yamuna",
@@ -804,7 +804,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "Climate",
+    "topic": "Weather & Climate",
     "question": "Which region of Earth receives the most direct sunlight year-round and is generally the warmest?",
     "options": [
       "Polar regions",
@@ -820,7 +820,7 @@
     "subject": "geography",
     "level": "JGB",
     "gradeRange": "Grades K-3",
-    "topic": "USA",
+    "topic": "US States & Capitals",
     "question": "Which is the longest river in the United States?",
     "options": [
       "Colorado River",
@@ -836,7 +836,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Mountains",
+    "topic": "Physical Geography",
     "question": "Which mountain range contains Mount Everest?",
     "options": [
       "Alps",
@@ -852,7 +852,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "India – Rivers",
+    "topic": "World Countries & Capitals",
     "question": "Which river is considered most sacred in Hinduism?",
     "options": [
       "Indus",
@@ -868,7 +868,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Climate",
+    "topic": "Climate & Environment",
     "question": "Which biome is characterized by less than 250mm annual rain and extreme temperatures?",
     "options": [
       "Tropical rainforest",
@@ -884,7 +884,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Population",
+    "topic": "Human & Cultural Geography",
     "question": "Which country has the largest population in the world (as of 2023)?",
     "options": [
       "United States",
@@ -900,7 +900,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Environment",
+    "topic": "Climate & Environment",
     "question": "Which weather phenomenon involves unusual warming of Pacific Ocean surface temperatures?",
     "options": [
       "La Niña",
@@ -916,7 +916,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "India – States",
+    "topic": "World Countries & Capitals",
     "question": "Which Indian state is known as the 'Land of Five Rivers'?",
     "options": [
       "Rajasthan",
@@ -932,7 +932,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Capitals",
+    "topic": "World Countries & Capitals",
     "question": "What is the capital of Brazil?",
     "options": [
       "São Paulo",
@@ -948,7 +948,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "World Geography",
+    "topic": "World Countries & Capitals",
     "question": "Which ocean lies between Europe/Africa and the Americas?",
     "options": [
       "Pacific",
@@ -964,7 +964,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "India – Geography",
+    "topic": "World Countries & Capitals",
     "question": "Which mountain range runs along the western coast of India?",
     "options": [
       "Vindhya Range",
@@ -980,7 +980,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "World Geography",
+    "topic": "World Countries & Capitals",
     "question": "What is the term for the imaginary line at 0° latitude?",
     "options": [
       "Prime Meridian",
@@ -996,7 +996,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "World Geography",
+    "topic": "World Countries & Capitals",
     "question": "Which is the world's smallest country by area?",
     "options": [
       "Monaco",
@@ -1012,7 +1012,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "World Geography",
+    "topic": "World Countries & Capitals",
     "question": "On which continent is the Amazon River located?",
     "options": [
       "Africa",
@@ -1028,7 +1028,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "India",
+    "topic": "World Countries & Capitals",
     "question": "What is the currency of India?",
     "options": [
       "Rupee",
@@ -1044,7 +1044,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Plate Tectonics",
+    "topic": "Physical Geography",
     "question": "What do we call the boundary where two tectonic plates collide?",
     "options": [
       "Divergent boundary",
@@ -1060,7 +1060,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "World Geography",
+    "topic": "World Countries & Capitals",
     "question": "Which country has the world's longest coastline?",
     "options": [
       "United States",
@@ -1076,7 +1076,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "India",
+    "topic": "World Countries & Capitals",
     "question": "Which is the largest state in India by area?",
     "options": [
       "Maharashtra",
@@ -1108,7 +1108,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "World Geography",
+    "topic": "World Countries & Capitals",
     "question": "Which sea separates Europe from Africa?",
     "options": [
       "Red Sea",
@@ -1124,7 +1124,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "India",
+    "topic": "World Countries & Capitals",
     "question": "How many states does India have (as of 2024)?",
     "options": [
       "25",
@@ -1140,7 +1140,7 @@
     "subject": "geography",
     "level": "SGB",
     "gradeRange": "Grades 4-8",
-    "topic": "Deserts",
+    "topic": "Physical Geography",
     "question": "Which is the largest cold desert in the world?",
     "options": [
       "Gobi Desert",

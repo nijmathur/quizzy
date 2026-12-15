@@ -5,7 +5,7 @@ spelling, computer science and neuroscience, for grades K-8. Pick a subject, a l
 questions with instant feedback and explanations, and track your progress over time.
 
 - **Live site:** <https://quizzy.nmathur.net>
-- About 5,800 questions across 7 subjects and about 190 topics
+- About 5,800 questions across 7 subjects and 119 topics
 - No accounts and no backend. Your quiz history, and any questions you add or change, stay in your own browser (`localStorage`). The app does not send your quiz data anywhere.
 
 > **Disclaimer.** Quizzy is an independent practice tool provided "as is", without warranty of any kind. Questions,

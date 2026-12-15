@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { allBuiltIn as builtIn } from '../test/builtIn';
 import { SUBJECT_IDS } from './bank';
+import { RENAMED_TOPICS, TOPICS } from './topics';
 import { KNOWN_LEAKED_EXPLANATIONS } from './knownDataIssues';
 import type { Question } from '../types';
 
@@ -97,5 +98,22 @@ describe('bundled question bank', () => {
     }
     expect(misplaced).toEqual([]);
     expect(Object.keys(files).map(p => p.replace('./bank/', '').replace('.json', '')).sort()).toEqual([...SUBJECT_IDS].sort());
+  });
+
+  it('every question uses an approved topic, and every approved topic has questions', () => {
+    const offList = builtIn.filter(q => !TOPICS[`${q.subject}/${q.level}`]?.includes(q.topic)).map(q => `${q.id}: ${q.subject}/${q.level}/${q.topic}`);
+    expect(offList).toEqual([]);
+    const used = new Set(builtIn.map(q => `${q.subject}/${q.level}/${q.topic}`));
+    const empty = Object.entries(TOPICS).flatMap(([key, topics]) => topics.filter(t => !used.has(`${key}/${t}`)).map(t => `${key}/${t}`));
+    expect(empty).toEqual([]);
+  });
+
+  it('every renamed topic points at an approved topic, and old names are no longer used', () => {
+    const bad = Object.entries(RENAMED_TOPICS).filter(([oldKey, newTopic]) => {
+      const [subject, level, oldTopic] = oldKey.split('/');
+      const approved = TOPICS[`${subject}/${level}`] ?? [];
+      return !approved.includes(newTopic) || approved.includes(oldTopic);
+    });
+    expect(bad).toEqual([]);
   });
 });

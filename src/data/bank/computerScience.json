@@ -4,7 +4,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Computing Basics",
+    "topic": "Computer Basics",
     "question": "What does 'CPU' stand for?",
     "options": [
       "Computer Processing Unit",
@@ -20,7 +20,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Binary",
+    "topic": "Binary & Data",
     "question": "What is the decimal value of the binary number 1010?",
     "options": [
       "8",
@@ -36,7 +36,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Binary",
+    "topic": "Binary & Data",
     "question": "What is the binary representation of the decimal number 7?",
     "options": [
       "011",
@@ -68,7 +68,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Internet",
+    "topic": "Internet & Networks",
     "question": "What does 'HTTP' stand for?",
     "options": [
       "HyperText Transfer Protocol",
@@ -84,7 +84,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Algorithms",
+    "topic": "Algorithms & Data Structures",
     "question": "What is an algorithm?",
     "options": [
       "A type of virus",
@@ -100,7 +100,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Data",
+    "topic": "Binary & Data",
     "question": "How many bits are in one byte?",
     "options": [
       "2",
@@ -132,7 +132,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Data",
+    "topic": "Binary & Data",
     "question": "What is the difference between RAM and ROM?",
     "options": [
       "RAM is permanent; ROM is temporary",
@@ -148,7 +148,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Networks",
+    "topic": "Internet & Networks",
     "question": "What does 'IP' stand for in 'IP address'?",
     "options": [
       "Internet Processor",
@@ -180,7 +180,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Security",
+    "topic": "Cybersecurity",
     "question": "What is the purpose of a firewall?",
     "options": [
       "Speed up internet connection",
@@ -212,7 +212,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Data",
+    "topic": "Binary & Data",
     "question": "What does GUI stand for?",
     "options": [
       "General Unified Interface",
@@ -228,7 +228,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Binary",
+    "topic": "Binary & Data",
     "question": "How many different values can 3 bits represent?",
     "options": [
       "3",
@@ -244,7 +244,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Algorithms",
+    "topic": "Algorithms & Data Structures",
     "question": "What is the time complexity described as when an algorithm's time grows proportionally with input size?",
     "options": [
       "O(1) – constant",
@@ -260,7 +260,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Data Structures",
+    "topic": "Algorithms & Data Structures",
     "question": "What is an array in programming?",
     "options": [
       "A loop that repeats indefinitely",
@@ -276,7 +276,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Internet",
+    "topic": "Internet & Networks",
     "question": "What does URL stand for?",
     "options": [
       "Universal Resource Locator",
@@ -308,7 +308,7 @@
     "subject": "computerScience",
     "level": "CS",
     "gradeRange": "Grades 4-8",
-    "topic": "Encoding",
+    "topic": "Binary & Data",
     "question": "What encoding system do computers use at the lowest level to represent all data?",
     "options": [
       "Decimal (base 10)",
