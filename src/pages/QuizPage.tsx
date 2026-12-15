@@ -4,26 +4,38 @@ import { useQuestions } from '../hooks/useQuestions';
 import { useProgress } from '../hooks/useProgress';
 import { safeDecode } from '../safeDecode';
 import { getSeenIds, markSeen, pickQuizQuestions, topicKey } from '../quizSelection';
+import { isSubject } from '../data/bank';
 import type { Question } from '../types';
 
 export default function QuizPage() {
   const { subject, level, topic } = useParams<{ subject: string; level: string; topic: string }>();
+  const { status, getByTopic } = useQuestions(isSubject(subject) ? subject : undefined);
+  const decodedTopic = safeDecode(topic);
+
+  if (status === 'loading') {
+    return <p className="text-center py-20 text-slate-500">Loading questions...</p>;
+  }
+  if (status === 'error') {
+    return <p className="text-center py-20 text-slate-500">The questions could not be loaded. Check your connection and reload the page.</p>;
+  }
+  const pool = subject && level && topic ? getByTopic(subject, level, decodedTopic) : [];
+  // The key remounts the session for a different topic, which picks a new set of questions.
+  return <QuizSession key={`${subject}|${level}|${decodedTopic}`} subject={subject ?? ''} level={level ?? ''} topic={decodedTopic} pool={pool} />;
+}
+
+function QuizSession({ subject, level, topic, pool }: { subject: string; level: string; topic: string; pool: Question[] }) {
   const navigate = useNavigate();
-  const { getByTopic } = useQuestions();
   const { saveAttempt } = useProgress();
+  const key = topicKey(subject, level, topic);
 
-  const key = subject && level && topic ? topicKey(subject, level, safeDecode(topic)) : '';
-
-  // Picked once when the quiz mounts (15 questions, unseen ones first), so editing the question bank
-  // mid-quiz can't change it. Navigating to another topic or "Try Again" remounts this page.
-  const [quizQuestions] = useState<Question[]>(() =>
-    subject && level && topic ? pickQuizQuestions(getByTopic(subject, level, safeDecode(topic)), getSeenIds(key)) : []
-  );
+  // Picked once when the session mounts (15 questions, unseen ones first), so later changes to the
+  // question bank can't change a quiz in progress. "Try Again" remounts the page and picks again.
+  const [quizQuestions] = useState<Question[]>(() => pickQuizQuestions(pool, getSeenIds(key)));
 
   // Remember what was shown, so the next session picks different questions. Done in an effect, not while
   // picking, so it happens once per shown quiz. Recording the same ids twice is harmless.
   useEffect(() => {
-    if (key && quizQuestions.length > 0) markSeen(key, quizQuestions.map(q => q.id));
+    if (quizQuestions.length > 0) markSeen(key, quizQuestions.map(q => q.id));
   }, [key, quizQuestions]);
   const [current, setCurrent] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
@@ -60,10 +72,10 @@ export default function QuizPage() {
       const score = newAnswers.filter((a, i) => a === quizQuestions[i].correctIndex).length;
       const gradeRange = quizQuestions[0].gradeRange;
       const attempt = saveAttempt({
-        subject: subject!,
-        level: level!,
+        subject,
+        level,
         gradeRange,
-        topic: safeDecode(topic),
+        topic,
         score,
         total: quizQuestions.length,
         answers: newAnswers,
@@ -84,7 +96,7 @@ export default function QuizPage() {
             Question {current + 1} of {quizQuestions.length}
           </span>
           <span className="text-sm font-medium text-indigo-600">
-            {safeDecode(topic)} - {level}
+            {topic} - {level}
           </span>
         </div>
         <div className="w-full bg-slate-200 rounded-full h-2">

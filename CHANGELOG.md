@@ -17,6 +17,9 @@ All notable changes to this project are listed here, newest first. The format fo
 - GitHub secret scanning, push protection and Dependabot alerts turned on.
 
 ### Changed
+- Each subject's questions now download only when that subject is opened. The app itself shrank from about 2.2 MB to about 280 KB (87 KB compressed).
+- The built-in questions are no longer copied into browser storage. Only your own added, edited or deleted questions are stored, and existing data is converted once. Corrections reach everyone after the next deploy, with no version number to raise.
+- Deleting a built-in question in Admin is now permanent (it used to come back).
 - The repository history was reset to a single commit and the repository was recreated. Pull request numbers start again at 1.
 - The runbook explains how to tell whether a merge deployed.
 - Screens use plain words instead of emoji and symbols. Subject names no longer say "Bee", and the app no longer names any specific competition organizer.

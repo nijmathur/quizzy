@@ -96,9 +96,8 @@ docs/                      SRS.md, Arch.md, runbook.md
 
 ## Contributing questions
 
-Questions live in `src/data/*.ts` (see [docs/Arch.md](docs/Arch.md#data-architecture)). `src/data/bulkQuestions.ts` is about
-2.2 MB, so search it instead of opening it. `npm test` checks ids, answer keys, options and levels. If you correct or
-remove a question that already exists, raise `SEED_VERSION` in `src/hooks/useQuestions.ts` so returning users get the fix.
+Questions live in `src/data/bank/<subject>.json`, one file per subject (see [docs/Arch.md](docs/Arch.md#data-architecture)). The math and
+science files are about 1 MB each, so search them instead of opening them. `npm test` checks ids, answer keys, options and levels. Fixes reach everyone after the next deploy.
 Only add content you have the right to publish.
 
 ## License

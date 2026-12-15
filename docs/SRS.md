@@ -32,9 +32,8 @@ competitions, leaderboards, payments, analytics, authoring tools beyond the in-b
 | Subject | One of `science`, `math`, `geography`, `vocabulary`, `spelling`, `computerScience`, `brainBee` |
 | Level | Difficulty tier within a subject: JSC/ISC/SSC (science), MB1/MB2/MB3 (math), JGB/SGB (geography), JSB/SSB (vocabulary and spelling), CS, BB |
 | Topic | Free-text group of questions within a subject and level (e.g. "Plants"); ~190 exist |
-| Seed bank | The questions bundled into the application (5,782 at the time of writing) |
+| Built-in bank | The questions shipped with the application, one file per subject (5,782 at the time of writing) |
 | Attempt | One completed quiz, stored with its score, answers and a copy of its questions |
-| Seed version | Integer `SEED_VERSION` that triggers a re-sync of stored seed questions when it increases |
 
 ### 1.4 Users
 | User class | Description |
@@ -102,17 +101,17 @@ in the browser. See [Arch.md](Arch.md) for the design.
 |---|---|---|---|
 | FR-30 | The admin page shall list questions with a total count, and filter by subject, level, topic and free-text search. | S | manual |
 | FR-31 | The user shall be able to add a question (subject, level, topic, text, 4 options, correct option, explanation); all text fields are required. New questions get a UUID id. | S | `useQuestions.test.tsx` (hook), manual (form) |
-| FR-32 | The user shall be able to edit a question; edited questions shall be flagged `userEdited` so a seed re-sync never overwrites them. | S | `useQuestions.test.tsx` |
-| FR-33 | The user shall be able to delete a question after a confirmation. | S | `useQuestions.test.tsx` (hook), manual |
+| FR-32 | The user shall be able to edit a question. Their edited copy replaces the built-in one in their browser. Moving a built-in question to another subject hides the original and keeps the copy. | S | `useQuestions.test.tsx` |
+| FR-33 | The user shall be able to delete a question after a confirmation. Deleting a built-in question is permanent in that browser. | S | `useQuestions.test.tsx` (hook), manual |
 | FR-34 | The user shall be able to reset the bank to the built-in questions after a confirmation; custom questions are discarded. | S | `useQuestions.test.tsx` |
 | FR-35 | Admin changes shall affect only the current browser and shall persist across reloads. | M | `useQuestions.test.tsx` |
 
-### 3.5 Question bank and seed synchronisation
+### 3.5 Question bank and the user's changes
 | ID | Requirement | Pri | Test |
 |---|---|---|---|
-| FR-40 | A first-time visitor shall receive the complete built-in bank. | M | `useQuestions.test.tsx` |
-| FR-41 | A returning visitor shall receive built-in questions that were added since their last visit, without duplicates and without losing their own questions. | M | `useQuestions.test.tsx` |
-| FR-42 | When `SEED_VERSION` increases, stored built-in questions shall be replaced by the current version (or removed if no longer built in); user-created and user-edited questions shall be kept. This runs once per version. | M | `useQuestions.test.tsx` |
+| FR-40 | The built-in questions shall be loaded from the site per subject, only when that subject is needed, and never copied into browser storage. | M | `useQuestions.test.tsx`, browser check |
+| FR-41 | Corrections, removals and new built-in questions shall reach every visitor after the next deploy, without any version number, and without losing the visitor's own changes. | M | `useQuestions.test.tsx` |
+| FR-42 | Browser storage shall hold only the user's own changes (added questions, edited copies, deleted ids). Data in the old format (a full copy of the bank) shall be converted once: added and edited questions kept, the copy removed. | M | `useQuestions.test.tsx` |
 | FR-43 | The application shall tolerate corrupt or malformed stored data (invalid JSON, `null`/non-question entries) by falling back to the built-in bank rather than crashing. | M | `useQuestions.test.tsx` |
 | FR-44 | The application shall keep working in memory if the browser refuses to store data (quota exceeded, storage disabled) for the question bank. | S | design, manual |
 
@@ -145,8 +144,7 @@ These rules are enforced automatically by `src/data/questions.test.ts` (**NFR-30
 ### 4.2 Stored data
 | `localStorage` key | Content |
 |---|---|
-| `quiz_questions` | Full question array (built-in plus user changes) |
-| `quiz_seed_version` | Seed version last applied |
+| `quiz_user_questions` | The user's own changes: added questions, edited copies of built-in ones, ids of deleted built-in ones |
 | `quiz_history` | Array of attempts, each embedding full copies of its questions |
 | `quiz_seen` | Per topic, the ids of questions already shown (oldest first), used to avoid repeats |
 
@@ -181,7 +179,6 @@ These rules are enforced automatically by `src/data/questions.test.ts` (**NFR-30
 | PR-04 | Hotfixes follow PR-01…PR-03 unchanged; there is no bypass. |
 | PR-05 | Merging to `main` **automatically deploys** to production via Cloudflare. No manual or local deployment, and no deployment credentials in GitHub. |
 | PR-06 | Commits and PRs carry no AI attribution (no co-author trailers or "generated with" lines). |
-| PR-07 | Changing or removing an existing built-in question requires bumping `SEED_VERSION` (FR-42). |
 
 ## 8. Acceptance criteria (release gate)
 A change is releasable when: CI is green (PR-03); the affected requirements' tests pass or have been exercised manually;
@@ -193,6 +190,5 @@ docs are updated; and, for data changes, the data tests pass without adding entr
 1. **Content quality:** the question bank was largely machine-generated. Two rounds of data checks found and fixed 59 questions with duplicate options, wrong answer keys or broken wording, so other errors may remain. Answer keys have not been independently reviewed.
 2. **Storage:** `quiz_history` stores full question copies without a size limit (a full browser store stops history saving, but the app keeps working); the bank itself uses roughly half of a typical `localStorage` quota.
 3. **Quiz length:** a quiz is 15 questions (fewer if the topic is smaller); there is no option to change the length and no timer.
-4. **Seed deletions in Admin:** deleting a built-in question is not permanent; it returns on the next load.
 5. **Accessibility** has not been formally audited.
 6. Tests do not cover the Admin form; Progress and History have only a subject-label test.

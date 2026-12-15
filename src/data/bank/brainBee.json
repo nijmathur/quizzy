@@ -1,0 +1,322 @@
+[
+  {
+    "id": "bb-1",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Neuron Structure",
+    "question": "What is the long tail-like fiber of a neuron that transmits signals away from the cell body?",
+    "options": [
+      "Dendrite",
+      "Axon",
+      "Synapse",
+      "Myelin sheath"
+    ],
+    "correctIndex": 1,
+    "explanation": "The axon conducts electrical impulses (action potentials) away from the cell body to other neurons or muscles."
+  },
+  {
+    "id": "bb-2",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Brain Structure",
+    "question": "Which brain part coordinates movement, balance, and fine motor skills?",
+    "options": [
+      "Cerebrum",
+      "Cerebellum",
+      "Brainstem",
+      "Hippocampus"
+    ],
+    "correctIndex": 1,
+    "explanation": "The cerebellum at the back of the brain coordinates voluntary movements, balance, posture, and fine motor control."
+  },
+  {
+    "id": "bb-3",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Neurotransmitters",
+    "question": "Which neurotransmitter is associated with reward, pleasure, and motivation?",
+    "options": [
+      "Serotonin",
+      "Dopamine",
+      "GABA",
+      "Acetylcholine"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dopamine is released in reward circuits of the brain, driving motivation, pleasure, and reinforcement learning."
+  },
+  {
+    "id": "bb-4",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Memory",
+    "question": "Which brain structure is crucial for forming new long-term memories?",
+    "options": [
+      "Amygdala",
+      "Cerebellum",
+      "Hippocampus",
+      "Thalamus"
+    ],
+    "correctIndex": 2,
+    "explanation": "The hippocampus (temporal lobe) converts short-term memories to long-term ones. Damage causes severe memory loss (anterograde amnesia)."
+  },
+  {
+    "id": "bb-5",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Nervous System",
+    "question": "Which branch of the autonomic nervous system triggers 'fight or flight'?",
+    "options": [
+      "Parasympathetic",
+      "Somatic",
+      "Sympathetic",
+      "Enteric"
+    ],
+    "correctIndex": 2,
+    "explanation": "The sympathetic nervous system activates 'fight or flight': increases heart rate, dilates pupils, redirects blood to muscles."
+  },
+  {
+    "id": "bb-6",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Synapses",
+    "question": "What is the tiny gap between two neurons where chemical signals are transmitted?",
+    "options": [
+      "Axon terminal",
+      "Synapse",
+      "Node of Ranvier",
+      "Dendrite"
+    ],
+    "correctIndex": 1,
+    "explanation": "The synapse (specifically the synaptic cleft) is the junction between neurons where neurotransmitters carry signals across the gap."
+  },
+  {
+    "id": "bb-7",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Brain Lobes",
+    "question": "Which lobe of the brain is primarily responsible for processing vision?",
+    "options": [
+      "Frontal lobe",
+      "Parietal lobe",
+      "Temporal lobe",
+      "Occipital lobe"
+    ],
+    "correctIndex": 3,
+    "explanation": "The occipital lobe at the back of the brain is the visual processing center. It interprets signals from the eyes."
+  },
+  {
+    "id": "bb-8",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Brain Lobes",
+    "question": "Which brain lobe handles decision-making, personality, and voluntary motor movement?",
+    "options": [
+      "Frontal lobe",
+      "Parietal lobe",
+      "Temporal lobe",
+      "Occipital lobe"
+    ],
+    "correctIndex": 0,
+    "explanation": "The frontal lobe (front of the brain) manages executive functions: planning, decision-making, personality, and voluntary motor control via the motor cortex."
+  },
+  {
+    "id": "bb-9",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Neurotransmitters",
+    "question": "Which neurotransmitter is the primary inhibitory transmitter in the brain, calming neural activity?",
+    "options": [
+      "Glutamate",
+      "Dopamine",
+      "Serotonin",
+      "GABA"
+    ],
+    "correctIndex": 3,
+    "explanation": "GABA (Gamma-Aminobutyric Acid) is the main inhibitory neurotransmitter in the brain. It reduces neuronal excitability. Many anxiety medications work by enhancing GABA's effects."
+  },
+  {
+    "id": "bb-10",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Nervous System",
+    "question": "What are the two main divisions of the human nervous system?",
+    "options": [
+      "Motor and sensory",
+      "Central and peripheral",
+      "Voluntary and involuntary",
+      "Somatic and autonomic"
+    ],
+    "correctIndex": 1,
+    "explanation": "The nervous system is divided into the Central Nervous System (CNS: brain and spinal cord) and the Peripheral Nervous System (PNS: all other nerves and ganglia)."
+  },
+  {
+    "id": "bb-11",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Neuron Structure",
+    "question": "What is the function of dendrites in a neuron?",
+    "options": [
+      "Transmit signals away from the cell body",
+      "Produce myelin",
+      "Receive incoming signals from other neurons",
+      "Generate energy for the neuron"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dendrites are branched extensions of the neuron that receive chemical signals (neurotransmitters) from other neurons at the synapse and transmit them toward the cell body."
+  },
+  {
+    "id": "bb-12",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Brain",
+    "question": "What is the corpus callosum?",
+    "options": [
+      "A brain chemical",
+      "A bundle of nerve fibers connecting the left and right hemispheres",
+      "The protective covering of the brain",
+      "A part of the brainstem"
+    ],
+    "correctIndex": 1,
+    "explanation": "The corpus callosum is a thick band of ~200–300 million nerve fibers connecting the left and right cerebral hemispheres, allowing them to communicate."
+  },
+  {
+    "id": "bb-13",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Neurotransmitters",
+    "question": "Which neurotransmitter is involved in muscle contraction and learning?",
+    "options": [
+      "Dopamine",
+      "Serotonin",
+      "Acetylcholine",
+      "GABA"
+    ],
+    "correctIndex": 2,
+    "explanation": "Acetylcholine (ACh) is essential for muscle contraction at neuromuscular junctions and also plays a role in learning, memory, and attention in the brain."
+  },
+  {
+    "id": "bb-14",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Brain",
+    "question": "What does the amygdala primarily control?",
+    "options": [
+      "Balance and coordination",
+      "Breathing and heart rate",
+      "Emotional responses especially fear and anxiety",
+      "Language production"
+    ],
+    "correctIndex": 2,
+    "explanation": "The amygdala (almond-shaped structure in the temporal lobe) is the brain's emotional processing center, especially for fear, anxiety, and the fight-or-flight response."
+  },
+  {
+    "id": "bb-15",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Myelin",
+    "question": "What is the function of the myelin sheath around an axon?",
+    "options": [
+      "Produces neurotransmitters",
+      "Receives signals from other neurons",
+      "Speeds up electrical signal transmission",
+      "Stores memories"
+    ],
+    "correctIndex": 2,
+    "explanation": "The myelin sheath is a fatty insulating layer that wraps around axons. It greatly speeds up signal transmission by allowing the electrical impulse to 'jump' between gaps (nodes of Ranvier)."
+  },
+  {
+    "id": "bb-16",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Nervous System",
+    "question": "The parasympathetic nervous system is responsible for which state?",
+    "options": [
+      "Fight or flight",
+      "Rest and digest",
+      "Extreme alertness",
+      "Pain response"
+    ],
+    "correctIndex": 1,
+    "explanation": "The parasympathetic nervous system promotes 'rest and digest' — slowing heart rate, stimulating digestion, and conserving energy. It is the complement to the sympathetic 'fight or flight' system."
+  },
+  {
+    "id": "bb-17",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Brain Development",
+    "question": "Which part of the brain is the last to fully develop, typically not until the mid-20s?",
+    "options": [
+      "Cerebellum",
+      "Brainstem",
+      "Prefrontal cortex",
+      "Occipital lobe"
+    ],
+    "correctIndex": 2,
+    "explanation": "The prefrontal cortex — responsible for decision-making, impulse control, and planning — is the last brain region to fully mature, typically not until around age 25."
+  },
+  {
+    "id": "bb-18",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Senses",
+    "question": "In which part of the eye are photoreceptors (rods and cones) located?",
+    "options": [
+      "Cornea",
+      "Lens",
+      "Iris",
+      "Retina"
+    ],
+    "correctIndex": 3,
+    "explanation": "The retina is the light-sensitive layer at the back of the eye. It contains rods (detect light/dark in low light) and cones (detect color in bright light), which convert light into nerve signals."
+  },
+  {
+    "id": "bb-19",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Neurological Conditions",
+    "question": "What condition involves a progressive loss of neurons, particularly affecting memory and cognition, most common in older adults?",
+    "options": [
+      "Parkinson's disease",
+      "Alzheimer's disease",
+      "Multiple sclerosis",
+      "Epilepsy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alzheimer's disease is the most common form of dementia, characterized by progressive neuronal death affecting memory, thinking, and behavior. Amyloid plaques and tau tangles are hallmarks."
+  },
+  {
+    "id": "bb-20",
+    "subject": "brainBee",
+    "level": "BB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Neuroplasticity",
+    "question": "What is neuroplasticity?",
+    "options": [
+      "The brain's ability to grow new skull bone",
+      "The brain's ability to change and reorganize itself by forming new neural connections",
+      "The hardness of brain tissue",
+      "The speed of electrical signals in the brain"
+    ],
+    "correctIndex": 1,
+    "explanation": "Neuroplasticity is the brain's remarkable ability to reorganize itself by forming new neural connections throughout life — enabling learning, memory formation, and recovery after injury."
+  }
+]

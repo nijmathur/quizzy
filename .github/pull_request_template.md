@@ -11,7 +11,6 @@
 
 - [ ] `npm run lint`, `npm test` and `npm run build` pass locally (CI re-checks; it is required to merge)
 - [ ] Tests added or updated for the behaviour I changed
-- [ ] If I corrected, changed or removed an existing question: I bumped `SEED_VERSION` in `src/hooks/useQuestions.ts`
 - [ ] If I touched question data: answer keys verified, no new entries needed in `src/data/knownDataIssues.ts`
 - [ ] If I added questions: I wrote them myself, or I have the right to publish them. I have said which in this PR (for example a link to the license or permission)
 - [ ] Docs updated if behaviour, structure or process changed (`README.md`, `docs/`, `AGENTS.md`)

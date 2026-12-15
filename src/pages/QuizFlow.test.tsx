@@ -5,7 +5,7 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import QuizPage from './QuizPage';
 import ResultsPage from './ResultsPage';
 import HistoryPage from './HistoryPage';
-import { SEED_VERSION, SEED_VERSION_KEY } from '../hooks/useQuestions';
+import { CHANGES_KEY } from '../hooks/useQuestions';
 import type { Question } from '../types';
 
 function mk(i: number, correctIndex: number): Question {
@@ -19,8 +19,7 @@ function mk(i: number, correctIndex: number): Question {
 // Two questions whose key is option A, one whose key is option B. Always clicking option A scores 2/3
 // regardless of the (random) shuffle order.
 function seedTopic() {
-  localStorage.setItem('quiz_questions', JSON.stringify([mk(1, 0), mk(2, 0), mk(3, 1)]));
-  localStorage.setItem(SEED_VERSION_KEY, String(SEED_VERSION));
+  localStorage.setItem(CHANGES_KEY, JSON.stringify({ custom: [mk(1, 0), mk(2, 0), mk(3, 1)], edited: {}, deleted: [] }));
 }
 
 function renderApp(path: string) {
@@ -43,7 +42,7 @@ describe('quiz flow', () => {
     renderApp('/quiz/math/MB1/Test%20Topic');
 
     for (let n = 1; n <= 3; n++) {
-      expect(screen.getByText(`Question ${n} of 3`)).toBeInTheDocument();
+      expect(await screen.findByText(`Question ${n} of 3`)).toBeInTheDocument();
       await user.click(screen.getByRole('button', { name: /A\.\s*Alpha/ }));
       expect(screen.getByText(/Correct!|Not quite\./)).toBeInTheDocument(); // explanation is revealed
       await user.click(screen.getByRole('button', { name: n < 3 ? /Next Question/ : /See Results/ }));
@@ -61,42 +60,43 @@ describe('quiz flow', () => {
     seedTopic();
     const user = userEvent.setup();
     renderApp('/quiz/math/MB1/Test%20Topic');
+    await screen.findByText('Question 1 of 3');
     await user.click(screen.getByRole('button', { name: /A\.\s*Alpha/ }));
     await user.click(screen.getByRole('button', { name: /B\.\s*Beta/ }));
     // still on question 1 of 3, and the answer revealed once
-    expect(screen.getByText('Question 1 of 3')).toBeInTheDocument();
+    expect(await screen.findByText('Question 1 of 3')).toBeInTheDocument();
     expect(screen.getAllByText(/Correct!|Not quite\./)).toHaveLength(1);
   });
 
-  it('shows a friendly message when a topic has no questions', () => {
+  it('shows a friendly message when a topic has no questions', async () => {
     seedTopic();
     renderApp('/quiz/math/MB1/Nope');
-    expect(screen.getByText('No questions found for this topic.')).toBeInTheDocument();
+    expect(await screen.findByText('No questions found for this topic.')).toBeInTheDocument();
   });
 
-  it('shows "Attempt not found" for an unknown results id', () => {
+  it('shows "Attempt not found" for an unknown results id', async () => {
     renderApp('/results/does-not-exist');
     expect(screen.getByText('Attempt not found.')).toBeInTheDocument();
   });
 
-  it('does not crash on a malformed URL escape in the topic', () => {
+  it('does not crash on a malformed URL escape in the topic', async () => {
     seedTopic();
     renderApp('/quiz/math/MB1/%E0%A4%A');
-    expect(screen.getByText('No questions found for this topic.')).toBeInTheDocument();
+    expect(await screen.findByText('No questions found for this topic.')).toBeInTheDocument();
   });
 
-  it('shows 15 questions from a bigger topic, and the next quiz on that topic picks different ones', () => {
+  it('shows 15 questions from a bigger topic, and the next quiz on that topic picks different ones', async () => {
     const many = Array.from({ length: 30 }, (_, i) => mk(100 + i, 0));
-    localStorage.setItem('quiz_questions', JSON.stringify(many));
-    localStorage.setItem(SEED_VERSION_KEY, String(SEED_VERSION));
+    localStorage.setItem(CHANGES_KEY, JSON.stringify({ custom: many, edited: {}, deleted: [] }));
 
     const first = renderApp('/quiz/math/MB1/Test%20Topic');
-    expect(screen.getByText('Question 1 of 15')).toBeInTheDocument();
+    expect(await screen.findByText('Question 1 of 15')).toBeInTheDocument();
     const seenAfterFirst: string[] = JSON.parse(localStorage.getItem('quiz_seen') ?? '{}')['math|MB1|Test Topic'];
     expect(seenAfterFirst).toHaveLength(15);
     first.unmount();
 
     renderApp('/quiz/math/MB1/Test%20Topic');
+    await screen.findByText('Question 1 of 15');
     const seenAfterSecond: string[] = JSON.parse(localStorage.getItem('quiz_seen') ?? '{}')['math|MB1|Test Topic'];
     expect(new Set(seenAfterSecond).size).toBe(30); // the second quiz used the other 15
   });

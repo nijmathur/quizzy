@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useQuestions } from '../hooks/useQuestions';
 import { SUBJECT_LABELS } from '../subjects';
+import { isSubject } from '../data/bank';
 
 const SUBJECTS = [
   {
@@ -72,7 +73,7 @@ const SUBJECTS = [
 export default function HomePage() {
   const [selectedSubject, setSelectedSubject] = useState<string | null>(null);
   const [selectedLevel, setSelectedLevel] = useState<string | null>(null);
-  const { getTopics } = useQuestions();
+  const { status, getTopics } = useQuestions(isSubject(selectedSubject) ? selectedSubject : undefined);
   const navigate = useNavigate();
 
   const subject = SUBJECTS.find(s => s.id === selectedSubject);
@@ -154,7 +155,15 @@ export default function HomePage() {
         </div>
       )}
 
-      {selectedLevel && topics.length === 0 && (
+      {selectedLevel && status === 'loading' && (
+        <p className="text-slate-500">Loading topics...</p>
+      )}
+
+      {selectedLevel && status === 'error' && (
+        <p className="text-slate-500">The questions could not be loaded. Check your connection and try again.</p>
+      )}
+
+      {selectedLevel && status === 'ready' && topics.length === 0 && (
         <p className="text-slate-500 italic">No questions found for this level. Add some in the Admin panel.</p>
       )}
     </div>

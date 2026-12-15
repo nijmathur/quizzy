@@ -18,7 +18,7 @@ describe('HomePage', () => {
     await user.click(screen.getByText('Science', { selector: 'div' }));
     await user.click(screen.getByRole('button', { name: /^JSC/ }));
     expect(screen.getByText('Select Topic')).toBeInTheDocument();
-    expect(screen.getByText('Plants')).toBeInTheDocument();
+    expect(await screen.findByText('Plants')).toBeInTheDocument();
   });
 });
 
