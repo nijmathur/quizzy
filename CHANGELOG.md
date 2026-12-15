@@ -16,6 +16,7 @@ All notable changes to this project are listed here, newest first. The format fo
 - GitHub secret scanning, push protection and Dependabot alerts turned on.
 
 ### Changed
+- The repository history was reset to a single commit and the repository was recreated. Pull request numbers start again at 1.
 - The runbook explains how to tell whether a merge deployed.
 - Screens use plain words instead of emoji and symbols. Subject names no longer say "Bee", and the app no longer names any specific competition organizer.
 - Progress and History now show the correct subject name (they used to say "Math Bee" for everything except science).
