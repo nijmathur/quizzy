@@ -17,7 +17,7 @@ questions with instant feedback and explanations, and track your progress over t
 
 | | |
 |---|---|
-| Quizzes | Choose subject, level and topic. Questions are shuffled. You see right or wrong straight away, with an explanation |
+| Quizzes | Choose subject, level and topic. Each quiz is 15 questions, and you get questions you haven't seen before until the topic is used up. You see right or wrong straight away, with an explanation |
 | Results | Score, percentage, a breakdown of every question with the correct answer, and "Try again" |
 | Progress | Best and last score and number of attempts per topic, with a one-click "Practice again" |
 | History | Every attempt, which you can review later or clear |

@@ -9,6 +9,7 @@ Short version: Quizzy does not collect personal information. There are no accoun
 The app saves a few things in your browser's local storage, on your own device only:
 
 - your quiz results and history
+- which questions you have already been shown in each topic, so the next quiz picks different ones
 - the questions you add or change
 - a version number for the built-in question set
 
