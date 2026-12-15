@@ -3725,7 +3725,7 @@
       "0"
     ],
     "correctIndex": 0,
-    "explanation": "The indexes are 0, 1, 2, 3 and 4, so the last item is at index 4."
+    "explanation": "The index numbers are 0, 1, 2, 3 and 4, so the last item has the number 4."
   },
   {
     "id": "cs-n214",
@@ -4157,7 +4157,7 @@
       "6"
     ],
     "correctIndex": 3,
-    "explanation": "grid[1] is the second row, [4, 5, 6], and index 2 in that row is 6."
+    "explanation": "grid[1] is the second row, [4, 5, 6], and position 2 in that row (counting from 0) is 6."
   },
   {
     "id": "cs-n241",
