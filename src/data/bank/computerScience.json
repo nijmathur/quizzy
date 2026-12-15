@@ -318,5 +318,6069 @@
     ],
     "correctIndex": 2,
     "explanation": "All computer data — text, images, sound, video — is ultimately stored and processed in binary (base 2), using only 0s and 1s, because electronic circuits represent two states: off (0) and on (1)."
+  },
+  {
+    "id": "cs-n1",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which part of a computer carries out the instructions of a program?",
+    "options": [
+      "Monitor",
+      "Mouse",
+      "Processor",
+      "Power supply"
+    ],
+    "correctIndex": 2,
+    "explanation": "The processor reads each instruction of a program and carries it out. The other parts do other jobs."
+  },
+  {
+    "id": "cs-n2",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What happens to the data held in RAM when the computer is turned off?",
+    "options": [
+      "It is erased",
+      "It is copied to the monitor",
+      "It is saved forever inside the CPU",
+      "It becomes a file on the desktop"
+    ],
+    "correctIndex": 0,
+    "explanation": "RAM is temporary memory. It needs power to hold data, so everything in it is lost when the power goes off."
+  },
+  {
+    "id": "cs-n3",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these keeps your files even after the computer is switched off?",
+    "options": [
+      "RAM",
+      "The CPU",
+      "The graphics card",
+      "A solid-state drive"
+    ],
+    "correctIndex": 3,
+    "explanation": "A solid-state drive is storage. Storage keeps data without power, unlike RAM."
+  },
+  {
+    "id": "cs-n4",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is the main job of the motherboard?",
+    "options": [
+      "It cools the processor",
+      "It connects the main parts so they can talk to each other",
+      "It stores all of your photos",
+      "It shows the picture on the screen"
+    ],
+    "correctIndex": 1,
+    "explanation": "The motherboard is the main circuit board. The CPU, RAM, storage and other parts all plug into it or connect through it."
+  },
+  {
+    "id": "cs-n5",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a GPU mainly designed to do?",
+    "options": [
+      "Store large files",
+      "Draw images, video and game graphics",
+      "Connect to Wi-Fi",
+      "Supply power to the computer"
+    ],
+    "correctIndex": 1,
+    "explanation": "A GPU is a graphics processing unit. It is built to produce the pictures you see on screen quickly."
+  },
+  {
+    "id": "cs-n6",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these is an input device?",
+    "options": [
+      "Printer",
+      "Speaker",
+      "Monitor",
+      "Microphone"
+    ],
+    "correctIndex": 3,
+    "explanation": "A microphone sends sound into the computer, so it is an input device. The others send information out."
+  },
+  {
+    "id": "cs-n7",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these is an output device?",
+    "options": [
+      "Speaker",
+      "Scanner",
+      "Mouse",
+      "Webcam"
+    ],
+    "correctIndex": 0,
+    "explanation": "A speaker takes sound from the computer and plays it out loud. The others send data into the computer."
+  },
+  {
+    "id": "cs-n8",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Why does a computer copy a program into RAM before running it?",
+    "options": [
+      "RAM is the only place a file can be deleted",
+      "RAM makes the program file smaller",
+      "RAM is much faster to read than storage, so the CPU can work quickly",
+      "RAM keeps the program safe after shutdown"
+    ],
+    "correctIndex": 2,
+    "explanation": "The CPU needs data very fast. RAM is far quicker than a drive, so running programs are held there."
+  },
+  {
+    "id": "cs-n9",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is the main job of an operating system?",
+    "options": [
+      "Only to protect the computer from viruses",
+      "Only to let you browse the web",
+      "To manage the hardware and let programs run",
+      "Only to store your photos"
+    ],
+    "correctIndex": 2,
+    "explanation": "The operating system sits between the hardware and your apps. It shares out memory, the CPU and devices so programs can run."
+  },
+  {
+    "id": "cs-n10",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these is an operating system?",
+    "options": [
+      "Linux",
+      "JPEG",
+      "Wi-Fi",
+      "Spreadsheet"
+    ],
+    "correctIndex": 0,
+    "explanation": "Linux is an operating system. JPEG is an image format, Wi-Fi is a wireless technology and a spreadsheet is a type of program."
+  },
+  {
+    "id": "cs-n11",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "A file whose name ends in .jpg is most likely which kind of file?",
+    "options": [
+      "A song",
+      "A program",
+      "A text note",
+      "A picture"
+    ],
+    "correctIndex": 3,
+    "explanation": "The .jpg ending is used for JPEG images, which are photos and other pictures."
+  },
+  {
+    "id": "cs-n12",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "A file whose name ends in .mp3 is most likely which kind of file?",
+    "options": [
+      "A video",
+      "A song or other audio",
+      "A spreadsheet",
+      "A web page"
+    ],
+    "correctIndex": 1,
+    "explanation": "MP3 is a common audio format used for music and other sound."
+  },
+  {
+    "id": "cs-n13",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Why do people use folders on a computer?",
+    "options": [
+      "To make files bigger",
+      "To group related files so they are easy to find",
+      "To protect files from all viruses",
+      "To make the CPU run faster"
+    ],
+    "correctIndex": 1,
+    "explanation": "Folders let you sort files into groups, like putting school work in one place and photos in another."
+  },
+  {
+    "id": "cs-n14",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these is software?",
+    "options": [
+      "Keyboard",
+      "Monitor",
+      "Hard drive",
+      "Web browser"
+    ],
+    "correctIndex": 3,
+    "explanation": "Software is a set of instructions you cannot touch. A web browser is a program, while the others are physical parts."
+  },
+  {
+    "id": "cs-n15",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these is hardware?",
+    "options": [
+      "Hard drive",
+      "Word processor",
+      "Operating system",
+      "Game app"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hardware is the physical part of a computer. A hard drive is a part you can hold, while the others are software."
+  },
+  {
+    "id": "cs-n16",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "How many bits are in one byte?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "One byte is a group of 8 bits."
+  },
+  {
+    "id": "cs-n17",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which list puts these units of storage in order from smallest to largest?",
+    "options": [
+      "Gigabyte, megabyte, kilobyte",
+      "Megabyte, kilobyte, gigabyte",
+      "Kilobyte, megabyte, gigabyte",
+      "Kilobyte, gigabyte, megabyte"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each step up is about a thousand times bigger: kilobyte, then megabyte, then gigabyte."
+  },
+  {
+    "id": "cs-n18",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these units can hold the most data?",
+    "options": [
+      "Terabyte",
+      "Byte",
+      "Kilobyte",
+      "Megabyte"
+    ],
+    "correctIndex": 0,
+    "explanation": "A terabyte is about a thousand gigabytes, so it is the largest unit listed."
+  },
+  {
+    "id": "cs-n19",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a bit in computing?",
+    "options": [
+      "A group of eight digits",
+      "A small chip on the motherboard",
+      "A kind of cable",
+      "A single 0 or 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "A bit is the smallest piece of data. It can only be 0 or 1."
+  },
+  {
+    "id": "cs-n20",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which digits does the binary number system use?",
+    "options": [
+      "0 to 9",
+      "0 and 1",
+      "1 and 2",
+      "A to Z"
+    ],
+    "correctIndex": 1,
+    "explanation": "Binary uses only two digits, 0 and 1. Computers store all data this way."
+  },
+  {
+    "id": "cs-n21",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is the number 5 written in binary?",
+    "options": [
+      "110",
+      "101",
+      "11",
+      "1001"
+    ],
+    "correctIndex": 1,
+    "explanation": "101 means 4 + 0 + 1, which is 5."
+  },
+  {
+    "id": "cs-n22",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What number does the binary value 11 stand for?",
+    "options": [
+      "2",
+      "11",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Binary 11 means 2 + 1, which is 3."
+  },
+  {
+    "id": "cs-n23",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which three steps does a CPU repeat again and again to run a program?",
+    "options": [
+      "Fetch, decode, execute",
+      "Print, scan, save",
+      "Copy, paste, delete",
+      "Open, close, shut down"
+    ],
+    "correctIndex": 0,
+    "explanation": "The CPU fetches an instruction from memory, works out what it means (decode) and then carries it out (execute)."
+  },
+  {
+    "id": "cs-n24",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Who is often called the first computer programmer for writing a program for Charles Babbage's Analytical Engine?",
+    "options": [
+      "Alan Turing",
+      "Bill Gates",
+      "Ada Lovelace",
+      "Grace Hopper"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ada Lovelace wrote notes in the 1840s that included an algorithm for the Analytical Engine, so she is often called the first programmer."
+  },
+  {
+    "id": "cs-n25",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Charles Babbage is known for designing which early machine?",
+    "options": [
+      "The Analytical Engine, a mechanical general-purpose computer",
+      "The first smartphone",
+      "The first web browser",
+      "The transistor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Babbage designed the Analytical Engine in the 1800s. It was a mechanical design with ideas that look like a modern computer."
+  },
+  {
+    "id": "cs-n26",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What were the first electronic computers of the 1940s, such as ENIAC, like?",
+    "options": [
+      "Small enough to fit in a pocket",
+      "About the size of a book",
+      "Slightly larger than a laptop",
+      "Huge, filling a whole room"
+    ],
+    "correctIndex": 3,
+    "explanation": "Early electronic computers used thousands of vacuum tubes and were so big that they filled large rooms."
+  },
+  {
+    "id": "cs-n27",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What did the transistor do for computers when it replaced vacuum tubes?",
+    "options": [
+      "It made computers larger and hotter",
+      "It made computers smaller, faster and more reliable",
+      "It added the first screens",
+      "It connected computers to the internet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Transistors are tiny and use little power, so computers could shrink a lot and work better."
+  },
+  {
+    "id": "cs-n28",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a USB port commonly used for?",
+    "options": [
+      "Playing sound through a wall socket",
+      "Connecting devices such as a keyboard, mouse or flash drive",
+      "Cooling the processor",
+      "Installing the operating system"
+    ],
+    "correctIndex": 1,
+    "explanation": "USB ports let you plug in many kinds of devices to send data or get power."
+  },
+  {
+    "id": "cs-n29",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which cable is commonly used to send both video and sound from a computer to a TV or monitor?",
+    "options": [
+      "Power cord",
+      "USB mouse cable",
+      "Phone line",
+      "HDMI cable"
+    ],
+    "correctIndex": 3,
+    "explanation": "HDMI carries digital picture and sound together over one cable."
+  },
+  {
+    "id": "cs-n30",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is an Ethernet port used for?",
+    "options": [
+      "Connecting a computer to a network with a cable",
+      "Plugging in a printer's ink",
+      "Connecting headphones",
+      "Charging a phone wirelessly"
+    ],
+    "correctIndex": 0,
+    "explanation": "An Ethernet port takes a network cable, which gives a wired connection to a router or switch."
+  },
+  {
+    "id": "cs-n31",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which technology is commonly used to link wireless headphones to a phone over a short distance?",
+    "options": [
+      "Ethernet",
+      "HDMI",
+      "Bluetooth",
+      "A modem"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bluetooth is a short-range wireless link used for headphones, speakers and similar devices."
+  },
+  {
+    "id": "cs-n32",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "The word \"app\" is short for which word?",
+    "options": [
+      "Apparatus",
+      "Appliance",
+      "Application",
+      "Approval"
+    ],
+    "correctIndex": 2,
+    "explanation": "An app is an application, a program made to do a task for the user."
+  },
+  {
+    "id": "cs-n33",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a device driver?",
+    "options": [
+      "Software that lets the operating system talk to a piece of hardware",
+      "A person who repairs computers",
+      "A cable that powers a printer",
+      "A part that spins inside a hard drive"
+    ],
+    "correctIndex": 0,
+    "explanation": "A driver is a small program that tells the operating system how to use a device such as a printer."
+  },
+  {
+    "id": "cs-n34",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a CPU cache?",
+    "options": [
+      "A folder for deleted files",
+      "A cable inside the case",
+      "A type of screen",
+      "A small, very fast memory close to the processor"
+    ],
+    "correctIndex": 3,
+    "explanation": "A cache keeps recently used data right next to the CPU so it can be reached faster than from RAM."
+  },
+  {
+    "id": "cs-n35",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is one main difference between an SSD and a traditional hard disk drive?",
+    "options": [
+      "An SSD has no moving parts",
+      "An SSD only works with printers",
+      "An SSD loses its data when turned off",
+      "An SSD can only store text"
+    ],
+    "correctIndex": 0,
+    "explanation": "An SSD stores data in chips, so it has no spinning parts. It is usually faster and quieter."
+  },
+  {
+    "id": "cs-n36",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "How does a traditional hard disk drive store data?",
+    "options": [
+      "On spinning magnetic disks",
+      "On a tiny screen",
+      "In the power supply",
+      "In the keyboard"
+    ],
+    "correctIndex": 0,
+    "explanation": "A hard disk drive has magnetic platters that spin while a head reads and writes data."
+  },
+  {
+    "id": "cs-n37",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What does the power supply inside a desktop computer do?",
+    "options": [
+      "It stores programs",
+      "It connects to Wi-Fi",
+      "It draws the pictures",
+      "It changes wall power into the power the parts need"
+    ],
+    "correctIndex": 3,
+    "explanation": "The power supply converts mains electricity into the lower voltages that computer parts can use."
+  },
+  {
+    "id": "cs-n38",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Why do computers have cooling fans?",
+    "options": [
+      "To help remove heat so the parts do not get too hot",
+      "To make the screen brighter",
+      "To store extra data",
+      "To play sound"
+    ],
+    "correctIndex": 0,
+    "explanation": "Processors and other parts make heat. Fans move air to keep them from overheating."
+  },
+  {
+    "id": "cs-n39",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "CPU speed is often given in gigahertz (GHz). What does this measure?",
+    "options": [
+      "How much data the hard drive holds",
+      "How many cycles the processor can do each second",
+      "How big the screen is",
+      "How loud the fan is"
+    ],
+    "correctIndex": 1,
+    "explanation": "One gigahertz is a billion cycles per second. It shows how fast the processor's clock ticks."
+  },
+  {
+    "id": "cs-n40",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is the benefit of a processor with several cores?",
+    "options": [
+      "It needs no power",
+      "It uses no RAM",
+      "It can work on more than one task at the same time",
+      "It makes files smaller"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each core can run its own set of instructions, so a multi-core CPU can handle several jobs at once."
+  },
+  {
+    "id": "cs-n41",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What does it mean to boot a computer?",
+    "options": [
+      "To start it up and load the operating system",
+      "To delete all its files",
+      "To connect it to a printer",
+      "To clean the screen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Booting is the start-up process. The computer checks its hardware and loads the operating system."
+  },
+  {
+    "id": "cs-n42",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is the main advantage of a laptop over a desktop computer?",
+    "options": [
+      "It never needs charging",
+      "It has no operating system",
+      "It cannot run apps",
+      "It is portable, with a screen, keyboard and battery built in"
+    ],
+    "correctIndex": 3,
+    "explanation": "A laptop packs the main parts into one carryable unit with its own battery."
+  },
+  {
+    "id": "cs-n43",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Why is a touchscreen called both an input and an output device?",
+    "options": [
+      "It shows information and also takes your touches",
+      "It makes sound and takes photos",
+      "It stores data and prints pages",
+      "It cools the processor and holds the files"
+    ],
+    "correctIndex": 0,
+    "explanation": "A touchscreen shows pictures (output) and senses where you touch (input)."
+  },
+  {
+    "id": "cs-n44",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What does a scanner do?",
+    "options": [
+      "Prints a page onto paper",
+      "Turns a paper page or photo into a digital file",
+      "Plays music",
+      "Charges the battery"
+    ],
+    "correctIndex": 1,
+    "explanation": "A scanner reads a paper document or picture and sends it to the computer as a digital image, so it is an input device."
+  },
+  {
+    "id": "cs-n45",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a pixel?",
+    "options": [
+      "A kind of virus",
+      "A cable that connects a screen",
+      "A part of the keyboard",
+      "The smallest dot of colour that makes up a picture on a screen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Screens and digital images are made of many tiny dots called pixels."
+  },
+  {
+    "id": "cs-n46",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What does screen resolution describe?",
+    "options": [
+      "The number of pixels shown across and down the screen",
+      "How fast the CPU is",
+      "How much RAM the screen has",
+      "How long the cable is"
+    ],
+    "correctIndex": 0,
+    "explanation": "Resolution gives the width and height of the display in pixels. More pixels usually means a sharper picture."
+  },
+  {
+    "id": "cs-n47",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "A file named notes.txt is inside a folder called School, which is inside a folder called Documents. Which path shows where it is?",
+    "options": [
+      "notes.txt/School/Documents",
+      "School/notes.txt/Documents",
+      "Documents/School/notes.txt",
+      "Documents/notes.txt/School"
+    ],
+    "correctIndex": 2,
+    "explanation": "A path lists folders from the outside in, ending with the file: Documents, then School, then notes.txt."
+  },
+  {
+    "id": "cs-n48",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What does cut and paste do to a file?",
+    "options": [
+      "Makes a second copy and keeps the first",
+      "Deletes it forever",
+      "Moves it from one place to another",
+      "Changes its type"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cut removes the file from its old spot and paste puts it in the new place, so it is moved."
+  },
+  {
+    "id": "cs-n49",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is the main purpose of putting files into a zip file?",
+    "options": [
+      "To make a file smaller and bundle files together",
+      "To make a file open faster in a game",
+      "To change a picture into a song",
+      "To connect to Wi-Fi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zipping compresses files so they take less space, and it can pack many files into one."
+  },
+  {
+    "id": "cs-n50",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these files is usually the biggest?",
+    "options": [
+      "A short text note",
+      "A one-page spreadsheet",
+      "A small icon",
+      "A full-length movie"
+    ],
+    "correctIndex": 3,
+    "explanation": "Video holds a lot of data for every second, so a full movie is much larger than text or small pictures."
+  },
+  {
+    "id": "cs-n51",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "About how many megabytes are in one gigabyte?",
+    "options": [
+      "10",
+      "1,000",
+      "100",
+      "1,000,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "A gigabyte is roughly one thousand megabytes."
+  },
+  {
+    "id": "cs-n52",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a USB flash drive used for?",
+    "options": [
+      "Cooling the CPU",
+      "Carrying files from one computer to another",
+      "Showing video",
+      "Printing pages"
+    ],
+    "correctIndex": 1,
+    "explanation": "A flash drive is a small, portable storage device that you plug into a USB port."
+  },
+  {
+    "id": "cs-n53",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What does a graphical user interface (GUI) use to let people control the computer?",
+    "options": [
+      "Only typed codes",
+      "Only voice commands",
+      "Only cables",
+      "Windows, icons, menus and a pointer"
+    ],
+    "correctIndex": 3,
+    "explanation": "A GUI lets you click and tap on pictures, windows and menus instead of typing commands."
+  },
+  {
+    "id": "cs-n54",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a command-line interface?",
+    "options": [
+      "A way to control the computer by typing text commands",
+      "A screen with large icons",
+      "A kind of mouse",
+      "A cable for a printer"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a command line you type instructions as text and the computer carries them out."
+  },
+  {
+    "id": "cs-n55",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "In which decade did personal computers start to become common in homes?",
+    "options": [
+      "1940s",
+      "1920s",
+      "1980s",
+      "2010s"
+    ],
+    "correctIndex": 2,
+    "explanation": "Small, affordable personal computers began appearing in homes and schools in the 1980s."
+  },
+  {
+    "id": "cs-n56",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Why is a smartphone considered a computer?",
+    "options": [
+      "Because it has a keyboard",
+      "Because it can make calls",
+      "It has a processor, memory, storage and runs programs",
+      "Because it has a camera"
+    ],
+    "correctIndex": 2,
+    "explanation": "A smartphone has the same basic parts as other computers: a CPU, memory and storage, plus an operating system and apps."
+  },
+  {
+    "id": "cs-n57",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a peripheral?",
+    "options": [
+      "An external device such as a mouse or printer that connects to a computer",
+      "The main chip of a computer",
+      "A type of virus",
+      "A software update"
+    ],
+    "correctIndex": 0,
+    "explanation": "A peripheral is a device outside the main computer that adds input, output or storage."
+  },
+  {
+    "id": "cs-n58",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is multitasking on a computer?",
+    "options": [
+      "Using two keyboards",
+      "Having two screens",
+      "Charging while using it",
+      "Running more than one program at the same time"
+    ],
+    "correctIndex": 3,
+    "explanation": "Multitasking means several programs are open and running together, with the operating system sharing the CPU's time."
+  },
+  {
+    "id": "cs-n59",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is machine code?",
+    "options": [
+      "A list of passwords",
+      "Binary instructions the CPU can run directly",
+      "A type of cable",
+      "A language only used on the web"
+    ],
+    "correctIndex": 1,
+    "explanation": "Machine code is made of 0s and 1s that the processor understands without translation."
+  },
+  {
+    "id": "cs-n60",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "The abacus is an early example of what?",
+    "options": [
+      "A game console",
+      "A printer",
+      "An operating system",
+      "A tool for counting and doing arithmetic"
+    ],
+    "correctIndex": 3,
+    "explanation": "The abacus is an ancient counting tool that uses beads to help with sums."
+  },
+  {
+    "id": "cs-n61",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "On most computers, which keyboard shortcut is used to copy selected text?",
+    "options": [
+      "Ctrl and V",
+      "Ctrl and Z",
+      "Ctrl and P",
+      "Ctrl and C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ctrl and C copies. Ctrl and V pastes, Ctrl and Z undoes and Ctrl and P prints."
+  },
+  {
+    "id": "cs-n62",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "Which of these is an operating system for phones and tablets?",
+    "options": [
+      "Photoshop",
+      "Chrome extension",
+      "Android",
+      "Notepad"
+    ],
+    "correctIndex": 2,
+    "explanation": "Android is an operating system for mobile devices. The other choices are apps or add-ons."
+  },
+  {
+    "id": "cs-n63",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What does the ending of a file name, such as .docx or .png, tell you?",
+    "options": [
+      "How old the file is",
+      "Who owns the file",
+      "The type of file and which program can open it",
+      "How many pages it has"
+    ],
+    "correctIndex": 2,
+    "explanation": "The file extension shows the format, which helps the computer pick the right program to open it."
+  },
+  {
+    "id": "cs-n64",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "A hard drive is labelled 500 GB. What does that number tell you?",
+    "options": [
+      "How much data it can store",
+      "How fast it spins",
+      "How long it will last",
+      "How much power it uses"
+    ],
+    "correctIndex": 0,
+    "explanation": "The label gives the storage capacity, meaning how much data the drive can hold."
+  },
+  {
+    "id": "cs-n65",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computer Basics",
+    "question": "What is a file on a computer?",
+    "options": [
+      "A type of cable",
+      "A part inside the processor",
+      "A folder that holds nothing",
+      "A named collection of data saved on a drive"
+    ],
+    "correctIndex": 3,
+    "explanation": "A file holds data such as a document, picture or song, and it has a name so you can find it."
+  },
+  {
+    "id": "cs-n66",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Which of these is the strongest password?",
+    "options": [
+      "pizza123",
+      "password",
+      "Tr33!Moon&Lamp#92",
+      "myname2012"
+    ],
+    "correctIndex": 2,
+    "explanation": "It is long and mixes letters, numbers and symbols without being a word or a name that is easy to guess."
+  },
+  {
+    "id": "cs-n67",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why is it risky to use the same password on many websites?",
+    "options": [
+      "If one site is hacked, attackers can try that password on your other accounts",
+      "Websites will ban you",
+      "It makes the computer slower",
+      "Passwords expire faster that way"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stolen passwords are often tried on other sites. A different password for each account limits the damage."
+  },
+  {
+    "id": "cs-n68",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does a password manager do?",
+    "options": [
+      "Chooses which websites you may visit",
+      "Deletes old accounts for you",
+      "Blocks all emails from strangers",
+      "Stores your passwords safely and can make strong ones for you"
+    ],
+    "correctIndex": 3,
+    "explanation": "A password manager keeps your passwords in an encrypted vault, so you only need to remember one main password."
+  },
+  {
+    "id": "cs-n69",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is two-factor authentication?",
+    "options": [
+      "Typing your password twice",
+      "Using two different proofs of identity to log in",
+      "Having two accounts on a site",
+      "Logging in on two devices at once"
+    ],
+    "correctIndex": 1,
+    "explanation": "It asks for something more than a password, such as a code from your phone, so a stolen password alone is not enough."
+  },
+  {
+    "id": "cs-n70",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Which of these is commonly used as a second factor when logging in?",
+    "options": [
+      "Your username",
+      "A code sent to your phone",
+      "A second copy of your password",
+      "Your email subject line"
+    ],
+    "correctIndex": 1,
+    "explanation": "A one-time code from your phone shows you have the device. It is different from the password you know."
+  },
+  {
+    "id": "cs-n71",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is phishing?",
+    "options": [
+      "Catching fish with a computer",
+      "Cleaning a computer's files",
+      "A way to speed up the internet",
+      "Sending fake messages to trick people into giving away private information"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phishing messages pretend to come from a trusted source to trick you into sharing passwords or other details."
+  },
+  {
+    "id": "cs-n72",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Which is a common warning sign of a phishing email?",
+    "options": [
+      "A message that pressures you to act now and has a strange link",
+      "A message from a friend with a normal subject",
+      "A newsletter you signed up for",
+      "A message with your correct name and no links"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phishing often creates panic or urgency and includes odd links or requests, so people act without thinking."
+  },
+  {
+    "id": "cs-n73",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "You get a message with a link you do not trust. What is the best thing to do?",
+    "options": [
+      "Click it quickly to see what it is",
+      "Forward it to all your friends",
+      "Do not click it, and tell a trusted adult",
+      "Reply with your password"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unknown links can lead to fake sites or malware. Leave it alone and ask a trusted adult."
+  },
+  {
+    "id": "cs-n74",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does a computer virus do?",
+    "options": [
+      "Makes the screen brighter",
+      "Speeds up downloads",
+      "Attaches itself to files or programs and spreads when they are run",
+      "Only appears on paper documents"
+    ],
+    "correctIndex": 2,
+    "explanation": "A virus hides inside other files or programs and copies itself when that file is opened or run."
+  },
+  {
+    "id": "cs-n75",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What makes a computer worm different from a typical virus?",
+    "options": [
+      "It spreads by itself across networks without needing you to open a file",
+      "It only works on paper",
+      "It cannot harm a computer",
+      "It needs a person to run it each time"
+    ],
+    "correctIndex": 0,
+    "explanation": "A worm copies itself from computer to computer over a network on its own."
+  },
+  {
+    "id": "cs-n76",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does ransomware do?",
+    "options": [
+      "Cleans your files",
+      "Shows adverts on a game",
+      "Gives you a free upgrade",
+      "Locks or scrambles your files and demands payment to unlock them"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ransomware holds your data hostage and asks for money in return for access."
+  },
+  {
+    "id": "cs-n77",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is spyware?",
+    "options": [
+      "A program that makes a computer faster",
+      "Malware that secretly watches what you do and sends the information to someone else",
+      "A tool that backs up your photos",
+      "A type of firewall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spyware hides on a device and collects information such as what you type or visit."
+  },
+  {
+    "id": "cs-n78",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is a Trojan horse in computing?",
+    "options": [
+      "A cable for charging",
+      "A speed test",
+      "Harmful software that pretends to be something useful or fun",
+      "A fast internet plan"
+    ],
+    "correctIndex": 2,
+    "explanation": "Like the story of the wooden horse, it looks harmless, but once you run it, it does damage."
+  },
+  {
+    "id": "cs-n79",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does the word malware mean?",
+    "options": [
+      "Software for making maps",
+      "A very fast processor",
+      "A type of password",
+      "Software made to harm a computer or steal from its user"
+    ],
+    "correctIndex": 3,
+    "explanation": "Malware is short for malicious software. Viruses, worms, ransomware and spyware are all types of malware."
+  },
+  {
+    "id": "cs-n80",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does antivirus software do?",
+    "options": [
+      "Scans for malware and removes or blocks it",
+      "Speeds up the internet",
+      "Makes new passwords",
+      "Backs up your photos"
+    ],
+    "correctIndex": 0,
+    "explanation": "Antivirus programs look for known malicious files and behaviour, then block or remove them."
+  },
+  {
+    "id": "cs-n81",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is encryption?",
+    "options": [
+      "Deleting a file",
+      "Copying a file to a USB drive",
+      "Turning data into a scrambled form that only someone with the key can read",
+      "Making a picture smaller"
+    ],
+    "correctIndex": 2,
+    "explanation": "Encryption scrambles data so that if someone intercepts it, they cannot make sense of it without the key."
+  },
+  {
+    "id": "cs-n82",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is the scrambled, unreadable result of encryption called?",
+    "options": [
+      "Plaintext",
+      "A firewall",
+      "Ciphertext",
+      "A cookie"
+    ],
+    "correctIndex": 2,
+    "explanation": "Plaintext is the readable message. After encryption it becomes ciphertext."
+  },
+  {
+    "id": "cs-n83",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "In encryption, what is a key used for?",
+    "options": [
+      "To lock and unlock the scrambled data",
+      "To open the computer case",
+      "To speed up the CPU",
+      "To print a message"
+    ],
+    "correctIndex": 0,
+    "explanation": "The key is the secret value that the method uses to scramble the data and to turn it back into something readable."
+  },
+  {
+    "id": "cs-n84",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "In HTTPS, what does the S stand for?",
+    "options": [
+      "Speed",
+      "Server",
+      "Storage",
+      "Secure"
+    ],
+    "correctIndex": 3,
+    "explanation": "HTTPS is HTTP with security added. The connection between your browser and the site is encrypted."
+  },
+  {
+    "id": "cs-n85",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why should you be careful when using free public Wi-Fi?",
+    "options": [
+      "Other people on the network may be able to see data that is not encrypted",
+      "It always blocks websites",
+      "It makes your battery explode",
+      "It deletes your files"
+    ],
+    "correctIndex": 0,
+    "explanation": "On a shared network, unprotected traffic can be watched by others. Avoid entering private details there."
+  },
+  {
+    "id": "cs-n86",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Which of these should you keep private online?",
+    "options": [
+      "Your favourite colour",
+      "Your favourite game",
+      "Your opinion on a movie",
+      "Your home address and phone number"
+    ],
+    "correctIndex": 3,
+    "explanation": "Your address and phone number could help a stranger find or contact you. Keep them private."
+  },
+  {
+    "id": "cs-n87",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Which is the safest kind of username for a child to choose?",
+    "options": [
+      "Your full name and birth year",
+      "A made-up name that does not show who you are",
+      "Your street name",
+      "Your school's name and your grade"
+    ],
+    "correctIndex": 1,
+    "explanation": "A made-up name does not reveal your real name, age or location."
+  },
+  {
+    "id": "cs-n88",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What are privacy settings on an app or website for?",
+    "options": [
+      "To make the app load faster",
+      "To change the colours",
+      "To control who can see what you share",
+      "To delete the app"
+    ],
+    "correctIndex": 2,
+    "explanation": "Privacy settings let you choose who can see your posts, photos and details."
+  },
+  {
+    "id": "cs-n89",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why is it important to install software updates?",
+    "options": [
+      "They often fix security weaknesses that attackers could use",
+      "They make the screen bigger",
+      "They delete your files",
+      "They only change the icons"
+    ],
+    "correctIndex": 0,
+    "explanation": "Updates often include fixes for security holes. Skipping them leaves known weaknesses open."
+  },
+  {
+    "id": "cs-n90",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is a security patch?",
+    "options": [
+      "A new cable",
+      "A small update that fixes a specific weakness or bug",
+      "A password written on a sticky note",
+      "A sticker over the webcam"
+    ],
+    "correctIndex": 1,
+    "explanation": "A patch is a small piece of software released to fix a particular problem, often a security flaw."
+  },
+  {
+    "id": "cs-n91",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is a backup?",
+    "options": [
+      "A faster processor",
+      "A password reset link",
+      "A second screen",
+      "An extra copy of your files kept in case the originals are lost or damaged"
+    ],
+    "correctIndex": 3,
+    "explanation": "A backup lets you get your files back after something like a crash, theft or ransomware."
+  },
+  {
+    "id": "cs-n92",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Which is a good backup habit?",
+    "options": [
+      "Keep the only copy on the same laptop",
+      "Keep a copy in a separate place, such as an external drive or cloud storage",
+      "Back up once and never check it",
+      "Delete the original after copying"
+    ],
+    "correctIndex": 1,
+    "explanation": "If the backup sits next to the original, one accident can destroy both. A separate copy is safer."
+  },
+  {
+    "id": "cs-n93",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is social engineering?",
+    "options": [
+      "Building a new social media site",
+      "Writing code for a game",
+      "Tricking people into giving up information or access by playing on trust",
+      "Fixing computer hardware"
+    ],
+    "correctIndex": 2,
+    "explanation": "Attackers target people instead of machines, using lies, pressure or friendliness to get what they want."
+  },
+  {
+    "id": "cs-n94",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Someone phones and says they are from tech support and asks for your password. What should you do?",
+    "options": [
+      "Give it to them so they can help",
+      "Tell them only the first half",
+      "Send it by text instead",
+      "Hang up, because real support will not ask for your password"
+    ],
+    "correctIndex": 3,
+    "explanation": "No genuine support person needs your password. This is a typical social engineering trick."
+  },
+  {
+    "id": "cs-n95",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is cyberbullying?",
+    "options": [
+      "Using the internet or devices to hurt, scare or embarrass someone",
+      "Playing a video game with friends",
+      "Fixing a slow computer",
+      "Sharing a funny video with permission"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cyberbullying is mean or harmful behaviour towards someone through messages, posts or other online tools."
+  },
+  {
+    "id": "cs-n96",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is a good first step if you are being cyberbullied?",
+    "options": [
+      "Reply with something worse",
+      "Delete your account and tell nobody",
+      "Save the messages as evidence and tell a trusted adult",
+      "Keep it secret for as long as possible"
+    ],
+    "correctIndex": 2,
+    "explanation": "Keeping proof and talking to an adult you trust helps you get support and get the behaviour stopped."
+  },
+  {
+    "id": "cs-n97",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is your digital footprint?",
+    "options": [
+      "The size of your shoes",
+      "The speed of your Wi-Fi",
+      "The trail of data and posts you leave online",
+      "A kind of computer virus"
+    ],
+    "correctIndex": 2,
+    "explanation": "Everything you post and do online adds to a record that can be seen later, so think before sharing."
+  },
+  {
+    "id": "cs-n98",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "An online friend you have never met in person asks you to meet. What should you do?",
+    "options": [
+      "Do not go, and tell a trusted adult right away",
+      "Go alone and keep it secret",
+      "Go if they seem nice",
+      "Invite them to your home"
+    ],
+    "correctIndex": 0,
+    "explanation": "People online may not be who they say they are. Tell an adult and do not meet without them."
+  },
+  {
+    "id": "cs-n99",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is spam?",
+    "options": [
+      "A tool that makes passwords",
+      "A kind of firewall",
+      "A game",
+      "Unwanted messages sent in large numbers, often adverts or scams"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spam is junk mail or messages sent to many people. Some spam carries scams or links to harmful sites."
+  },
+  {
+    "id": "cs-n100",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "A pop-up says you have won a free phone and asks you to click. What is the best response?",
+    "options": [
+      "Click it right away before it is gone",
+      "Close it without clicking and tell an adult if needed",
+      "Enter your address to claim the prize",
+      "Share it with your friends"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fake prize pop-ups are a common trick to spread malware or collect your details."
+  },
+  {
+    "id": "cs-n101",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why is downloading programs from unknown websites risky?",
+    "options": [
+      "They might hide malware",
+      "They always cost money",
+      "They use more electricity",
+      "They only work on old computers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Software from untrusted places can contain malware. Use official stores and trusted sources."
+  },
+  {
+    "id": "cs-n102",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "A Caesar cipher shifts every letter forward by 1. What does CAT become?",
+    "options": [
+      "BZS",
+      "DCU",
+      "CBU",
+      "DBU"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each letter moves one step on: C becomes D, A becomes B and T becomes U, giving DBU."
+  },
+  {
+    "id": "cs-n103",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "A message was written with a Caesar cipher that shifts each letter forward by 1. What is IFMMP when decoded?",
+    "options": [
+      "HELLO",
+      "JGNNQ",
+      "HELLP",
+      "GDKKN"
+    ],
+    "correctIndex": 0,
+    "explanation": "Move each letter back by one: I to H, F to E, M to L, M to L and P to O, which spells HELLO."
+  },
+  {
+    "id": "cs-n104",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Which change makes a password harder to guess?",
+    "options": [
+      "Making it shorter",
+      "Using only lowercase letters",
+      "Making it longer and mixing different kinds of characters",
+      "Using your birthday"
+    ],
+    "correctIndex": 2,
+    "explanation": "Longer passwords with a mix of characters have many more possible combinations, so guessing takes much longer."
+  },
+  {
+    "id": "cs-n105",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is a brute-force attack?",
+    "options": [
+      "Breaking a computer screen",
+      "Sending a lot of spam",
+      "Trying many password guesses until one works",
+      "Copying a website's design"
+    ],
+    "correctIndex": 2,
+    "explanation": "A brute-force attack tries large numbers of possible passwords. Long, random passwords make it take far too long."
+  },
+  {
+    "id": "cs-n106",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why is a single common word, like \"sunshine\", a weak password?",
+    "options": [
+      "It is easy for a program that tries word lists to guess",
+      "It has too many letters",
+      "It uses lowercase letters",
+      "It is too hard to type"
+    ],
+    "correctIndex": 0,
+    "explanation": "Attackers use lists of common words and names, so a simple word is found quickly."
+  },
+  {
+    "id": "cs-n107",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is a hacker, in the general sense?",
+    "options": [
+      "A person who sells computers",
+      "A person who types very fast",
+      "A person who builds keyboards",
+      "Someone who gets into computer systems, sometimes without permission"
+    ],
+    "correctIndex": 3,
+    "explanation": "The word usually means someone who breaks into systems. Some hackers do it illegally and some do it to help."
+  },
+  {
+    "id": "cs-n108",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does an ethical hacker do?",
+    "options": [
+      "Steals data to sell",
+      "Tests systems for weaknesses with permission so they can be fixed",
+      "Spreads viruses for fun",
+      "Deletes websites"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ethical hackers are hired or allowed to look for security holes so the owners can repair them."
+  },
+  {
+    "id": "cs-n109",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What happens in a DDoS attack?",
+    "options": [
+      "A password is guessed",
+      "A flood of traffic overwhelms a website so people cannot use it",
+      "A file is encrypted for ransom",
+      "An email is forged"
+    ],
+    "correctIndex": 1,
+    "explanation": "Many devices send requests at once until the target server cannot keep up and normal users are blocked."
+  },
+  {
+    "id": "cs-n110",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does a keylogger do?",
+    "options": [
+      "Cools the keyboard",
+      "Fixes broken keys",
+      "Locks a door",
+      "Secretly records the keys you press"
+    ],
+    "correctIndex": 3,
+    "explanation": "A keylogger captures everything you type, which can include passwords and private messages."
+  },
+  {
+    "id": "cs-n111",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "A phone unlocks with your fingerprint. What is this kind of security called?",
+    "options": [
+      "Biometrics",
+      "Encryption",
+      "Phishing",
+      "Spam filtering"
+    ],
+    "correctIndex": 0,
+    "explanation": "Biometrics use something about your body, such as a fingerprint or face, to prove who you are."
+  },
+  {
+    "id": "cs-n112",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why should you set a screen lock on your phone or tablet?",
+    "options": [
+      "It makes the battery last longer",
+      "It lets you play music",
+      "It stops other people from using your device if they pick it up",
+      "It speeds up apps"
+    ],
+    "correctIndex": 2,
+    "explanation": "A lock keeps your messages, photos and accounts private if the device is lost or left unattended."
+  },
+  {
+    "id": "cs-n113",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "You receive an email attachment from someone you do not know. What should you do?",
+    "options": [
+      "Open it to see what it is",
+      "Forward it to a friend",
+      "Do not open it, because attachments can carry malware",
+      "Save it to your desktop"
+    ],
+    "correctIndex": 2,
+    "explanation": "Attachments from unknown senders are a common way to spread malware, so do not open them."
+  },
+  {
+    "id": "cs-n114",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Who is it generally okay to share your passwords with?",
+    "options": [
+      "A parent or guardian you trust",
+      "Any friend who asks",
+      "People you meet in a game",
+      "Anyone who says they are from the website"
+    ],
+    "correctIndex": 0,
+    "explanation": "Passwords should be kept secret, and the only people you might share them with are a parent or guardian."
+  },
+  {
+    "id": "cs-n115",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "A text says your account is locked and you must tap a link to fix it. What is the best move?",
+    "options": [
+      "Tap the link fast",
+      "Reply with your password",
+      "Forward it to your contacts",
+      "Ignore the link and check by going to the real website or app yourself"
+    ],
+    "correctIndex": 3,
+    "explanation": "Such texts are usually phishing. Go to the official site yourself instead of using the link."
+  },
+  {
+    "id": "cs-n116",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "How can you spot a fake website that looks like a real one?",
+    "options": [
+      "Check the address carefully for spelling changes or odd endings",
+      "It always has a red background",
+      "It loads slowly",
+      "It has more pictures"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fake sites often use web addresses that are close to the real one but with a small change. Reading the address carefully helps."
+  },
+  {
+    "id": "cs-n117",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why should you log out when you finish using a shared or school computer?",
+    "options": [
+      "It saves electricity",
+      "So the next person cannot use your accounts",
+      "It makes the computer faster",
+      "It deletes the computer's files"
+    ],
+    "correctIndex": 1,
+    "explanation": "If you stay logged in, the next user could read your messages or act as you."
+  },
+  {
+    "id": "cs-n118",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does private (incognito) browsing do?",
+    "options": [
+      "Hides you from your internet provider and every website",
+      "Makes websites safe",
+      "Blocks all malware",
+      "Does not save your browsing history on that device"
+    ],
+    "correctIndex": 3,
+    "explanation": "It only stops your own device from keeping history. Websites and network owners may still see what you do."
+  },
+  {
+    "id": "cs-n119",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What are cookies on a website?",
+    "options": [
+      "Small files a website stores in your browser to remember things about you",
+      "Viruses that eat files",
+      "Programs that cool a computer",
+      "Secret passwords for the site owner"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cookies can remember your login or settings, but some are also used to track what you do across sites."
+  },
+  {
+    "id": "cs-n120",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What does a VPN do?",
+    "options": [
+      "Makes your computer faster",
+      "Sends your internet traffic through an encrypted connection",
+      "Removes all viruses",
+      "Stops all adverts"
+    ],
+    "correctIndex": 1,
+    "explanation": "A VPN creates an encrypted link between your device and a VPN server, which protects your traffic on the way."
+  },
+  {
+    "id": "cs-n121",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What should you think about before posting a photo online?",
+    "options": [
+      "Whether it shows private details like your address or school",
+      "Only how many likes it will get",
+      "How big the file is",
+      "What time of day it is"
+    ],
+    "correctIndex": 0,
+    "explanation": "Photos can show house numbers, uniforms or locations that reveal more about you than you meant to share."
+  },
+  {
+    "id": "cs-n122",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "You see a shocking story online. What is a good way to check if it is true?",
+    "options": [
+      "Share it first and check later",
+      "Believe it if many people like it",
+      "Check whether trusted sources report the same thing",
+      "Trust it because it has a photo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Comparing with reliable sources helps you spot false or misleading information."
+  },
+  {
+    "id": "cs-n123",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is a passphrase?",
+    "options": [
+      "A short word",
+      "A code word that can be seen on a screen",
+      "A number sent by SMS",
+      "A long password made of several random words"
+    ],
+    "correctIndex": 3,
+    "explanation": "A passphrase uses several unrelated words. It is long, so it is hard to guess and can be easier to remember."
+  },
+  {
+    "id": "cs-n124",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "You think someone has broken into one of your accounts. What should you do?",
+    "options": [
+      "Do nothing and hope it stops",
+      "Change the password right away and tell a trusted adult",
+      "Post about it online",
+      "Delete your computer"
+    ],
+    "correctIndex": 1,
+    "explanation": "A new password stops the intruder from getting back in, and an adult can help with the next steps."
+  },
+  {
+    "id": "cs-n125",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why is it safer to download apps from an official app store?",
+    "options": [
+      "The apps there are checked more carefully than random websites",
+      "The apps there are free",
+      "The apps there never need updates",
+      "The apps there are smaller"
+    ],
+    "correctIndex": 0,
+    "explanation": "Official stores review apps and remove harmful ones, which lowers the chance of malware."
+  },
+  {
+    "id": "cs-n126",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Which of these is the safest thing to share with someone you only know online?",
+    "options": [
+      "Your home address",
+      "Your school timetable",
+      "The name of a game you like",
+      "Your phone number"
+    ],
+    "correctIndex": 2,
+    "explanation": "A favourite game does not help anyone find or contact you, unlike an address, timetable or phone number."
+  },
+  {
+    "id": "cs-n127",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Multi-factor authentication combines different kinds of proof. Which pair is an example?",
+    "options": [
+      "A password you know and a code from a device you have",
+      "Two passwords you know",
+      "Your username and your email",
+      "Two different usernames"
+    ],
+    "correctIndex": 0,
+    "explanation": "Using two different types of proof, such as something you know and something you have, makes it harder for an attacker."
+  },
+  {
+    "id": "cs-n128",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "Why is encryption used when people send private messages?",
+    "options": [
+      "To make messages arrive faster",
+      "To make messages longer",
+      "So only the people meant to read them can understand them",
+      "To remove spelling mistakes"
+    ],
+    "correctIndex": 2,
+    "explanation": "If the message is intercepted, it looks like nonsense to anyone who does not have the key."
+  },
+  {
+    "id": "cs-n129",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is a botnet?",
+    "options": [
+      "A kind of fishing net",
+      "A group of infected computers controlled remotely by an attacker",
+      "A fast network cable",
+      "A safe chat room"
+    ],
+    "correctIndex": 1,
+    "explanation": "Malware turns many devices into bots that an attacker can command together, for example to send spam or run a DDoS attack."
+  },
+  {
+    "id": "cs-n130",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "What is spear phishing?",
+    "options": [
+      "A phishing attack aimed at a specific person using details about them",
+      "A phishing email sent to everyone",
+      "A kind of firewall",
+      "A fishing game"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spear phishing is personalised. The attacker uses facts about you to make the fake message look believable."
+  },
+  {
+    "id": "cs-n131",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cybersecurity",
+    "question": "A website asks for permission to use your camera, but it has no reason to need it. What should you do?",
+    "options": [
+      "Click Allow to continue",
+      "Allow it only for a minute",
+      "Ask your friends",
+      "Deny the request"
+    ],
+    "correctIndex": 3,
+    "explanation": "Only allow camera or microphone access when it is needed for what you are doing."
+  },
+  {
+    "id": "cs-n132",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What best describes the internet?",
+    "options": [
+      "A single big computer in one building",
+      "A website owned by one company",
+      "A worldwide network of connected networks",
+      "A type of web browser"
+    ],
+    "correctIndex": 2,
+    "explanation": "The internet is made of many smaller networks linked together so that devices can share data around the world."
+  },
+  {
+    "id": "cs-n133",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is the difference between the World Wide Web and the internet?",
+    "options": [
+      "The web is a service of linked pages that runs on the internet",
+      "They are exactly the same thing",
+      "The web is the cables and the internet is the pages",
+      "The internet runs on top of the web"
+    ],
+    "correctIndex": 0,
+    "explanation": "The internet is the network. The web is one of the things that uses it, along with email and other services."
+  },
+  {
+    "id": "cs-n134",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is the purpose of an IP address?",
+    "options": [
+      "To hold a user's password",
+      "To list a person's favourite sites",
+      "To store a webpage",
+      "To identify a device on a network so data can be sent to it"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each device on a network has an address so that other devices know where to send data."
+  },
+  {
+    "id": "cs-n135",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Which of these is a valid IPv4 address?",
+    "options": [
+      "300.12.5.1",
+      "172.16.0.8",
+      "10.20.30",
+      "1.2.3.4.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "A valid IPv4 address has exactly four parts, each between 0 and 255."
+  },
+  {
+    "id": "cs-n136",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does DNS do?",
+    "options": [
+      "Blocks viruses",
+      "Stores your emails",
+      "Makes the internet faster",
+      "Turns website names into IP addresses"
+    ],
+    "correctIndex": 3,
+    "explanation": "DNS works like a phone book for the internet. It looks up the IP address that belongs to a name."
+  },
+  {
+    "id": "cs-n137",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does DNS stand for?",
+    "options": [
+      "Domain Name System",
+      "Digital Network Service",
+      "Data Name Server",
+      "Direct Network Signal"
+    ],
+    "correctIndex": 0,
+    "explanation": "DNS stands for Domain Name System."
+  },
+  {
+    "id": "cs-n138",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Which part of the address www.example.com is the domain name?",
+    "options": [
+      "www",
+      "The slash",
+      "example.com",
+      "The dot at the end"
+    ],
+    "correctIndex": 2,
+    "explanation": "A domain name is the human-friendly name of a website, and here it is example.com."
+  },
+  {
+    "id": "cs-n139",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "In the domain name school.org, what is the .org part called?",
+    "options": [
+      "A password",
+      "A packet",
+      "A top-level domain",
+      "A router"
+    ],
+    "correctIndex": 2,
+    "explanation": "The last part of a domain name, such as .org or .com, is the top-level domain."
+  },
+  {
+    "id": "cs-n140",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "In the web address https://www.example.com/games, what does the https:// at the start show?",
+    "options": [
+      "The protocol used to fetch the page",
+      "The country of the site",
+      "The owner's name",
+      "The size of the page"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first part of a URL gives the protocol, which is the set of rules the browser uses to talk to the server."
+  },
+  {
+    "id": "cs-n141",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is a web browser?",
+    "options": [
+      "A cable that connects to the internet",
+      "A type of virus",
+      "A search tool only",
+      "A program used to find and display web pages"
+    ],
+    "correctIndex": 3,
+    "explanation": "A browser asks servers for pages and shows them on your screen."
+  },
+  {
+    "id": "cs-n142",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does a web server do?",
+    "options": [
+      "Draws the screen on your device",
+      "Stores websites and sends pages to browsers that ask for them",
+      "Prints web pages",
+      "Connects your keyboard"
+    ],
+    "correctIndex": 1,
+    "explanation": "A web server is a computer that keeps website files and sends them when a browser makes a request."
+  },
+  {
+    "id": "cs-n143",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "In the client-server model, what is the client?",
+    "options": [
+      "The computer that stores all the data",
+      "A kind of cable",
+      "The device that asks for something, such as your browser",
+      "A security guard program"
+    ],
+    "correctIndex": 2,
+    "explanation": "The client makes the request. The server receives it and sends back a response."
+  },
+  {
+    "id": "cs-n144",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "When you click a link, your browser sends a message to a server asking for the page. What is this message called?",
+    "options": [
+      "A request",
+      "A virus",
+      "A password",
+      "A cookie jar"
+    ],
+    "correctIndex": 0,
+    "explanation": "The browser makes an HTTP request, and the server answers with a response."
+  },
+  {
+    "id": "cs-n145",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does the error code 404 mean when you visit a website?",
+    "options": [
+      "The site is very fast",
+      "You need a password",
+      "The page could not be found",
+      "The site is safe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Error 404 means the server could not find the page that was asked for."
+  },
+  {
+    "id": "cs-n146",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does a router do?",
+    "options": [
+      "It stores web pages",
+      "It makes passwords",
+      "It sends data between networks, such as your home network and the internet",
+      "It prints documents"
+    ],
+    "correctIndex": 2,
+    "explanation": "A router looks at where data is going and passes it along towards its destination, linking different networks."
+  },
+  {
+    "id": "cs-n147",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does a network switch do on a local network?",
+    "options": [
+      "Turns the internet on and off",
+      "Connects devices on the same network and sends data to the right one",
+      "Cleans malware",
+      "Changes web addresses"
+    ],
+    "correctIndex": 1,
+    "explanation": "A switch links wired devices together in a LAN, and it passes each piece of data only to the device it is meant for."
+  },
+  {
+    "id": "cs-n148",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is the job of a modem in a home?",
+    "options": [
+      "It connects the home to the internet provider's line",
+      "It plays music",
+      "It stores files",
+      "It draws the screen"
+    ],
+    "correctIndex": 0,
+    "explanation": "A modem turns the signal from the provider's line into data your network can use, and back again."
+  },
+  {
+    "id": "cs-n149",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "A network that connects computers in one school building is most likely a what?",
+    "options": [
+      "WAN",
+      "Planet network",
+      "Single cable",
+      "LAN"
+    ],
+    "correctIndex": 3,
+    "explanation": "A LAN, or local area network, covers a small area such as a home, a classroom or a school."
+  },
+  {
+    "id": "cs-n150",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Which type of network would connect offices in two different countries?",
+    "options": [
+      "LAN",
+      "WAN",
+      "A single cable",
+      "USB"
+    ],
+    "correctIndex": 1,
+    "explanation": "A WAN, or wide area network, covers a large distance such as between cities or countries. The internet is the biggest one."
+  },
+  {
+    "id": "cs-n151",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does a phone's hotspot feature do?",
+    "options": [
+      "Heats up the phone",
+      "Locks the screen",
+      "Blocks adverts",
+      "Shares the phone's mobile data connection with other devices"
+    ],
+    "correctIndex": 3,
+    "explanation": "A hotspot lets other devices use the phone's cellular connection to get online."
+  },
+  {
+    "id": "cs-n152",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does Wi-Fi do?",
+    "options": [
+      "Charges devices",
+      "Connects devices to a network using radio waves instead of cables",
+      "Makes passwords",
+      "Deletes files"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wi-Fi sends data wirelessly between devices and a router."
+  },
+  {
+    "id": "cs-n153",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is the name of a Wi-Fi network, as shown in the list of available networks, called?",
+    "options": [
+      "SSID",
+      "Domain",
+      "Packet",
+      "Cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "The network name that you pick from the list is called the SSID."
+  },
+  {
+    "id": "cs-n154",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does bandwidth measure?",
+    "options": [
+      "How loud a computer is",
+      "How long a cable is",
+      "How much data can be sent over a connection in a given time",
+      "How many websites exist"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bandwidth is the capacity of a connection. Higher bandwidth lets more data flow each second."
+  },
+  {
+    "id": "cs-n155",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does latency mean on a network?",
+    "options": [
+      "The size of a file",
+      "The number of users",
+      "The delay before data starts to arrive",
+      "The strength of a password"
+    ],
+    "correctIndex": 2,
+    "explanation": "Latency is the time it takes for data to travel to its destination and back, often measured in milliseconds."
+  },
+  {
+    "id": "cs-n156",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Internet speeds are often given in Mbps. What does Mbps stand for?",
+    "options": [
+      "Megabits per second",
+      "Megabytes per minute",
+      "Memory bits per signal",
+      "Machines per server"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mbps means megabits per second, which says how many million bits can be sent each second."
+  },
+  {
+    "id": "cs-n157",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "For playing an online game, which is better?",
+    "options": [
+      "High latency",
+      "A larger screen",
+      "A longer cable",
+      "Low latency"
+    ],
+    "correctIndex": 3,
+    "explanation": "Low latency means little delay, so your moves reach the game server quickly."
+  },
+  {
+    "id": "cs-n158",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is a packet?",
+    "options": [
+      "A box that holds a router",
+      "A small chunk of data sent over a network",
+      "A kind of password",
+      "A type of cable"
+    ],
+    "correctIndex": 1,
+    "explanation": "Data on the internet is split into small packets. Each one carries part of the data plus address information."
+  },
+  {
+    "id": "cs-n159",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Why is data split into packets before it is sent across the internet?",
+    "options": [
+      "So packets can take different routes and be put back together",
+      "To make it look nicer",
+      "To make it smaller than a bit",
+      "Because cables can only carry one letter"
+    ],
+    "correctIndex": 0,
+    "explanation": "Small packets can travel by different paths and be reassembled at the destination, which uses the network more efficiently."
+  },
+  {
+    "id": "cs-n160",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What usually happens if a packet is lost on the way?",
+    "options": [
+      "The whole computer shuts down",
+      "The internet stops for everyone",
+      "The file is deleted",
+      "The missing packet can be sent again"
+    ],
+    "correctIndex": 3,
+    "explanation": "Network protocols notice that something is missing and ask for that packet to be re-sent."
+  },
+  {
+    "id": "cs-n161",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is the job of the TCP protocol?",
+    "options": [
+      "To make sure data arrives complete and in the right order",
+      "To pick a web colour",
+      "To make a webpage",
+      "To draw pictures"
+    ],
+    "correctIndex": 0,
+    "explanation": "TCP breaks data into packets, checks that all of them arrive and puts them back in order."
+  },
+  {
+    "id": "cs-n162",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is an ISP?",
+    "options": [
+      "A kind of cable",
+      "A password",
+      "A company that provides internet access",
+      "A web browser"
+    ],
+    "correctIndex": 2,
+    "explanation": "ISP stands for Internet Service Provider. It sells connections that let homes and businesses reach the internet."
+  },
+  {
+    "id": "cs-n163",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Which of these is a correctly formed email address?",
+    "options": [
+      "maya.example.com",
+      "maya@@example",
+      "www.maya.com",
+      "maya@example.com"
+    ],
+    "correctIndex": 3,
+    "explanation": "An email address has a user name, then an @ sign, then the domain of the mail service."
+  },
+  {
+    "id": "cs-n164",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "In an email, what does Bcc do?",
+    "options": [
+      "Sends a copy to people without showing their address to the other recipients",
+      "Scans for viruses",
+      "Deletes the message",
+      "Makes the email bigger"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bcc is blind carbon copy. The people in that field get the message, but others cannot see that they did."
+  },
+  {
+    "id": "cs-n165",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is an email attachment?",
+    "options": [
+      "A password",
+      "A file sent along with an email message",
+      "A spam filter",
+      "An email address"
+    ],
+    "correctIndex": 1,
+    "explanation": "An attachment is a document, photo or other file that travels with the email."
+  },
+  {
+    "id": "cs-n166",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is cloud computing?",
+    "options": [
+      "Predicting the weather",
+      "Using computers and storage over the internet instead of only your own device",
+      "Computers built from clouds",
+      "A program that cleans your screen"
+    ],
+    "correctIndex": 1,
+    "explanation": "The cloud means computers in remote data centres that you reach over the internet to store data or run programs."
+  },
+  {
+    "id": "cs-n167",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is one benefit of storing files in the cloud?",
+    "options": [
+      "Files can never be deleted",
+      "You can reach them from many devices with an internet connection",
+      "They need no internet",
+      "They are always free"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cloud files sit on remote servers, so you can open them from a phone, a laptop or a school computer."
+  },
+  {
+    "id": "cs-n168",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is a data centre?",
+    "options": [
+      "A place where web pages are printed",
+      "A school for computers",
+      "A shop that sells cables",
+      "A building full of servers and storage that keep websites and cloud services running"
+    ],
+    "correctIndex": 3,
+    "explanation": "Data centres hold many servers, along with power and cooling, to run online services."
+  },
+  {
+    "id": "cs-n169",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Which early network of the 1960s and 1970s is seen as a forerunner of the internet?",
+    "options": [
+      "ARPANET",
+      "Facebook",
+      "Wi-Fi",
+      "The World Wide Web"
+    ],
+    "correctIndex": 0,
+    "explanation": "ARPANET linked a few research computers together and tested ideas that the internet later used."
+  },
+  {
+    "id": "cs-n170",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Who invented the World Wide Web?",
+    "options": [
+      "Alan Turing",
+      "Ada Lovelace",
+      "Tim Berners-Lee",
+      "Charles Babbage"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tim Berners-Lee created the web at CERN around 1989 to 1991, with web pages linked by hyperlinks."
+  },
+  {
+    "id": "cs-n171",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "In which decade did the web become available to the general public?",
+    "options": [
+      "1950s",
+      "1970s",
+      "1990s",
+      "2020s"
+    ],
+    "correctIndex": 2,
+    "explanation": "Web browsers appeared in the early 1990s, and ordinary people started going online during that decade."
+  },
+  {
+    "id": "cs-n172",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is a hyperlink?",
+    "options": [
+      "A text or picture you can click to jump to another page",
+      "A very fast cable",
+      "A password",
+      "A kind of virus"
+    ],
+    "correctIndex": 0,
+    "explanation": "A hyperlink connects one page or resource to another, so a click takes you there."
+  },
+  {
+    "id": "cs-n173",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does a search engine do?",
+    "options": [
+      "Builds a computer",
+      "Sends emails",
+      "Speeds up your router",
+      "Helps you find web pages that match the words you type"
+    ],
+    "correctIndex": 3,
+    "explanation": "A search engine keeps an index of many web pages and shows the ones that best match your search."
+  },
+  {
+    "id": "cs-n174",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is the difference between a web page and a website?",
+    "options": [
+      "They are the same",
+      "A website is a collection of related web pages, and a web page is a single page",
+      "A web page is made of many websites",
+      "A website is only for pictures"
+    ],
+    "correctIndex": 1,
+    "explanation": "A website is a group of connected pages under one domain. A web page is one document within it."
+  },
+  {
+    "id": "cs-n175",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is HTML used for?",
+    "options": [
+      "Sending email",
+      "Cooling the router",
+      "Describing the structure and content of a web page",
+      "Storing passwords"
+    ],
+    "correctIndex": 2,
+    "explanation": "HTML is the markup language browsers read to know what headings, text, images and links to show."
+  },
+  {
+    "id": "cs-n176",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Why is a wired Ethernet connection often steadier than Wi-Fi?",
+    "options": [
+      "It uses a cable, so it is less affected by walls and other signals",
+      "It uses less power",
+      "It has no router",
+      "It is only for old computers"
+    ],
+    "correctIndex": 0,
+    "explanation": "A cable avoids the radio interference and distance problems that can slow Wi-Fi."
+  },
+  {
+    "id": "cs-n177",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does the ping tool measure?",
+    "options": [
+      "How long a reply takes from another computer",
+      "The size of your hard drive",
+      "The number of websites you visited",
+      "How many files you have"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ping sends a small message to another device and times how long the reply takes, which shows latency."
+  },
+  {
+    "id": "cs-n178",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is the difference between downloading and uploading?",
+    "options": [
+      "They are the same thing",
+      "Download sends data out, and upload brings data in",
+      "Downloading brings data to your device, and uploading sends data from your device",
+      "Uploading only works on phones"
+    ],
+    "correctIndex": 2,
+    "explanation": "You download when a file comes to your device and upload when you send one to someone else's computer or a server."
+  },
+  {
+    "id": "cs-n179",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is streaming?",
+    "options": [
+      "Saving a whole video before watching",
+      "Playing video or music while it is still arriving over the internet",
+      "Printing a video",
+      "Cleaning cables"
+    ],
+    "correctIndex": 1,
+    "explanation": "Streaming sends the media in small parts as you watch, so you do not need to wait for the full file."
+  },
+  {
+    "id": "cs-n180",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Addresses that start with 192.168, such as 192.168.1.10, are normally used for what?",
+    "options": [
+      "Devices inside a private home or office network",
+      "Websites that are only in Europe",
+      "Secure email servers",
+      "Satellites"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ranges like 192.168.x.x are set aside for private networks, so many homes can reuse them."
+  },
+  {
+    "id": "cs-n181",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does DHCP do on a network?",
+    "options": [
+      "Encrypts web pages",
+      "Cleans out viruses",
+      "Stores email",
+      "Gives devices an IP address automatically when they join"
+    ],
+    "correctIndex": 3,
+    "explanation": "DHCP hands out addresses so you do not have to set one by hand on every device."
+  },
+  {
+    "id": "cs-n182",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "How does a phone connect to the internet when it is away from Wi-Fi?",
+    "options": [
+      "Through a cellular network using mobile data",
+      "Through a long cable",
+      "Through the charger",
+      "It cannot"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phones talk to nearby cell towers over radio, and the towers link into the wider internet."
+  },
+  {
+    "id": "cs-n183",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What do fibre optic cables use to carry data?",
+    "options": [
+      "Electric sparks",
+      "Pulses of light",
+      "Sound waves",
+      "Magnets"
+    ],
+    "correctIndex": 1,
+    "explanation": "Data travels as flashes of light along thin glass or plastic strands, allowing very high speeds over long distances."
+  },
+  {
+    "id": "cs-n184",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "How is most internet traffic between continents carried?",
+    "options": [
+      "Mostly by radio from phones",
+      "By postal mail",
+      "Mostly through satellites only",
+      "Through cables laid across the sea floor"
+    ],
+    "correctIndex": 3,
+    "explanation": "Undersea cables carry the great majority of data between continents because they are fast and reliable."
+  },
+  {
+    "id": "cs-n185",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "In a star network, how are devices connected?",
+    "options": [
+      "Each one links to a central device such as a switch",
+      "All in one long loop",
+      "Only by Bluetooth",
+      "Each one to every other device with its own cable"
+    ],
+    "correctIndex": 0,
+    "explanation": "A star layout has one central device that every other device connects to, which is how many home and school networks are arranged."
+  },
+  {
+    "id": "cs-n186",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What do you type into the address bar of a browser?",
+    "options": [
+      "Only your password",
+      "Only your name",
+      "A web address (URL) or a search",
+      "Only emails"
+    ],
+    "correctIndex": 2,
+    "explanation": "The address bar takes a URL to go to a specific page, and many browsers also accept search words."
+  },
+  {
+    "id": "cs-n187",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is a bookmark in a web browser?",
+    "options": [
+      "A page of a book",
+      "A saved link to a page so you can go back to it easily",
+      "A kind of virus",
+      "A fast download"
+    ],
+    "correctIndex": 1,
+    "explanation": "A bookmark remembers a web address so that you can open the page later with one click."
+  },
+  {
+    "id": "cs-n188",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does a browser cache do?",
+    "options": [
+      "Stores saved copies of page parts so sites can load faster next time",
+      "Blocks all adverts",
+      "Locks the router",
+      "Sends emails"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keeping copies of images and files on your device means the browser does not have to download them again."
+  },
+  {
+    "id": "cs-n189",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What is web hosting?",
+    "options": [
+      "Running a party online",
+      "A kind of email",
+      "A type of cable",
+      "Renting space on a server so a website can be seen on the internet"
+    ],
+    "correctIndex": 3,
+    "explanation": "A hosting service keeps your website's files on a server that is always connected, so visitors can reach the site."
+  },
+  {
+    "id": "cs-n190",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "You type a domain name into your browser. What usually happens first?",
+    "options": [
+      "The page is printed",
+      "A DNS lookup finds the IP address for that name",
+      "The router is replaced",
+      "The server turns off"
+    ],
+    "correctIndex": 1,
+    "explanation": "The browser needs the IP address of the server, so it asks DNS to translate the name before it can ask for the page."
+  },
+  {
+    "id": "cs-n191",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Which protocol is mainly used to send email from your mail program to a mail server?",
+    "options": [
+      "HTML",
+      "SMTP",
+      "PNG",
+      "CSS"
+    ],
+    "correctIndex": 1,
+    "explanation": "SMTP is the Simple Mail Transfer Protocol, used to send and pass on email."
+  },
+  {
+    "id": "cs-n192",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "If your download speed doubles, roughly what happens to the time needed to download the same file?",
+    "options": [
+      "It doubles",
+      "It stays the same",
+      "It is about a third",
+      "It is about half"
+    ],
+    "correctIndex": 3,
+    "explanation": "Twice as much data arrives each second, so the same file takes about half as long."
+  },
+  {
+    "id": "cs-n193",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "What does Internet of Things (IoT) mean?",
+    "options": [
+      "Everyday objects such as lights and thermostats that connect to the internet",
+      "Only laptops and phones",
+      "A kind of search engine",
+      "A website for shopping"
+    ],
+    "correctIndex": 0,
+    "explanation": "IoT describes ordinary objects that have sensors and a network connection so they can send or receive data."
+  },
+  {
+    "id": "cs-n194",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Which of these uses the internet but is not part of the World Wide Web?",
+    "options": [
+      "A news website",
+      "An online video page",
+      "Email",
+      "A school's web page"
+    ],
+    "correctIndex": 2,
+    "explanation": "Email has its own protocols and runs over the internet without being a web page, so the web and the internet are not the same."
+  },
+  {
+    "id": "cs-n195",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet & Networks",
+    "question": "Many people in a house stream video at the same time and the connection gets slower. What is the likely reason?",
+    "options": [
+      "The cables are too short",
+      "The shared bandwidth is being used up",
+      "The router has no power",
+      "The websites are closed"
+    ],
+    "correctIndex": 1,
+    "explanation": "All the devices share one connection, so when many use a lot of data, each one gets a smaller share."
+  },
+  {
+    "id": "cs-n196",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a flowchart, which shape is used for a decision, such as a yes or no question?",
+    "options": [
+      "Diamond",
+      "Rectangle",
+      "Oval",
+      "Circle"
+    ],
+    "correctIndex": 0,
+    "explanation": "A diamond holds a question, and different arrows leave it for each possible answer."
+  },
+  {
+    "id": "cs-n197",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which flowchart shape normally marks where an algorithm starts and ends?",
+    "options": [
+      "Diamond",
+      "Triangle",
+      "Rounded oval",
+      "Star"
+    ],
+    "correctIndex": 2,
+    "explanation": "The rounded oval is the standard start and end shape in a flowchart."
+  },
+  {
+    "id": "cs-n198",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A robot must get its feet ready for a walk. Which sequence of steps works?",
+    "options": [
+      "Tie the laces, put on the shoes, put on the socks",
+      "Put on the socks, put on the shoes, tie the laces",
+      "Put on the shoes, put on the socks, tie the laces",
+      "Put on the socks, tie the laces, put on the shoes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Order matters in a sequence. The socks go on first, then the shoes, and the laces are tied last."
+  },
+  {
+    "id": "cs-n199",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "The list is [4, 8, 15, 16, 23, 42]. A linear search looks for 15, starting at the first item. How many items does it check, including the 15?",
+    "options": [
+      "6",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "It checks 4, then 8, then 15, so it checks 3 items."
+  },
+  {
+    "id": "cs-n200",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What must be true about a list before you can use binary search on it?",
+    "options": [
+      "It must contain only numbers",
+      "It must have an even number of items",
+      "It must be sorted",
+      "It must have no repeated items"
+    ],
+    "correctIndex": 2,
+    "explanation": "Binary search decides which half to keep by comparing with the middle item, which only works if the list is in order."
+  },
+  {
+    "id": "cs-n201",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A sorted list has 100 items. At most, about how many checks does binary search need to find an item?",
+    "options": [
+      "7",
+      "25",
+      "50",
+      "100"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each check cuts the list in half, and 100 items shrink to one item in about 7 halvings."
+  },
+  {
+    "id": "cs-n202",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Binary search looks for 11 in the sorted list [1, 3, 5, 7, 9, 11, 13]. The middle item is 7. What should the search do next?",
+    "options": [
+      "Look only at the items to the left of 7",
+      "Check every item from the start",
+      "Stop, because 11 is not in the list",
+      "Look only at the items to the right of 7"
+    ],
+    "correctIndex": 3,
+    "explanation": "11 is bigger than 7, and the list is sorted, so 11 can only be in the right half."
+  },
+  {
+    "id": "cs-n203",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A list of 1000 items is in no particular order. At most, how many items might a linear search check to find a value that is in the list?",
+    "options": [
+      "10",
+      "1000",
+      "500",
+      "2000"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the worst case the value is the very last item, so every one of the 1000 items is checked."
+  },
+  {
+    "id": "cs-n204",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "How does bubble sort work?",
+    "options": [
+      "It compares neighbouring items and swaps them if they are in the wrong order",
+      "It splits the list in half again and again",
+      "It checks the middle item first",
+      "It puts the items in a random order until they look sorted"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bubble sort walks along the list, swapping neighbours that are out of order, and repeats until nothing needs swapping."
+  },
+  {
+    "id": "cs-n205",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Bubble sort sorts [5, 3, 8, 1] from smallest to largest. What does the list look like after the first full pass?",
+    "options": [
+      "[3, 5, 8, 1]",
+      "[1, 3, 5, 8]",
+      "[3, 5, 1, 8]",
+      "[5, 3, 1, 8]"
+    ],
+    "correctIndex": 2,
+    "explanation": "Compare 5 and 3 and swap, compare 5 and 8 and leave them, compare 8 and 1 and swap. The result is [3, 5, 1, 8]."
+  },
+  {
+    "id": "cs-n206",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Selection sort finds the smallest item and swaps it into the first position. What is [4, 2, 7, 1] after this first step?",
+    "options": [
+      "[2, 4, 7, 1]",
+      "[1, 2, 7, 4]",
+      "[1, 2, 4, 7]",
+      "[4, 2, 1, 7]"
+    ],
+    "correctIndex": 1,
+    "explanation": "The smallest item is 1, so it swaps places with the 4 in the first position, giving [1, 2, 7, 4]."
+  },
+  {
+    "id": "cs-n207",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which rule does a stack follow?",
+    "options": [
+      "First in, first out",
+      "Smallest item out first",
+      "Any item can come out at random",
+      "Last in, first out"
+    ],
+    "correctIndex": 3,
+    "explanation": "In a stack the most recently added item is the first one removed."
+  },
+  {
+    "id": "cs-n208",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which rule does a queue follow?",
+    "options": [
+      "Last in, first out",
+      "Largest item out first",
+      "First in, first out",
+      "Items come out in alphabetical order"
+    ],
+    "correctIndex": 2,
+    "explanation": "A queue works like a line of people. The item that has waited longest leaves first."
+  },
+  {
+    "id": "cs-n209",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "An empty stack gets the operations push 1, push 2, push 3, then one pop. Which value does that pop return?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "Nothing"
+    ],
+    "correctIndex": 0,
+    "explanation": "A stack removes the last item added, which is 3."
+  },
+  {
+    "id": "cs-n210",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "You add A, then B, then C to an empty queue. You then remove one item. Which item is removed?",
+    "options": [
+      "C",
+      "B",
+      "All three",
+      "A"
+    ],
+    "correctIndex": 3,
+    "explanation": "A queue is first in, first out, and A was added first."
+  },
+  {
+    "id": "cs-n211",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which everyday feature works like a stack?",
+    "options": [
+      "People waiting at a ticket counter",
+      "The undo button in a drawing app",
+      "A playlist that plays songs in order",
+      "A row of lockers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Undo reverses the most recent action first, which is last in, first out."
+  },
+  {
+    "id": "cs-n212",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which is the best example of a queue inside a computer?",
+    "options": [
+      "The history behind a Back button",
+      "A pile of open browser tabs",
+      "Documents waiting in order to be printed",
+      "A folder of photos"
+    ],
+    "correctIndex": 2,
+    "explanation": "Print jobs are handled in the order they arrive, so the first one sent is the first one printed."
+  },
+  {
+    "id": "cs-n213",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "An array has 5 items and its index numbers start at 0. What is the index of the last item?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "The index numbers are 0, 1, 2, 3 and 4, so the last item has the number 4."
+  },
+  {
+    "id": "cs-n214",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a tree data structure, what is the root?",
+    "options": [
+      "The bottom-most node",
+      "A node with no children",
+      "The top node, which has no parent",
+      "Any node with two children"
+    ],
+    "correctIndex": 2,
+    "explanation": "The root is the starting node at the top. Every other node hangs below it."
+  },
+  {
+    "id": "cs-n215",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a tree, what is a leaf node?",
+    "options": [
+      "A node with exactly two children",
+      "A node with no children",
+      "The first node you create",
+      "The node at the very top"
+    ],
+    "correctIndex": 1,
+    "explanation": "A leaf sits at the end of a branch, so it has no nodes below it."
+  },
+  {
+    "id": "cs-n216",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which of these is best described by a tree structure?",
+    "options": [
+      "A line of people waiting for a bus",
+      "A single number stored in a variable",
+      "A pile of plates",
+      "Folders and subfolders on a computer"
+    ],
+    "correctIndex": 3,
+    "explanation": "A folder holds subfolders, which hold more folders and files, so the structure branches like a tree."
+  },
+  {
+    "id": "cs-n217",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a graph, what are the connections between the nodes called?",
+    "options": [
+      "Roots",
+      "Leaves",
+      "Edges",
+      "Indexes"
+    ],
+    "correctIndex": 2,
+    "explanation": "A graph is made of nodes (also called vertices) joined by edges."
+  },
+  {
+    "id": "cs-n218",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which real-world thing is best modeled as a graph?",
+    "options": [
+      "A map of cities joined by roads",
+      "A shopping list",
+      "A stack of books",
+      "A single sentence"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cities are nodes and roads are edges, and any city can connect to several others."
+  },
+  {
+    "id": "cs-n219",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A graph has these roads: A-B, B-D, A-C, C-E and E-D. Each road counts as one step. What is the fewest steps needed to get from A to D?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "The route A-B-D takes 2 steps. The other route, A-C-E-D, takes 3."
+  },
+  {
+    "id": "cs-n220",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In Python, ages = {'Mia': 9, 'Sam': 11} makes a map (dictionary). What does ages['Sam'] give?",
+    "options": [
+      "9",
+      "11",
+      "Sam",
+      "Mia"
+    ],
+    "correctIndex": 1,
+    "explanation": "A map looks up a value using its key, and the key 'Sam' is stored with the value 11."
+  },
+  {
+    "id": "cs-n221",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "An algorithm takes the same number of steps no matter how big the input is. How is this written in Big-O notation?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "correctIndex": 0,
+    "explanation": "O(1) means constant time. The work does not grow when the input grows."
+  },
+  {
+    "id": "cs-n222",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A program has one loop inside another loop. Each loop runs 10 times. About how many times does the innermost step run in total?",
+    "options": [
+      "10",
+      "20",
+      "100",
+      "1000"
+    ],
+    "correctIndex": 2,
+    "explanation": "For each of the 10 outer rounds, the inner loop runs 10 times, and 10 x 10 = 100."
+  },
+  {
+    "id": "cs-n223",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A sorted list doubles in size. In the worst case, how many more checks does binary search need?",
+    "options": [
+      "Twice as many",
+      "One more",
+      "Ten more",
+      "Half as many"
+    ],
+    "correctIndex": 1,
+    "explanation": "One extra check cuts the doubled list back to its old size, so only one more check is needed."
+  },
+  {
+    "id": "cs-n224",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What is recursion?",
+    "options": [
+      "A loop that never ends",
+      "A way to store a list of items",
+      "A way to sort numbers",
+      "A function calling itself to solve a smaller version of the same problem"
+    ],
+    "correctIndex": 3,
+    "explanation": "A recursive function solves a problem by calling itself on a smaller piece of it."
+  },
+  {
+    "id": "cs-n225",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a recursive function, what is the base case?",
+    "options": [
+      "The first call of the function",
+      "The largest input the function accepts",
+      "The simple case that stops the recursion",
+      "The name of the function"
+    ],
+    "correctIndex": 2,
+    "explanation": "The base case is an easy answer that is returned directly, so the function stops calling itself."
+  },
+  {
+    "id": "cs-n226",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Look at this function.\ndef total(n):\n    if n == 0:\n        return 0\n    return n + total(n - 1)\nWhat does total(4) return?",
+    "options": [
+      "10",
+      "4",
+      "24",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "total(4) is 4 + 3 + 2 + 1 + 0, which equals 10."
+  },
+  {
+    "id": "cs-n227",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What usually happens if a recursive function has no base case?",
+    "options": [
+      "It runs once and stops",
+      "It returns 0",
+      "It skips the recursive call",
+      "It keeps calling itself until the program crashes with an error"
+    ],
+    "correctIndex": 3,
+    "explanation": "With nothing to stop it, the calls pile up until the computer runs out of space for them."
+  },
+  {
+    "id": "cs-n228",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Look at this function.\ndef count(n):\n    if n == 0:\n        return\n    print(n)\n    count(n - 1)\nWhat does count(3) print?",
+    "options": [
+      "1 2 3",
+      "3 2 1",
+      "3 2 1 0",
+      "2 1 0"
+    ],
+    "correctIndex": 1,
+    "explanation": "It prints 3, then calls count(2), which prints 2, then count(1) prints 1. When n is 0 it stops without printing."
+  },
+  {
+    "id": "cs-n229",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What is decomposition in computational thinking?",
+    "options": [
+      "Breaking a big problem into smaller, easier parts",
+      "Finding patterns in a problem",
+      "Ignoring details that do not matter",
+      "Checking a program for mistakes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Decomposition means splitting a large problem into smaller parts that are easier to solve one by one."
+  },
+  {
+    "id": "cs-n230",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What number comes next in the pattern 3, 6, 12, 24, ...?",
+    "options": [
+      "36",
+      "30",
+      "48",
+      "27"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each number is double the one before it, so 24 doubled is 48."
+  },
+  {
+    "id": "cs-n231",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A subway map shows stations and lines but not the exact shape of the streets above. Which computational thinking idea does this show?",
+    "options": [
+      "Decomposition",
+      "Abstraction",
+      "Sorting",
+      "Recursion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Abstraction means keeping the details that matter and hiding the ones that do not."
+  },
+  {
+    "id": "cs-n232",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What does this code print?\ntotal = 0\nfor n in [2, 4, 6]:\n    total = total + n\nprint(total)",
+    "options": [
+      "6",
+      "2",
+      "10",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "The loop adds 2, then 4, then 6 to total, which gives 12."
+  },
+  {
+    "id": "cs-n233",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "This algorithm starts with biggest = the first item. For every item, if it is bigger than biggest, biggest becomes that item. What is biggest at the end for the list [3, 7, 9, 5]?",
+    "options": [
+      "3",
+      "7",
+      "9",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "The value of biggest goes 3, then 7, then 9, and 5 is not bigger, so it ends as 9."
+  },
+  {
+    "id": "cs-n234",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which is a needed feature of a good algorithm?",
+    "options": [
+      "Its steps are clear and it finishes after a limited number of steps",
+      "It always contains a loop",
+      "It is written in Python",
+      "It has at least 100 steps"
+    ],
+    "correctIndex": 0,
+    "explanation": "An algorithm needs clear, unambiguous steps and must come to an end."
+  },
+  {
+    "id": "cs-n235",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What do the arrows in a flowchart show?",
+    "options": [
+      "The data type of each step",
+      "How long each step takes",
+      "Which steps are most important",
+      "The order in which the steps happen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Arrows connect the shapes and show which step comes next."
+  },
+  {
+    "id": "cs-n236",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A flowchart does this. Set x to 1. Ask whether x is bigger than 3. If no, print x, add 1 to x and ask again. If yes, stop. What is printed?",
+    "options": [
+      "1 2 3 4",
+      "1 2 3",
+      "2 3 4",
+      "1 2"
+    ],
+    "correctIndex": 1,
+    "explanation": "x is printed while it is 1, 2 and 3. When x becomes 4 the answer is yes and the flowchart stops."
+  },
+  {
+    "id": "cs-n237",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which of these is the name of a sorting algorithm?",
+    "options": [
+      "Bubble sort",
+      "Binary search",
+      "Linear search",
+      "Flowchart"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bubble sort puts items in order. Binary search and linear search find items, and a flowchart is a diagram."
+  },
+  {
+    "id": "cs-n238",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "You pick up playing cards one at a time and slide each into its correct place among the cards already in your hand. Which sorting idea is this most like?",
+    "options": [
+      "Selection sort",
+      "Bubble sort",
+      "Insertion sort",
+      "Binary search"
+    ],
+    "correctIndex": 2,
+    "explanation": "Insertion sort builds a sorted section and slides each new item into its right spot."
+  },
+  {
+    "id": "cs-n239",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "During bubble sort, one full pass through the list makes no swaps. What does that tell you?",
+    "options": [
+      "The list has an error",
+      "The list is already sorted",
+      "The list is empty",
+      "The sort must start over"
+    ],
+    "correctIndex": 1,
+    "explanation": "If no neighbours were out of order, every item is already in the right place."
+  },
+  {
+    "id": "cs-n240",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Look at this grid.\ngrid = [[1, 2, 3], [4, 5, 6]]\nWhat is grid[1][2]?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "grid[1] is the second row, [4, 5, 6], and position 2 in that row (counting from 0) is 6."
+  },
+  {
+    "id": "cs-n241",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Start with an empty stack. Push 5, push 8, pop, push 2, pop. What is on top of the stack now?",
+    "options": [
+      "8",
+      "2",
+      "5",
+      "The stack is empty"
+    ],
+    "correctIndex": 2,
+    "explanation": "The first pop removes 8 and the second pop removes 2. Only 5 is left."
+  },
+  {
+    "id": "cs-n242",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Start with an empty queue. Add 1, add 2, add 3, remove one item, then add 4. Which item is at the front now?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Removing one item takes out 1, the first one in. That leaves 2 at the front."
+  },
+  {
+    "id": "cs-n243",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a binary tree, how many children can each node have at most?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "The word binary means two. Each node has at most a left child and a right child."
+  },
+  {
+    "id": "cs-n244",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a tree, A has two children, B and C, and B has one child, D. How many leaf nodes does the tree have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "The leaves are the nodes with no children, which are C and D."
+  },
+  {
+    "id": "cs-n245",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a graph, node A is joined by edges to B, C and D. How many neighbours does A have?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Neighbours are the nodes joined to A directly by an edge, and there are three of them."
+  },
+  {
+    "id": "cs-n246",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a weighted graph, edge A-B has weight 2, edge B-C has weight 2 and edge A-C has weight 5. What is the lowest total weight of a route from A to C?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "Going A to B to C costs 2 + 2 = 4, which is less than the direct edge of 5."
+  },
+  {
+    "id": "cs-n247",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which data structure is best for looking up a person's phone number using their name?",
+    "options": [
+      "A stack",
+      "A map (dictionary)",
+      "A queue",
+      "A flowchart"
+    ],
+    "correctIndex": 1,
+    "explanation": "A map stores key and value pairs, so the name can be the key and the number the value."
+  },
+  {
+    "id": "cs-n248",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A list of numbers is in random order. Which search will always work on it?",
+    "options": [
+      "Binary search",
+      "Checking only the middle item",
+      "Checking only the first and last items",
+      "Linear search"
+    ],
+    "correctIndex": 3,
+    "explanation": "Linear search checks items one by one, so it does not need the list to be sorted."
+  },
+  {
+    "id": "cs-n249",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "You are guessing a secret number from 1 to 100. After each guess you are told 'higher' or 'lower'. Which first guess is the smartest?",
+    "options": [
+      "1",
+      "100",
+      "50",
+      "75"
+    ],
+    "correctIndex": 2,
+    "explanation": "Guessing the middle removes half of the possible numbers whatever the answer is."
+  },
+  {
+    "id": "cs-n250",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What is pseudocode?",
+    "options": [
+      "A plain-language way to write the steps of an algorithm that looks a bit like code",
+      "A bug in a program",
+      "A type of computer chip",
+      "Code that only a compiler can read"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pseudocode describes an algorithm in simple, code-like sentences without strict rules of any one language."
+  },
+  {
+    "id": "cs-n251",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Two algorithms solve the same problem. Algorithm X needs far fewer steps than algorithm Y when the input gets large. What can you say about X?",
+    "options": [
+      "X is less correct",
+      "X is written in a harder language",
+      "X always gives a different answer",
+      "X is more efficient"
+    ],
+    "correctIndex": 3,
+    "explanation": "Efficiency is about how much time or work an algorithm needs, and fewer steps means more efficient."
+  },
+  {
+    "id": "cs-n252",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Which three building blocks can any algorithm be made from?",
+    "options": [
+      "Input, output, storage",
+      "Sequence, selection, iteration",
+      "Variables, arrays, maps",
+      "Start, stop, pause"
+    ],
+    "correctIndex": 1,
+    "explanation": "Doing steps in order (sequence), choosing between paths (selection) and repeating steps (iteration) are enough to build any algorithm."
+  },
+  {
+    "id": "cs-n253",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "'Repeat 5 times: clap' is an example of which building block?",
+    "options": [
+      "Iteration",
+      "Selection",
+      "Sequence",
+      "Decomposition"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iteration means repeating steps, which is what loops do."
+  },
+  {
+    "id": "cs-n254",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A class wants to organise a school play. Which choice is an example of decomposition?",
+    "options": [
+      "Asking one person to do everything",
+      "Copying a play from another school",
+      "Splitting the job into costumes, script, music and lighting",
+      "Skipping the planning"
+    ],
+    "correctIndex": 2,
+    "explanation": "Decomposition breaks one big job into smaller jobs that different people can handle."
+  },
+  {
+    "id": "cs-n255",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "A program must draw 20 identical squares in a row. Noticing that the same step repeats lets you use what?",
+    "options": [
+      "A bigger monitor",
+      "A loop",
+      "A stack",
+      "A comment"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spotting a repeated pattern is pattern recognition, and a loop lets you write the repeated step only once."
+  },
+  {
+    "id": "cs-n256",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "In a linked list, each node holds a value and what else?",
+    "options": [
+      "The size of the whole list",
+      "A copy of every other value",
+      "Its index number only",
+      "A link to the next node"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each node points to the next one, and following the links takes you through the list."
+  },
+  {
+    "id": "cs-n257",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Selection sort repeatedly swaps the smallest unsorted item into the next position. What is [4, 3, 1, 2] after two steps?",
+    "options": [
+      "[1, 3, 2, 4]",
+      "[1, 2, 3, 4]",
+      "[1, 2, 4, 3]",
+      "[3, 1, 2, 4]"
+    ],
+    "correctIndex": 2,
+    "explanation": "Step one swaps 1 with 4 to give [1, 3, 4, 2]. Step two swaps the smallest of the rest, 2, with 3 to give [1, 2, 4, 3]."
+  },
+  {
+    "id": "cs-n258",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "Binary search always checks the middle item of the part still being searched. It looks for 38 in [2, 5, 8, 12, 16, 23, 38]. How many items does it check, including the 38?",
+    "options": [
+      "3",
+      "7",
+      "1",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "It checks 12, then 23 in the right part, then 38 in the last part, which is 3 checks."
+  },
+  {
+    "id": "cs-n259",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "For a very large input of size n, which of these needs the most steps?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n^2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "O(n^2) grows the fastest of the four, so it needs the most steps for a big n."
+  },
+  {
+    "id": "cs-n260",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms & Data Structures",
+    "question": "What does this code print?\ncount = 0\nfor n in [2, 5, 8, 11, 14]:\n    if n is even:\n        count = count + 1\nprint(count)",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "The even numbers in the list are 2, 8 and 14, so count ends at 3."
+  },
+  {
+    "id": "cs-n261",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What data type is the value 3.14?",
+    "options": [
+      "Float (a decimal number)",
+      "Integer",
+      "String",
+      "Boolean"
+    ],
+    "correctIndex": 0,
+    "explanation": "A number with a decimal point is stored as a float."
+  },
+  {
+    "id": "cs-n262",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What data type is the value 'hello'?",
+    "options": [
+      "Integer",
+      "Boolean",
+      "String",
+      "Float"
+    ],
+    "correctIndex": 2,
+    "explanation": "Text inside quotation marks is a string."
+  },
+  {
+    "id": "cs-n263",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which of these values is a Boolean?",
+    "options": [
+      "0.5",
+      "True",
+      "'cat'",
+      "[1, 2]"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Boolean can only be True or False."
+  },
+  {
+    "id": "cs-n264",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which is a valid variable name in Python?",
+    "options": [
+      "2score",
+      "my score",
+      "my-score",
+      "my_score"
+    ],
+    "correctIndex": 3,
+    "explanation": "Variable names cannot start with a digit or contain spaces or hyphens, but they can contain underscores."
+  },
+  {
+    "id": "cs-n265",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nx = 10\ny = 3\nprint(x % y)",
+    "options": [
+      "3",
+      "0",
+      "1",
+      "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "The % operator gives the remainder, and 10 divided by 3 leaves a remainder of 1."
+  },
+  {
+    "id": "cs-n266",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does print(7 // 2) show in Python?",
+    "options": [
+      "3",
+      "3.5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "The // operator divides and drops anything after the decimal point, so 7 // 2 is 3."
+  },
+  {
+    "id": "cs-n267",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does print(2 ** 3) show in Python?",
+    "options": [
+      "6",
+      "5",
+      "9",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "The ** operator means 'to the power of', so 2 ** 3 is 2 x 2 x 2 = 8."
+  },
+  {
+    "id": "cs-n268",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In most programming languages, what is the difference between = and ==?",
+    "options": [
+      "= compares two values and == stores a value",
+      "= stores a value in a variable and == checks whether two values are equal",
+      "They mean exactly the same thing",
+      "= is for numbers and == is for text"
+    ],
+    "correctIndex": 1,
+    "explanation": "A single = assigns a value to a variable, while == asks whether two values are equal."
+  },
+  {
+    "id": "cs-n269",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nage = 10\nif age >= 12:\n    print('teen')\nelse:\n    print('kid')",
+    "options": [
+      "kid",
+      "teen",
+      "kid teen",
+      "Nothing"
+    ],
+    "correctIndex": 0,
+    "explanation": "10 is not 12 or more, so the else part runs and prints kid."
+  },
+  {
+    "id": "cs-n270",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nscore = 75\nif score >= 90:\n    print('A')\nelif score >= 70:\n    print('B')\nelse:\n    print('C')",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "A B"
+    ],
+    "correctIndex": 2,
+    "explanation": "75 is not 90 or more, but it is 70 or more, so the elif branch prints B."
+  },
+  {
+    "id": "cs-n271",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nfor i in range(3):\n    print(i)",
+    "options": [
+      "1 2 3",
+      "0 1 2",
+      "0 1 2 3",
+      "1 2"
+    ],
+    "correctIndex": 1,
+    "explanation": "range(3) gives 0, 1 and 2, starting at 0 and stopping before 3."
+  },
+  {
+    "id": "cs-n272",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nn = 1\nwhile n < 4:\n    print(n)\n    n = n + 1",
+    "options": [
+      "1 2 3 4",
+      "2 3 4",
+      "1 2",
+      "1 2 3"
+    ],
+    "correctIndex": 3,
+    "explanation": "The loop prints n while it is less than 4, so it prints 1, 2 and 3, then stops."
+  },
+  {
+    "id": "cs-n273",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Why does this loop never stop?\nx = 1\nwhile x < 5:\n    print(x)",
+    "options": [
+      "x starts at 1",
+      "print is not allowed in loops",
+      "x never changes inside the loop",
+      "5 is too big a number"
+    ],
+    "correctIndex": 2,
+    "explanation": "The condition x < 5 stays true forever because nothing inside the loop changes x."
+  },
+  {
+    "id": "cs-n274",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is the value of total at the end?\ntotal = 0\nfor i in range(1, 5):\n    total = total + i",
+    "options": [
+      "10",
+      "15",
+      "4",
+      "14"
+    ],
+    "correctIndex": 0,
+    "explanation": "range(1, 5) gives 1, 2, 3 and 4, and 1 + 2 + 3 + 4 = 10."
+  },
+  {
+    "id": "cs-n275",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which keyword starts a function definition in Python?",
+    "options": [
+      "func",
+      "function",
+      "define",
+      "def"
+    ],
+    "correctIndex": 3,
+    "explanation": "Python uses the word def to begin a function."
+  },
+  {
+    "id": "cs-n276",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In the line def greet(name):, what is name?",
+    "options": [
+      "A return value",
+      "A parameter",
+      "A loop",
+      "A comment"
+    ],
+    "correctIndex": 1,
+    "explanation": "A parameter is a variable listed in the function definition that receives a value when the function is called."
+  },
+  {
+    "id": "cs-n277",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\ndef double(n):\n    return n * 2\nprint(double(6))",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "26"
+    ],
+    "correctIndex": 2,
+    "explanation": "The function multiplies 6 by 2 and returns 12."
+  },
+  {
+    "id": "cs-n278",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "A function is defined but never called. What happens to its code?",
+    "options": [
+      "It does not run",
+      "It runs once at the start",
+      "It runs forever",
+      "It causes a syntax error"
+    ],
+    "correctIndex": 0,
+    "explanation": "The code inside a function only runs when the function is called."
+  },
+  {
+    "id": "cs-n279",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does print('cat' + 'dog') show?",
+    "options": [
+      "cat dog",
+      "cat + dog",
+      "dogcat",
+      "catdog"
+    ],
+    "correctIndex": 3,
+    "explanation": "The + operator joins two strings together with nothing in between."
+  },
+  {
+    "id": "cs-n280",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does len('robot') give?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "len counts the characters in the string, and 'robot' has 5."
+  },
+  {
+    "id": "cs-n281",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "If word = 'python', what is word[0]?",
+    "options": [
+      "y",
+      "python",
+      "p",
+      "n"
+    ],
+    "correctIndex": 2,
+    "explanation": "Positions in a string start at 0, so word[0] is the first letter, p."
+  },
+  {
+    "id": "cs-n282",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does print('ab' * 3) show in Python?",
+    "options": [
+      "ababab",
+      "ab3",
+      "aaabbb",
+      "ab ab ab"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multiplying a string by 3 repeats it three times."
+  },
+  {
+    "id": "cs-n283",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "If nums = [4, 8, 15], what is nums[1]?",
+    "options": [
+      "4",
+      "15",
+      "1",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "List positions start at 0, so nums[1] is the second item, 8."
+  },
+  {
+    "id": "cs-n284",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nnums = [1, 2]\nnums.append(3)\nprint(len(nums))",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "append adds 3 to the end, so the list becomes [1, 2, 3], which has 3 items."
+  },
+  {
+    "id": "cs-n285",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is the result of True and False?",
+    "options": [
+      "True",
+      "Error",
+      "False",
+      "Nothing is printed"
+    ],
+    "correctIndex": 2,
+    "explanation": "An and expression is only True when both sides are True."
+  },
+  {
+    "id": "cs-n286",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is the result of not True?",
+    "options": [
+      "False",
+      "True",
+      "Error",
+      "Nothing is printed"
+    ],
+    "correctIndex": 0,
+    "explanation": "The not operator flips a Boolean value, so not True is False."
+  },
+  {
+    "id": "cs-n287",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nx = 5\nprint(x > 3 and x < 10)",
+    "options": [
+      "False",
+      "5",
+      "Error",
+      "True"
+    ],
+    "correctIndex": 3,
+    "explanation": "5 is greater than 3 and less than 10, so both parts are true and the result is True."
+  },
+  {
+    "id": "cs-n288",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In Python, which symbol starts a comment?",
+    "options": [
+      "//",
+      "#",
+      "$",
+      "&"
+    ],
+    "correctIndex": 1,
+    "explanation": "Python ignores everything on a line after a # symbol."
+  },
+  {
+    "id": "cs-n289",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Why do programmers write comments in their code?",
+    "options": [
+      "They make the program run faster",
+      "They are shown to the user as output",
+      "They explain the code to people and are ignored when the program runs",
+      "They fix errors automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "Comments are notes for human readers, and the computer skips them."
+  },
+  {
+    "id": "cs-n290",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which of these is a syntax error?",
+    "options": [
+      "Writing print('Hi' without the closing bracket",
+      "Using the wrong formula to find an area",
+      "Dividing a number by zero while the program runs",
+      "Choosing a poor variable name"
+    ],
+    "correctIndex": 0,
+    "explanation": "A syntax error breaks the rules of the language, and a missing bracket is one."
+  },
+  {
+    "id": "cs-n291",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "A program should find the area of a rectangle but uses width + height. It runs without crashing but gives wrong answers. What kind of error is this?",
+    "options": [
+      "Syntax error",
+      "Runtime error",
+      "Input error",
+      "Logic error"
+    ],
+    "correctIndex": 3,
+    "explanation": "A logic error means the code runs but does the wrong thing, here because the formula is wrong."
+  },
+  {
+    "id": "cs-n292",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which line is most likely to cause an error while the program is running?",
+    "options": [
+      "print('Hi')",
+      "x = 5 + 2",
+      "print(10 / 0)",
+      "y = 'abc'"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dividing by zero is not allowed, so the program stops with a runtime error."
+  },
+  {
+    "id": "cs-n293",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which is a good way to find where a bug is?",
+    "options": [
+      "Delete the whole program",
+      "Print the values of variables at different points",
+      "Rename every variable",
+      "Run the program faster"
+    ],
+    "correctIndex": 1,
+    "explanation": "Printing values shows what the program is really doing, so you can see where it goes wrong."
+  },
+  {
+    "id": "cs-n294",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In Python, what type of value does input() give back?",
+    "options": [
+      "A string",
+      "An integer",
+      "A float",
+      "A Boolean"
+    ],
+    "correctIndex": 0,
+    "explanation": "input() always returns what the user typed as a string, even if it looks like a number."
+  },
+  {
+    "id": "cs-n295",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\na = 2\nb = a * 3\na = a + 1\nprint(a + b)",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "9"
+    ],
+    "correctIndex": 3,
+    "explanation": "b is 6, and a becomes 3, so a + b is 9."
+  },
+  {
+    "id": "cs-n296",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nx = 1\ny = 2\ntemp = x\nx = y\ny = temp\nprint(x, y)",
+    "options": [
+      "1 2",
+      "1 1",
+      "2 1",
+      "2 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The code swaps the two values using temp, so x becomes 2 and y becomes 1."
+  },
+  {
+    "id": "cs-n297",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Scratch is a programming language where you build programs by doing what?",
+    "options": [
+      "Typing long commands",
+      "Snapping together visual blocks",
+      "Drawing circuit diagrams",
+      "Recording your voice"
+    ],
+    "correctIndex": 1,
+    "explanation": "Scratch is a block-based language, and you drag and snap blocks together instead of typing code."
+  },
+  {
+    "id": "cs-n298",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In Scratch, 'when green flag clicked' is an example of what?",
+    "options": [
+      "An event that starts a script",
+      "A variable",
+      "A loop",
+      "A comment"
+    ],
+    "correctIndex": 0,
+    "explanation": "An event is something that happens, like a click, that makes a script start running."
+  },
+  {
+    "id": "cs-n299",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does a 'forever' block do in a block language such as Scratch?",
+    "options": [
+      "Runs its blocks once",
+      "Deletes the sprite",
+      "Waits for a key press",
+      "Repeats the blocks inside it again and again"
+    ],
+    "correctIndex": 3,
+    "explanation": "A forever block is a loop that keeps repeating the blocks inside it."
+  },
+  {
+    "id": "cs-n300",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In Scratch, what is a sprite?",
+    "options": [
+      "A type of loop",
+      "A sound file only",
+      "A character or object on the stage that can have its own scripts",
+      "A bug in the code"
+    ],
+    "correctIndex": 2,
+    "explanation": "A sprite is an object on the stage, and each sprite can have its own costumes, sounds and scripts."
+  },
+  {
+    "id": "cs-n301",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "A Dog object has a name and a color, and it can bark(). In object ideas, what are name and color?",
+    "options": [
+      "Methods",
+      "Properties (attributes)",
+      "Loops",
+      "Classes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Properties hold information about an object, while methods are the actions it can do."
+  },
+  {
+    "id": "cs-n302",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In object-oriented programming, what is a class?",
+    "options": [
+      "A blueprint for creating objects",
+      "A kind of loop",
+      "A comment",
+      "A kind of error"
+    ],
+    "correctIndex": 0,
+    "explanation": "A class describes what its objects have and can do, and you use it to make many objects."
+  },
+  {
+    "id": "cs-n303",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which language is known for readable, beginner-friendly code and is used for scripts, data work and games?",
+    "options": [
+      "HTML",
+      "SQL",
+      "CSS",
+      "Python"
+    ],
+    "correctIndex": 3,
+    "explanation": "Python is a general-purpose language with simple, readable code, and it is popular for learning."
+  },
+  {
+    "id": "cs-n304",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which language is mainly used to make web pages interactive?",
+    "options": [
+      "SQL",
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
+    "correctIndex": 2,
+    "explanation": "JavaScript runs in the browser and lets a page react to clicks, typing and other actions."
+  },
+  {
+    "id": "cs-n305",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is HTML used for?",
+    "options": [
+      "Describing the structure and content of a web page",
+      "Running calculations in a database",
+      "Controlling a robot's motors",
+      "Compressing images"
+    ],
+    "correctIndex": 0,
+    "explanation": "HTML marks up a page with things like headings, paragraphs, images and links."
+  },
+  {
+    "id": "cs-n306",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is SQL mainly used for?",
+    "options": [
+      "Designing page layouts",
+      "Editing photos",
+      "Creating block-based games",
+      "Storing and asking for data in a database"
+    ],
+    "correctIndex": 3,
+    "explanation": "SQL is a language for working with data held in databases."
+  },
+  {
+    "id": "cs-n307",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does CSS control on a web page?",
+    "options": [
+      "Where the page is hosted",
+      "How the page looks, such as colors and fonts",
+      "The data stored in a database",
+      "How fast the internet is"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSS sets the style of a page, including colors, fonts and spacing."
+  },
+  {
+    "id": "cs-n308",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does a compiler do?",
+    "options": [
+      "Fixes bugs automatically",
+      "Types the code for you",
+      "Translates a whole program into machine code before it runs",
+      "Makes the computer faster"
+    ],
+    "correctIndex": 2,
+    "explanation": "A compiler converts a program written by a person into machine code that the computer can run."
+  },
+  {
+    "id": "cs-n309",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is the value of count at the end?\ncount = 0\nfor i in range(4):\n    count = count + 2",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation": "The loop runs 4 times and adds 2 each time, so count is 8."
+  },
+  {
+    "id": "cs-n310",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "How many stars does this code print in total?\nfor i in range(2):\n    for j in range(3):\n        print('*')",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "The inner loop prints 3 stars each time, and it runs 2 times, so 3 x 2 = 6."
+  },
+  {
+    "id": "cs-n311",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nfor n in range(1, 6):\n    if n % 2 == 0:\n        print(n)",
+    "options": [
+      "1 3 5",
+      "2 4",
+      "2 4 6",
+      "1 2 3 4 5"
+    ],
+    "correctIndex": 1,
+    "explanation": "n goes from 1 to 5, and only 2 and 4 have a remainder of 0 when divided by 2."
+  },
+  {
+    "id": "cs-n312",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nfor i in range(5):\n    if i == 2:\n        break\n    print(i)",
+    "options": [
+      "0 1 2",
+      "0 1 2 3 4",
+      "0 1",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "It prints 0 and 1. When i is 2, break ends the loop before anything more is printed."
+  },
+  {
+    "id": "cs-n313",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\ndef add(a, b):\n    return a + b\nprint(add(2, add(3, 4)))",
+    "options": [
+      "9",
+      "7",
+      "5",
+      "234"
+    ],
+    "correctIndex": 0,
+    "explanation": "The inner call add(3, 4) gives 7, and then add(2, 7) gives 9."
+  },
+  {
+    "id": "cs-n314",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "A variable is created inside a function. Where can it normally be used?",
+    "options": [
+      "Anywhere in the program",
+      "In every other function",
+      "Only in other files",
+      "Only inside that function"
+    ],
+    "correctIndex": 3,
+    "explanation": "A variable made inside a function is local, so it exists only while that function runs."
+  },
+  {
+    "id": "cs-n315",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does print(int('5') + 2) show?",
+    "options": [
+      "52",
+      "7",
+      "Error",
+      "5 + 2"
+    ],
+    "correctIndex": 1,
+    "explanation": "int('5') turns the text into the number 5, so adding 2 gives 7."
+  },
+  {
+    "id": "cs-n316",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "How many times does this loop run?\nfor i in range(1, 5):\n    print(i)",
+    "options": [
+      "4",
+      "5",
+      "1",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "range(1, 5) gives 1, 2, 3 and 4. It stops before 5, so the loop runs 4 times."
+  },
+  {
+    "id": "cs-n317",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does print(2 + 3 * 4) show?",
+    "options": [
+      "20",
+      "24",
+      "9",
+      "14"
+    ],
+    "correctIndex": 3,
+    "explanation": "Multiplication is done before addition, so it is 2 + 12, which is 14."
+  },
+  {
+    "id": "cs-n318",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does this code print?\nx = -2\nif x > 5 or x < 0:\n    print('A')\nelse:\n    print('B')",
+    "options": [
+      "B",
+      "A B",
+      "A",
+      "Error"
+    ],
+    "correctIndex": 2,
+    "explanation": "x is less than 0, so one side of the or is true and the first branch prints A."
+  },
+  {
+    "id": "cs-n319",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "Which letters does this code print, in order?\nnames = ['Ann', 'Bo', 'Cy']\nfor name in names:\n    print(name[0])",
+    "options": [
+      "Ann, Bo, Cy",
+      "A, B, C",
+      "n, o, y",
+      "Ann"
+    ],
+    "correctIndex": 1,
+    "explanation": "name[0] is the first letter of each name, so it prints A, B and C."
+  },
+  {
+    "id": "cs-n320",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "A game keeps track of how many lives the player has. Which variable name is clearest?",
+    "options": [
+      "lives",
+      "x",
+      "thing",
+      "a1"
+    ],
+    "correctIndex": 0,
+    "explanation": "A good name says what the variable holds, which makes the code easier to read."
+  },
+  {
+    "id": "cs-n321",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In Python, how do you show which lines belong inside a loop or an if statement?",
+    "options": [
+      "With curly braces only",
+      "With semicolons",
+      "With quotation marks",
+      "By indenting them"
+    ],
+    "correctIndex": 3,
+    "explanation": "Python groups code by indentation, so the indented lines are part of the block."
+  },
+  {
+    "id": "cs-n322",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does print(10 / 4) show in Python?",
+    "options": [
+      "2",
+      "2.4",
+      "2.5",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "The / operator gives a decimal answer, and 10 divided by 4 is 2.5."
+  },
+  {
+    "id": "cs-n323",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the decimal number 12 in binary?",
+    "options": [
+      "1010",
+      "1110",
+      "1100",
+      "1001"
+    ],
+    "correctIndex": 2,
+    "explanation": "12 is 8 + 4, so the bits for 8 and 4 are on, giving 1100."
+  },
+  {
+    "id": "cs-n324",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the largest decimal number that can be stored in 8 bits?",
+    "options": [
+      "128",
+      "256",
+      "254",
+      "255"
+    ],
+    "correctIndex": 3,
+    "explanation": "Eight bits can make 256 different values, from 0 up to 255."
+  },
+  {
+    "id": "cs-n325",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What happens to the value of a binary number when you add a 0 on its right end, for example 101 becoming 1010?",
+    "options": [
+      "It doubles",
+      "It halves",
+      "It stays the same",
+      "It goes up by 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Every digit moves one place to the left, and each place is worth double. So 5 becomes 10."
+  },
+  {
+    "id": "cs-n326",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "How can you tell that a whole number written in binary is odd?",
+    "options": [
+      "It has more 1s than 0s",
+      "It starts with 1",
+      "It has an odd number of digits",
+      "It ends in 1"
+    ],
+    "correctIndex": 3,
+    "explanation": "The last digit is worth 1 and every other place value is even, so the number is odd only if the last digit is 1."
+  },
+  {
+    "id": "cs-n327",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "How many bits are in a nibble?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctIndex": 1,
+    "explanation": "A nibble is half of a byte, which is 4 bits."
+  },
+  {
+    "id": "cs-n328",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Which of these units of data is the largest?",
+    "options": [
+      "Megabyte",
+      "Kilobyte",
+      "Terabyte",
+      "Gigabyte"
+    ],
+    "correctIndex": 2,
+    "explanation": "The order from small to large is kilobyte, megabyte, gigabyte, terabyte."
+  },
+  {
+    "id": "cs-n329",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "How many bits are there in 2 bytes?",
+    "options": [
+      "16",
+      "8",
+      "4",
+      "32"
+    ],
+    "correctIndex": 0,
+    "explanation": "One byte is 8 bits, so 2 bytes is 16 bits."
+  },
+  {
+    "id": "cs-n330",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "How many different symbols does the hexadecimal system use?",
+    "options": [
+      "10",
+      "16",
+      "8",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hexadecimal is base 16. It uses the digits 0 to 9 and the letters A to F."
+  },
+  {
+    "id": "cs-n331",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the hexadecimal digit A worth in decimal?",
+    "options": [
+      "1",
+      "16",
+      "11",
+      "10"
+    ],
+    "correctIndex": 3,
+    "explanation": "After 9 the hexadecimal digits continue with A for 10, B for 11, and so on up to F for 15."
+  },
+  {
+    "id": "cs-n332",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the hexadecimal number 10 worth in decimal?",
+    "options": [
+      "10",
+      "8",
+      "16",
+      "20"
+    ],
+    "correctIndex": 2,
+    "explanation": "The left digit is worth 16, so hexadecimal 10 means one 16 and no 1s, which is 16."
+  },
+  {
+    "id": "cs-n333",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "How many hexadecimal digits are needed to write the value of one byte?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "8"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each hexadecimal digit stands for 4 bits, so a byte of 8 bits needs 2 digits."
+  },
+  {
+    "id": "cs-n334",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the hexadecimal digit F written as 4-bit binary?",
+    "options": [
+      "1010",
+      "1110",
+      "1000",
+      "1111"
+    ],
+    "correctIndex": 3,
+    "explanation": "F is 15 in decimal, which is 8 + 4 + 2 + 1, so all four bits are 1."
+  },
+  {
+    "id": "cs-n335",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Web colors can be written in hexadecimal, such as #FF0000. Which color does this one show?",
+    "options": [
+      "Blue",
+      "Red",
+      "Green",
+      "White"
+    ],
+    "correctIndex": 1,
+    "explanation": "The three pairs are red, green and blue. FF is the maximum for red, and 00 means none for green and blue."
+  },
+  {
+    "id": "cs-n336",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "In ASCII, the capital letter A has the code 65. What is the code for the capital letter C?",
+    "options": [
+      "66",
+      "68",
+      "67",
+      "97"
+    ],
+    "correctIndex": 2,
+    "explanation": "Letter codes go up one at a time in alphabet order, so A is 65, B is 66 and C is 67."
+  },
+  {
+    "id": "cs-n337",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "In ASCII, how do the codes for capital letters compare with the codes for lowercase letters?",
+    "options": [
+      "Capital letters have smaller codes than their lowercase letters",
+      "Capital letters have larger codes than their lowercase letters",
+      "They have the same codes",
+      "Letters do not have codes"
+    ],
+    "correctIndex": 0,
+    "explanation": "For example, A is 65 while a is 97, so each capital letter has a smaller code than its lowercase partner."
+  },
+  {
+    "id": "cs-n338",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Why was Unicode created?",
+    "options": [
+      "To make files smaller",
+      "To replace binary",
+      "To store sound",
+      "To give a code to characters from many languages, and to symbols such as emoji"
+    ],
+    "correctIndex": 3,
+    "explanation": "ASCII only covers a small set of characters, and Unicode has room for writing systems from around the world."
+  },
+  {
+    "id": "cs-n339",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "How many characters are defined in standard ASCII?",
+    "options": [
+      "64",
+      "128",
+      "1,000",
+      "65,536"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard ASCII uses 7 bits, which gives 128 codes."
+  },
+  {
+    "id": "cs-n340",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is a pixel?",
+    "options": [
+      "A unit of file size",
+      "A kind of image file",
+      "The smallest single dot of color in a digital image",
+      "A sound sample"
+    ],
+    "correctIndex": 2,
+    "explanation": "A digital image is a grid of tiny dots called pixels, and each one has its own color."
+  },
+  {
+    "id": "cs-n341",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "In the RGB color model, what do the letters R, G and B stand for?",
+    "options": [
+      "Red, green, blue",
+      "Round, grey, black",
+      "Red, gold, brown",
+      "Raster, graphic, bitmap"
+    ],
+    "correctIndex": 0,
+    "explanation": "Screens mix red, green and blue light in different amounts to make other colors."
+  },
+  {
+    "id": "cs-n342",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What color is the RGB value (255, 255, 255)?",
+    "options": [
+      "Black",
+      "Red",
+      "Grey",
+      "White"
+    ],
+    "correctIndex": 3,
+    "explanation": "With red, green and blue all at full strength, the light mixes to white."
+  },
+  {
+    "id": "cs-n343",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "On a screen, what color is the RGB value (255, 255, 0)?",
+    "options": [
+      "Purple",
+      "Yellow",
+      "Cyan",
+      "Orange"
+    ],
+    "correctIndex": 1,
+    "explanation": "Full red light and full green light with no blue light mix to yellow."
+  },
+  {
+    "id": "cs-n344",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "A color in RGB uses one byte each for red, green and blue. How many bits does one pixel use?",
+    "options": [
+      "8",
+      "16",
+      "24",
+      "32"
+    ],
+    "correctIndex": 2,
+    "explanation": "Three bytes of 8 bits each make 24 bits."
+  },
+  {
+    "id": "cs-n345",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "A black-and-white image is 8 pixels wide and 8 pixels tall, and each pixel uses 1 bit. How many bits does the image need?",
+    "options": [
+      "8",
+      "16",
+      "32",
+      "64"
+    ],
+    "correctIndex": 3,
+    "explanation": "There are 8 x 8 = 64 pixels, and each one needs 1 bit."
+  },
+  {
+    "id": "cs-n346",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "An image is 4 pixels wide and 4 pixels tall, and each pixel uses 3 bytes. How many bytes is the image?",
+    "options": [
+      "16",
+      "48",
+      "12",
+      "24"
+    ],
+    "correctIndex": 1,
+    "explanation": "There are 16 pixels, and 16 x 3 = 48 bytes."
+  },
+  {
+    "id": "cs-n347",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "How does a computer store a sound wave?",
+    "options": [
+      "By taking a photograph of it",
+      "By storing the whole wave as one smooth curve",
+      "By measuring the wave many times each second and saving the numbers",
+      "By writing down the words that were said"
+    ],
+    "correctIndex": 2,
+    "explanation": "This is called sampling. Each measurement is stored as a number, and playing the numbers back recreates the sound."
+  },
+  {
+    "id": "cs-n348",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the effect of taking more sound samples each second?",
+    "options": [
+      "Better quality and a bigger file",
+      "Lower quality and a bigger file",
+      "Better quality and a smaller file",
+      "No change at all"
+    ],
+    "correctIndex": 0,
+    "explanation": "More samples follow the original wave more closely, but they also mean more data to store."
+  },
+  {
+    "id": "cs-n349",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Which of these is an analog device?",
+    "options": [
+      "A digital watch showing numbers",
+      "A phone screen",
+      "An MP3 file",
+      "A glass thermometer where liquid rises and falls"
+    ],
+    "correctIndex": 3,
+    "explanation": "Analog things change smoothly over a continuous range, like a liquid level. Digital things use separate numbers."
+  },
+  {
+    "id": "cs-n350",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What does an analog-to-digital converter do?",
+    "options": [
+      "Turns digital data into sound waves",
+      "Turns a continuous signal into numbers a computer can store",
+      "Makes files smaller",
+      "Joins two computers together"
+    ],
+    "correctIndex": 1,
+    "explanation": "A microphone signal is continuous, and the converter measures it and outputs digital numbers."
+  },
+  {
+    "id": "cs-n351",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "An AND gate gives an output of 1 when which of these is true?",
+    "options": [
+      "At least one input is 1",
+      "Both inputs are 0",
+      "Both inputs are 1",
+      "Exactly one input is 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "AND needs both inputs to be 1. Otherwise it outputs 0."
+  },
+  {
+    "id": "cs-n352",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Which logic gate outputs 0 only when both of its inputs are 0?",
+    "options": [
+      "OR",
+      "AND",
+      "NOT",
+      "XOR"
+    ],
+    "correctIndex": 0,
+    "explanation": "An OR gate outputs 1 if at least one input is 1, so it gives 0 only when both are 0."
+  },
+  {
+    "id": "cs-n353",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What does a NOT gate do to an input of 1?",
+    "options": [
+      "Leaves it as 1",
+      "Doubles it",
+      "Adds another 1",
+      "Flips it to 0"
+    ],
+    "correctIndex": 3,
+    "explanation": "A NOT gate outputs the opposite of its input, so 1 becomes 0 and 0 becomes 1."
+  },
+  {
+    "id": "cs-n354",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the output of NOT (1 AND 1)?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 AND 1 is 1, and NOT flips that to 0."
+  },
+  {
+    "id": "cs-n355",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "A is 0 and B is 1. What does (A OR B) AND (NOT B) give?",
+    "options": [
+      "1",
+      "It cannot be worked out",
+      "0",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "A OR B is 1, but NOT B is 0, and 1 AND 0 is 0."
+  },
+  {
+    "id": "cs-n356",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is 0101 + 0011 in binary?",
+    "options": [
+      "1000",
+      "0110",
+      "0111",
+      "1100"
+    ],
+    "correctIndex": 0,
+    "explanation": "0101 is 5 and 0011 is 3. Their sum is 8, which is 1000 in binary."
+  },
+  {
+    "id": "cs-n357",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is 1 + 1 in binary?",
+    "options": [
+      "2",
+      "11",
+      "1",
+      "10"
+    ],
+    "correctIndex": 3,
+    "explanation": "Binary has no digit 2, so 1 + 1 gives 0 and carries 1, which is written 10."
+  },
+  {
+    "id": "cs-n358",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is 1011 + 0001 in binary?",
+    "options": [
+      "1010",
+      "1100",
+      "1111",
+      "1101"
+    ],
+    "correctIndex": 1,
+    "explanation": "1011 is 11 and adding 1 makes 12, which is 1100. The carry runs through the lowest two bits."
+  },
+  {
+    "id": "cs-n359",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "A computer stores numbers in 8 bits and adds 1 to 11111111. The answer needs a 9th bit. What is this problem called?",
+    "options": [
+      "Underflow",
+      "Parity error",
+      "Overflow",
+      "Compression"
+    ],
+    "correctIndex": 2,
+    "explanation": "Overflow happens when a result is too big to fit in the number of bits available."
+  },
+  {
+    "id": "cs-n360",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is true about lossless compression?",
+    "options": [
+      "The original data can be restored exactly",
+      "Some detail is permanently removed",
+      "The file gets bigger",
+      "It only works on sound"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lossless compression makes a file smaller without throwing anything away, so the original comes back exactly."
+  },
+  {
+    "id": "cs-n361",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Which of these is usually made with lossy compression?",
+    "options": [
+      "A ZIP file of documents",
+      "A plain text file",
+      "A PNG image",
+      "A JPEG photo"
+    ],
+    "correctIndex": 3,
+    "explanation": "JPEG makes photos much smaller by removing small details that are hard to see, and they cannot be brought back."
+  },
+  {
+    "id": "cs-n362",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Run-length encoding stores 'AAAABBB' as 4A3B. What would 'CCCCCCDD' be stored as?",
+    "options": [
+      "8C",
+      "6C2D",
+      "C6D2",
+      "6C6D"
+    ],
+    "correctIndex": 1,
+    "explanation": "There are 6 C letters followed by 2 D letters, so it is stored as 6C2D."
+  },
+  {
+    "id": "cs-n363",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Why do people compress files before sending them?",
+    "options": [
+      "To make them easier to read",
+      "To add extra colors",
+      "To make them smaller, so they send faster and use less space",
+      "To make them safe from viruses"
+    ],
+    "correctIndex": 2,
+    "explanation": "A smaller file takes less time to send and less room to store."
+  },
+  {
+    "id": "cs-n364",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Two songs are saved with the same quality settings. Song A is 2 minutes long and song B is 4 minutes long. Which is most likely?",
+    "options": [
+      "Song B's file is about twice as big",
+      "Song A's file is about twice as big",
+      "Both files are exactly the same size",
+      "Song B's file is half as big"
+    ],
+    "correctIndex": 0,
+    "explanation": "At the same quality the amount of data per second is the same, so twice the length gives about twice the size."
+  },
+  {
+    "id": "cs-n365",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "A system uses even parity. The data bits are 1101. Which parity bit should be added so the total number of 1s is even?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctIndex": 3,
+    "explanation": "1101 has three 1s, which is odd. Adding a parity bit of 1 makes four 1s."
+  },
+  {
+    "id": "cs-n366",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is a parity bit used for?",
+    "options": [
+      "Making data smaller",
+      "Helping to detect a mistake in data that was sent or stored",
+      "Choosing a color",
+      "Naming a file"
+    ],
+    "correctIndex": 1,
+    "explanation": "A parity bit is an extra bit that lets the receiver check whether the number of 1s is still what it should be."
+  },
+  {
+    "id": "cs-n367",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Even parity is used. The receiver gets 10110, where the last bit is the parity bit. What does this suggest?",
+    "options": [
+      "The data arrived correctly",
+      "The message is a letter",
+      "At least one bit changed in transit",
+      "The message is compressed"
+    ],
+    "correctIndex": 2,
+    "explanation": "10110 has three 1s, which is odd, but even parity expects an even number. So a bit was probably flipped."
+  },
+  {
+    "id": "cs-n368",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is a checksum?",
+    "options": [
+      "A small value worked out from data and used to check it was not damaged",
+      "A type of image file",
+      "A faster internet connection",
+      "The total size of a hard drive"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sender and receiver both calculate a value from the data. If the values differ, the data changed along the way."
+  },
+  {
+    "id": "cs-n369",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Which list puts these units of data in order from smallest to largest?",
+    "options": [
+      "Megabyte, kilobyte, byte, gigabyte",
+      "Byte, megabyte, kilobyte, gigabyte",
+      "Kilobyte, byte, gigabyte, megabyte",
+      "Byte, kilobyte, megabyte, gigabyte"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each unit is bigger than the one before it, in the order byte, kilobyte, megabyte, gigabyte."
+  },
+  {
+    "id": "cs-n370",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "A photo is about 3 MB. About how many of these photos fit in 1 GB, counting 1 GB as 1000 MB?",
+    "options": [
+      "30",
+      "333",
+      "3",
+      "3000"
+    ],
+    "correctIndex": 1,
+    "explanation": "1000 divided by 3 is about 333."
+  },
+  {
+    "id": "cs-n371",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "An image uses 2 bits for each pixel. How many different colors can each pixel show?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Two bits have 4 patterns (00, 01, 10 and 11), so each pixel can be one of 4 colors."
+  },
+  {
+    "id": "cs-n372",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the difference between data and information?",
+    "options": [
+      "Data is raw facts, and information is data that has been given meaning",
+      "Data is a computer, and information is a program",
+      "They mean exactly the same thing",
+      "Information is stored as bits but data is not"
+    ],
+    "correctIndex": 0,
+    "explanation": "Numbers like 12, 15 and 9 are just data. Told that they are a class's test scores, they become information."
+  },
+  {
+    "id": "cs-n373",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Why can a vector image be made larger without becoming blurry?",
+    "options": [
+      "It has more pixels",
+      "It is always a smaller file",
+      "It is stored as sound",
+      "It is stored as shapes described by math, not a fixed grid of pixels"
+    ],
+    "correctIndex": 3,
+    "explanation": "A vector image is redrawn from its shape instructions at any size, so the edges stay sharp."
+  },
+  {
+    "id": "cs-n374",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "What is the smallest number of bits needed to store a yes or no answer?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": "One bit has two values, 0 and 1, so it can stand for yes and no."
+  },
+  {
+    "id": "cs-n375",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "How does a digital video create the look of movement?",
+    "options": [
+      "By storing one very large image",
+      "By changing the color of a single pixel",
+      "By showing many still images one after another very quickly",
+      "By playing sound only"
+    ],
+    "correctIndex": 2,
+    "explanation": "A video is a series of frames, and the quick change from one frame to the next looks like motion."
+  },
+  {
+    "id": "cs-n376",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Which change would make an image file smaller?",
+    "options": [
+      "Lowering its resolution",
+      "Adding more pixels",
+      "Saving it with more colors per pixel",
+      "Making it twice as wide with the same detail"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fewer pixels means less data to store, so the file gets smaller."
+  },
+  {
+    "id": "cs-n377",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "In the binary number 1101, what is the value of the leftmost 1?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "In a 4-digit binary number the left place is worth 8, because the places from the right are 1, 2, 4 and 8."
+  },
+  {
+    "id": "cs-n378",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "A text file stores the word HELLO in ASCII, using 1 byte for each character. How many bytes is that?",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "40"
+    ],
+    "correctIndex": 1,
+    "explanation": "HELLO has 5 characters and each one takes 1 byte, so it is 5 bytes."
+  },
+  {
+    "id": "cs-n379",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary & Data",
+    "question": "Why can a digital file be copied again and again without losing quality?",
+    "options": [
+      "It is stored as a wave that grows stronger",
+      "Each copy is compressed more",
+      "Copies are always a little smaller",
+      "It is stored as bits, which can be copied exactly"
+    ],
+    "correctIndex": 3,
+    "explanation": "A digital file is a list of 0s and 1s, and a copy can match every bit exactly."
   }
 ]
