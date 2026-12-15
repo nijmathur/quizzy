@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { seedQuestions } from './seedQuestions';
+import { allBuiltIn as builtIn } from '../test/builtIn';
+import { SUBJECT_IDS } from './bank';
 import { KNOWN_LEAKED_EXPLANATIONS } from './knownDataIssues';
 import type { Question } from '../types';
 
@@ -25,14 +26,14 @@ function describeQuestion(q: Question) {
 
 describe('bundled question bank', () => {
   it('contains a large bank of real question objects (no holes / undefined entries)', () => {
-    expect(seedQuestions.length).toBeGreaterThan(5000);
-    expect(seedQuestions.every(q => typeof q === 'object' && q !== null)).toBe(true);
+    expect(builtIn.length).toBeGreaterThan(5000);
+    expect(builtIn.every(q => typeof q === 'object' && q !== null)).toBe(true);
   });
 
   it('has globally unique ids', () => {
     const seen = new Set<string>();
     const dupes: string[] = [];
-    for (const q of seedQuestions) {
+    for (const q of builtIn) {
       if (seen.has(q.id)) dupes.push(q.id);
       seen.add(q.id);
     }
@@ -40,14 +41,14 @@ describe('bundled question bank', () => {
   });
 
   it('has non-empty text fields', () => {
-    const bad = seedQuestions.filter(
+    const bad = builtIn.filter(
       q => !q.id?.trim() || !q.topic?.trim() || !q.question?.trim() || !q.explanation?.trim(),
     );
     expect(bad.map(describeQuestion)).toEqual([]);
   });
 
   it('has at least 2 distinct, non-empty options and a correctIndex that points at one of them', () => {
-    const bad = seedQuestions.filter(q => {
+    const bad = builtIn.filter(q => {
       if (!Array.isArray(q.options) || q.options.length < 2) return true;
       if (q.options.some(o => typeof o !== 'string' || !o.trim())) return true;
       if (new Set(q.options.map(o => o.trim().toLowerCase())).size !== q.options.length) return true;
@@ -57,7 +58,7 @@ describe('bundled question bank', () => {
   });
 
   it('uses only known levels, with a matching subject and a well-formed grade range', () => {
-    const bad = seedQuestions.filter(
+    const bad = builtIn.filter(
       q => !LEVEL_SUBJECTS[q.level]?.includes(q.subject) || !GRADE_RANGE.test(q.gradeRange),
     );
     expect(bad.map(q => `${q.id} (${q.subject}/${q.level}/${q.gradeRange})`)).toEqual([]);
@@ -65,14 +66,14 @@ describe('bundled question bank', () => {
 
   it('has no NEW explanations containing leaked reasoning (existing ones are tracked in knownDataIssues.ts)', () => {
     const known = new Set(KNOWN_LEAKED_EXPLANATIONS);
-    const fresh = seedQuestions.filter(
+    const fresh = builtIn.filter(
       q => (LEAKED_REASONING.test(q.explanation) || LEAKED_REASONING.test(q.question)) && !known.has(q.id),
     );
     expect(fresh.map(describeQuestion)).toEqual([]);
   });
 
   it('knownDataIssues.ts only lists questions that still have the problem (the list may only shrink)', () => {
-    const byId = new Map(seedQuestions.map(q => [q.id, q]));
+    const byId = new Map(builtIn.map(q => [q.id, q]));
     const stale = KNOWN_LEAKED_EXPLANATIONS.filter(id => {
       const q = byId.get(id);
       return !q || !(LEAKED_REASONING.test(q.explanation) || LEAKED_REASONING.test(q.question));
@@ -81,9 +82,20 @@ describe('bundled question bank', () => {
   });
 
   it('every subject is present', () => {
-    const subjects = new Set(seedQuestions.map(q => q.subject));
+    const subjects = new Set(builtIn.map(q => q.subject));
     expect([...subjects].sort()).toEqual(
       ['brainBee', 'computerScience', 'geography', 'math', 'science', 'spelling', 'vocabulary'],
     );
+  });
+
+  it('each question sits in the file of its own subject, and every subject has a file', () => {
+    const files = import.meta.glob<{ default: Question[] }>('./bank/*.json', { eager: true });
+    const misplaced: string[] = [];
+    for (const [path, mod] of Object.entries(files)) {
+      const subject = path.replace('./bank/', '').replace('.json', '');
+      for (const q of mod.default) if (q.subject !== subject) misplaced.push(`${q.id} is ${q.subject} but in ${path}`);
+    }
+    expect(misplaced).toEqual([]);
+    expect(Object.keys(files).map(p => p.replace('./bank/', '').replace('.json', '')).sort()).toEqual([...SUBJECT_IDS].sort());
   });
 });

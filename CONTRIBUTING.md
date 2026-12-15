@@ -19,10 +19,9 @@ Nobody commits directly to `main`, and the pull request can only be merged when 
 
 ## Adding or fixing questions
 
-- Question data lives in `src/data/`. `bulkQuestions.ts` is very large, so search it instead of opening it in full.
+- Question data lives in `src/data/bank/`, one JSON file per subject. The math and science files are large, so search them instead of opening them in full.
 - Only add questions you wrote yourself or have the right to publish. Do not copy questions from exams, textbooks or websites without permission. Say in the pull request where the questions came from.
 - Check every answer key yourself. Wrong keys are the most common data bug.
-- If you change or remove a question that already exists, bump `SEED_VERSION` in `src/hooks/useQuestions.ts` so people who already have the old version receive the fix.
 - `npm test` checks ids, options, answer keys and levels.
 
 ## License and privacy

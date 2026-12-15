@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "sp-jsb-1",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which is spelled correctly?",
+    "options": [
+      "Befor",
+      "Before",
+      "Befour",
+      "Befoe"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Before' means earlier in time or in front of. Correct spelling: B-E-F-O-R-E."
+  },
+  {
+    "id": "sp-jsb-2",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which spelling is correct?",
+    "options": [
+      "Frend",
+      "Freind",
+      "Friend",
+      "Freiend"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Friend' — F-R-I-E-N-D. Remember: 'fri-end' — a friend is there until the end."
+  },
+  {
+    "id": "sp-jsb-3",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Sience",
+      "Scince",
+      "Sciance",
+      "Science"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Science' — S-C-I-E-N-C-E. From Latin 'scientia' meaning knowledge."
+  },
+  {
+    "id": "sp-jsb-4",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Diffrent",
+      "Different",
+      "Diferent",
+      "Diffarent"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Different' — D-I-F-F-E-R-E-N-T. Double 'f' in the middle."
+  },
+  {
+    "id": "sp-jsb-5",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling?",
+    "options": [
+      "Becaus",
+      "Because",
+      "Becouse",
+      "Becuase"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Because' — B-E-C-A-U-S-E. Mnemonic: Big Elephants Can Always Use Small Exits."
+  },
+  {
+    "id": "sp-jsb-6",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Choose the correctly spelled word:",
+    "options": [
+      "Recieve",
+      "Recive",
+      "Receive",
+      "Receve"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Receive' — R-E-C-E-I-V-E. 'I before E except after C' applies here: after C, write EI (receive, deceive)."
+  },
+  {
+    "id": "sp-jsb-7",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which is correct?",
+    "options": [
+      "Goverment",
+      "Govenment",
+      "Government",
+      "Governmet"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Government' — G-O-V-E-R-N-M-E-N-T. The 'n' before 'ment' is often dropped in speech but must be included in writing."
+  },
+  {
+    "id": "sp-jsb-8",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Beutiful",
+      "Beautiful",
+      "Beautifull",
+      "Beutifull"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Beautiful' — B-E-A-U-T-I-F-U-L. Remember 'BEAU' (French for handsome) is at the start."
+  },
+  {
+    "id": "sp-jsb-9",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Tomoro",
+      "Tomorrow",
+      "Tomorow",
+      "Tomorro"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Tomorrow' — T-O-M-O-R-R-O-W. Double 'r' in the middle."
+  },
+  {
+    "id": "sp-jsb-10",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which is spelled correctly?",
+    "options": [
+      "Wensday",
+      "Wendsday",
+      "Wednesday",
+      "Wednessday"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Wednesday' — W-E-D-N-E-S-D-A-Y. Named after Norse god Woden. The 'd' is silent in pronunciation."
+  },
+  {
+    "id": "sp-jsb-11",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Libary",
+      "Libery",
+      "Library",
+      "Librery"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Library' — L-I-B-R-A-R-Y. Often mispronounced as 'libary' — remember both 'r's."
+  },
+  {
+    "id": "sp-jsb-12",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Suprise",
+      "Surprise",
+      "Surprize",
+      "Surprice"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Surprise' — S-U-R-P-R-I-S-E. There are two 'r's: one after the 'u' and one in 'prise.'"
+  },
+  {
+    "id": "sp-jsb-13",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Choose the correctly spelled word:",
+    "options": [
+      "Occured",
+      "Occurred",
+      "Ocurred",
+      "Ocured"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Occurred' — O-C-C-U-R-R-E-D. Double 'c' AND double 'r' when adding '-ed' to 'occur.'"
+  },
+  {
+    "id": "sp-jsb-14",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which is correct?",
+    "options": [
+      "Separate",
+      "Seperate",
+      "Separete",
+      "Seprate"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Separate' — S-E-P-A-R-A-T-E. Trick: 'There's a RAT in sepaRATE.'"
+  },
+  {
+    "id": "sp-jsb-15",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Necessary",
+      "Neccesary",
+      "Necessery",
+      "Necessay"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Necessary' — N-E-C-E-S-S-A-R-Y. Trick: one Collar, two Socks — 1 C and 2 S's."
+  },
+  {
+    "id": "sp-ssb-1",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which spelling is correct?",
+    "options": [
+      "Accomodate",
+      "Accommodate",
+      "Acommodate",
+      "Acomodate"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Accommodate' — A-C-C-O-M-M-O-D-A-T-E. Double 'c' AND double 'm.'"
+  },
+  {
+    "id": "sp-ssb-2",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Consciencious",
+      "Consientious",
+      "Conscientious",
+      "Consientous"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Conscientious' contains 'science' within it: con-sci-enti-ous."
+  },
+  {
+    "id": "sp-ssb-3",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Mischievious",
+      "Mischeivous",
+      "Mischevious",
+      "Mischievous"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Mischievous' — M-I-S-C-H-I-E-V-O-U-S. Only 3 syllables: mis-chie-vous. No extra 'i.'"
+  },
+  {
+    "id": "sp-ssb-4",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which is spelled correctly?",
+    "options": [
+      "Questionnaire",
+      "Questionaire",
+      "Questionairre",
+      "Questionnairre"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Questionnaire' — Q-U-E-S-T-I-O-N-N-A-I-R-E. Double 'n' and ends in '-aire' (from French)."
+  },
+  {
+    "id": "sp-ssb-5",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Choose the correctly spelled word:",
+    "options": [
+      "Inocculate",
+      "Inoculate",
+      "Innoculate",
+      "Innocculate"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Inoculate' — I-N-O-C-U-L-A-T-E. Only one 'n' and one 'c.'"
+  },
+  {
+    "id": "sp-ssb-6",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Maintainance",
+      "Maintenance",
+      "Maintenence",
+      "Maintanance"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Maintenance' — M-A-I-N-T-E-N-A-N-C-E. Comes from 'maintain' but changes to 'maint-en-ance.'"
+  },
+  {
+    "id": "sp-ssb-7",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling?",
+    "options": [
+      "Occurence",
+      "Occurrence",
+      "Ocurrence",
+      "Occurrance"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Occurrence' — O-C-C-U-R-R-E-N-C-E. Double 'c' and double 'r.' One of the most misspelled English words."
+  },
+  {
+    "id": "sp-ssb-8",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Harrass",
+      "Harras",
+      "Harass",
+      "Haress"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Harass' — H-A-R-A-S-S. One 'r' and two 's' at the end. Commonly misspelled with a double 'r.'"
+  },
+  {
+    "id": "sp-ssb-9",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Grammer",
+      "Gramm",
+      "Gramer",
+      "Grammar"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Grammar' — G-R-A-M-M-A-R. Double 'm' in the middle and ends in '-ar' not '-er.'"
+  },
+  {
+    "id": "sp-ssb-10",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which is spelled correctly?",
+    "options": [
+      "Collateral",
+      "Colateral",
+      "Collatteral",
+      "Colatteral"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Collateral' — C-O-L-L-A-T-E-R-A-L. Double 'l' at the beginning, single 't' and 'r' in the rest."
+  },
+  {
+    "id": "sp-ssb-11",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Pharaoh",
+      "Faraoh",
+      "Pharaoa",
+      "Pharoah"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Pharaoh' — P-H-A-R-A-O-H. The 'oh' ending is unique and often misspelled as 'oah.'"
+  },
+  {
+    "id": "sp-ssb-12",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Liutenant",
+      "Leuitenant",
+      "Lieutenant",
+      "Lieutanant"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Lieutenant' — L-I-E-U-T-E-N-A-N-T. This French-origin word is famously difficult. The 'lieu' sounds like 'loo.'"
+  },
+  {
+    "id": "sp-ssb-13",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling?",
+    "options": [
+      "Restaurent",
+      "Restarant",
+      "Restaurant",
+      "Resturaunt"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Restaurant' — R-E-S-T-A-U-R-A-N-T. From French; the 'au' combination in the middle is key."
+  },
+  {
+    "id": "sp-ssb-14",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Choose the correctly spelled word:",
+    "options": [
+      "Kindergarden",
+      "Kindergardan",
+      "Kindergarten",
+      "Kinergarten"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Kindergarten' — K-I-N-D-E-R-G-A-R-T-E-N. From German: 'Kinder' (children) + 'Garten' (garden). Ends in '-garten' not '-garden.'"
+  },
+  {
+    "id": "sp-ssb-15",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Spelling",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "Silouette",
+      "Silhouette",
+      "Sihouette",
+      "Silhouete"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Silhouette' — S-I-L-H-O-U-E-T-T-E. French origin; note the silent 'h,' the 'ou,' and the double 't.'"
+  },
+  {
+    "id": "vscsbb-new-451",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a type of colorful flower often given as a gift'?",
+    "options": [
+      "toelip",
+      "tulip",
+      "twolip",
+      "toolip"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'tulip,' a flowering plant with cup-shaped blooms."
+  },
+  {
+    "id": "vscsbb-new-452",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a cold white material that falls from the sky in winter'?",
+    "options": [
+      "snoe",
+      "sno",
+      "snow",
+      "snowe"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'snow,' frozen precipitation that falls as white flakes."
+  },
+  {
+    "id": "vscsbb-new-453",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a piece of equipment used to write'?",
+    "options": [
+      "pensil",
+      "pencle",
+      "pencil",
+      "pencill"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'pencil,' a writing instrument with a graphite core."
+  },
+  {
+    "id": "vscsbb-new-454",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the meal eaten in the morning'?",
+    "options": [
+      "brekfast",
+      "breakfast",
+      "brekfest",
+      "breakfest"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'breakfast,' the first meal of the day."
+  },
+  {
+    "id": "vscsbb-new-455",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a small creature with eight legs'?",
+    "options": [
+      "spidder",
+      "spyder",
+      "spider",
+      "sipder"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'spider,' an eight-legged arachnid."
+  },
+  {
+    "id": "vscsbb-new-456",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'not telling the truth'?",
+    "options": [
+      "liying",
+      "lieing",
+      "lying",
+      "lyeing"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'lying,' the present participle of 'lie' meaning to be untruthful."
+  },
+  {
+    "id": "vscsbb-new-457",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'very pleased or happy'?",
+    "options": [
+      "delited",
+      "deelighted",
+      "delighted",
+      "dlighted"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'delighted,' meaning feeling great pleasure or joy."
+  },
+  {
+    "id": "vscsbb-new-458",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a place where animals are kept for people to visit'?",
+    "options": [
+      "zoe",
+      "zoo",
+      "zuu",
+      "zow"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'zoo,' a place where wild animals are kept and displayed."
+  },
+  {
+    "id": "vscsbb-new-459",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the time when you sleep'?",
+    "options": [
+      "nite",
+      "night",
+      "niite",
+      "nighht"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'night,' the period of darkness between sunset and sunrise."
+  },
+  {
+    "id": "vscsbb-new-460",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'moving through the air with wings'?",
+    "options": [
+      "fliying",
+      "flyying",
+      "flying",
+      "flyeing"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'flying,' moving through air using wings or an aircraft."
+  },
+  {
+    "id": "vscsbb-new-461",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a large building where people work for a company'?",
+    "options": [
+      "offise",
+      "office",
+      "ofice",
+      "offiss"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'office,' a room or building used for professional work."
+  },
+  {
+    "id": "vscsbb-new-462",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a person who plays music'?",
+    "options": [
+      "musishun",
+      "musicion",
+      "musician",
+      "musisian"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'musician,' a person who plays or composes music."
+  },
+  {
+    "id": "vscsbb-new-463",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a vehicle with two wheels powered by pedaling'?",
+    "options": [
+      "bicicle",
+      "bisicle",
+      "bicycal",
+      "bicycle"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct spelling is 'bicycle,' a two-wheeled vehicle powered by pedaling."
+  },
+  {
+    "id": "vscsbb-new-464",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a large area of salt water'?",
+    "options": [
+      "oshun",
+      "ocean",
+      "ocian",
+      "osean"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'ocean,' the vast body of salt water covering most of the earth."
+  },
+  {
+    "id": "vscsbb-new-465",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the study of numbers and solving problems'?",
+    "options": [
+      "mathamatics",
+      "mathmatics",
+      "mathematics",
+      "mathimatics"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'mathematics,' the study of numbers, quantities, and shapes."
+  },
+  {
+    "id": "vscsbb-new-466",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a season between summer and winter'?",
+    "options": [
+      "autum",
+      "autumn",
+      "autmun",
+      "autunm"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'autumn,' the season between summer and winter, also called fall."
+  },
+  {
+    "id": "vscsbb-new-467",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a person who teaches students'?",
+    "options": [
+      "techer",
+      "teacher",
+      "teatcher",
+      "teecher"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'teacher,' a person who educates or instructs others."
+  },
+  {
+    "id": "vscsbb-new-468",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the day after today'?",
+    "options": [
+      "tommorow",
+      "tommorrow",
+      "tomorrow",
+      "tomorow"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'tomorrow,' the day after the current day."
+  },
+  {
+    "id": "vscsbb-new-469",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a soft toy stuffed with material'?",
+    "options": [
+      "stuffed animmal",
+      "stuffed animel",
+      "stuffed animal",
+      "stuffed animale"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'stuffed animal,' a soft toy shaped like an animal."
+  },
+  {
+    "id": "vscsbb-new-470",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a person trained to treat sick people'?",
+    "options": [
+      "docter",
+      "doctor",
+      "dockter",
+      "doctir"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'doctor,' a person qualified to practice medicine."
+  },
+  {
+    "id": "vscsbb-new-471",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the opposite of difficult'?",
+    "options": [
+      "esay",
+      "eassy",
+      "easie",
+      "easy"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct spelling is 'easy,' meaning not difficult."
+  },
+  {
+    "id": "vscsbb-new-472",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a piece of fruit with a yellow peel'?",
+    "options": [
+      "bannana",
+      "banana",
+      "bananna",
+      "bananah"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'banana,' a curved yellow tropical fruit."
+  },
+  {
+    "id": "vscsbb-new-473",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a large gray animal with a trunk'?",
+    "options": [
+      "elefant",
+      "elephent",
+      "elephant",
+      "elephan"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'elephant,' the largest land animal with a long trunk."
+  },
+  {
+    "id": "vscsbb-new-474",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'someone who is related to you, like a son or daughter of your aunt or uncle'?",
+    "options": [
+      "cuzin",
+      "cosin",
+      "cousin",
+      "couzin"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'cousin,' the child of one's aunt or uncle."
+  },
+  {
+    "id": "vscsbb-new-475",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'to move through water'?",
+    "options": [
+      "swiming",
+      "swimeing",
+      "swimming",
+      "swimmeng"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'swimming,' moving through water using the body."
+  },
+  {
+    "id": "vscsbb-new-476",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a person who fixes pipes and plumbing'?",
+    "options": [
+      "plummer",
+      "plumer",
+      "plumbar",
+      "plumber"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct spelling is 'plumber,' a tradesperson who works with pipes and plumbing systems."
+  },
+  {
+    "id": "vscsbb-new-477",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the hard outer covering of an egg'?",
+    "options": [
+      "shel",
+      "shell",
+      "shelle",
+      "schell"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'shell,' the hard outer covering of an egg or nut."
+  },
+  {
+    "id": "vscsbb-new-478",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a building where people go to pray'?",
+    "options": [
+      "cherch",
+      "chirch",
+      "church",
+      "chearch"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'church,' a building for Christian worship."
+  },
+  {
+    "id": "vscsbb-new-479",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a group of stars forming a pattern'?",
+    "options": [
+      "constallation",
+      "constellation",
+      "constelation",
+      "constellasion"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'constellation,' a group of stars forming a recognized pattern."
+  },
+  {
+    "id": "vscsbb-new-480",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'someone who keeps your teeth healthy'?",
+    "options": [
+      "dentest",
+      "dentust",
+      "dentast",
+      "dentist"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct spelling is 'dentist,' a professional who cares for teeth and gums."
+  },
+  {
+    "id": "vscsbb-new-481",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'to move from one place to another over a long distance'?",
+    "options": [
+      "travvel",
+      "travel",
+      "travell",
+      "trabel"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'travel,' to go from one place to another, often a long distance."
+  },
+  {
+    "id": "vscsbb-new-482",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a place where people buy food and supplies'?",
+    "options": [
+      "supermarkit",
+      "supermarket",
+      "supermarkett",
+      "supirmarket"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'supermarket,' a large store selling food and household goods."
+  },
+  {
+    "id": "vscsbb-new-483",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a colorful arc in the sky after rain'?",
+    "options": [
+      "rainboe",
+      "rainbo",
+      "rainbow",
+      "rainbowe"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'rainbow,' the arc of colors seen in the sky after rain."
+  },
+  {
+    "id": "vscsbb-new-484",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a written piece telling a story'?",
+    "options": [
+      "storey",
+      "storie",
+      "story",
+      "storry"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'story,' a narrative account of events."
+  },
+  {
+    "id": "vscsbb-new-485",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a person who draws pictures as a profession'?",
+    "options": [
+      "artust",
+      "artist",
+      "artiste",
+      "artiest"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'artist,' a person who creates art professionally."
+  },
+  {
+    "id": "vscsbb-new-486",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a building where sick people are cared for'?",
+    "options": [
+      "hospitle",
+      "hospital",
+      "hospitall",
+      "hospetal"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'hospital,' a facility providing medical care to patients."
+  },
+  {
+    "id": "vscsbb-new-487",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the direction where the sun rises'?",
+    "options": [
+      "eest",
+      "esst",
+      "east",
+      "easte"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'east,' the direction in which the sun rises."
+  },
+  {
+    "id": "vscsbb-new-488",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a baby dog'?",
+    "options": [
+      "pupie",
+      "puppy",
+      "pupy",
+      "puppey"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'puppy,' a young dog."
+  },
+  {
+    "id": "vscsbb-new-489",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the part of your body you use to think'?",
+    "options": [
+      "brane",
+      "brain",
+      "brayne",
+      "brein"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'brain,' the organ inside the skull responsible for thought."
+  },
+  {
+    "id": "vscsbb-new-490",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a book used in school to learn a subject'?",
+    "options": [
+      "textboock",
+      "textbok",
+      "textbook",
+      "texbook"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'textbook,' an educational book used for studying a subject."
+  },
+  {
+    "id": "vscsbb-new-491",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the season when plants bloom and it gets warmer'?",
+    "options": [
+      "springe",
+      "spreng",
+      "spring",
+      "sporing"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'spring,' the season between winter and summer."
+  },
+  {
+    "id": "vscsbb-new-492",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'being sorry for something you did wrong'?",
+    "options": [
+      "appalogy",
+      "apology",
+      "appolegy",
+      "apolegy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'apology,' an expression of regret for wrongdoing."
+  },
+  {
+    "id": "vscsbb-new-493",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a tool used to cut paper or fabric'?",
+    "options": [
+      "sissors",
+      "scissors",
+      "scizors",
+      "siscors"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'scissors,' a cutting tool with two blades."
+  },
+  {
+    "id": "vscsbb-new-494",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'to make something ready for use'?",
+    "options": [
+      "prepaire",
+      "prepare",
+      "prepear",
+      "prepar"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'prepare,' to make ready in advance."
+  },
+  {
+    "id": "vscsbb-new-495",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a number above zero'?",
+    "options": [
+      "posative",
+      "pozitive",
+      "positive",
+      "possitive"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'positive,' meaning greater than zero in math."
+  },
+  {
+    "id": "vscsbb-new-496",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a period of 100 years'?",
+    "options": [
+      "centiry",
+      "sentury",
+      "century",
+      "senterry"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'century,' a period of one hundred years."
+  },
+  {
+    "id": "vscsbb-new-497",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'able to be touched or seen; real'?",
+    "options": [
+      "concreet",
+      "concret",
+      "concrete",
+      "concreete"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'concrete,' meaning real and definite (also a building material)."
+  },
+  {
+    "id": "vscsbb-new-498",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a very long story about heroic adventures'?",
+    "options": [
+      "adventore",
+      "adventure",
+      "adventur",
+      "adventture"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'adventure,' an exciting or dangerous experience."
+  },
+  {
+    "id": "vscsbb-new-499",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'having to do with the mind'?",
+    "options": [
+      "mentall",
+      "mental",
+      "mentel",
+      "mentul"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'mental,' relating to the mind."
+  },
+  {
+    "id": "vscsbb-new-500",
+    "subject": "spelling",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the ability to bounce back after hardship'?",
+    "options": [
+      "resillience",
+      "resilliance",
+      "resiliance",
+      "resilience"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct spelling is 'resilience,' the capacity to recover from difficulties."
+  },
+  {
+    "id": "vscsbb-new-501",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a disease that spreads widely through a population'?",
+    "options": [
+      "epidemmic",
+      "epidemic",
+      "epidamic",
+      "epedemic"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'epidemic,' a widespread occurrence of a disease."
+  },
+  {
+    "id": "vscsbb-new-502",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'acting without thinking of consequences'?",
+    "options": [
+      "impulsave",
+      "impulsive",
+      "inpulsive",
+      "impulseve"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'impulsive,' acting on impulse without forethought."
+  },
+  {
+    "id": "vscsbb-new-503",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the process of becoming better at something through practice'?",
+    "options": [
+      "improvment",
+      "imrovement",
+      "improvemant",
+      "improvement"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct spelling is 'improvement,' the process of getting better."
+  },
+  {
+    "id": "vscsbb-new-504",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a specialist in financial accounts'?",
+    "options": [
+      "acountant",
+      "accountent",
+      "accountant",
+      "acoountant"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'accountant,' a professional who manages financial accounts."
+  },
+  {
+    "id": "vscsbb-new-505",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'able to dissolve in liquid'?",
+    "options": [
+      "soluble",
+      "solluble",
+      "solabile",
+      "solubal"
+    ],
+    "correctIndex": 0,
+    "explanation": "The correct spelling is 'soluble,' meaning able to be dissolved in liquid."
+  },
+  {
+    "id": "vscsbb-new-506",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the state of being resistant to a disease'?",
+    "options": [
+      "imunity",
+      "immnunity",
+      "immunity",
+      "imuneity"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'immunity,' the body's ability to resist a disease."
+  },
+  {
+    "id": "vscsbb-new-507",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'existing everywhere at the same time'?",
+    "options": [
+      "ubiqitous",
+      "ubiquituous",
+      "ubiquitous",
+      "ubiquitos"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'ubiquitous,' meaning present everywhere at once."
+  },
+  {
+    "id": "vscsbb-new-508",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'an official agreement between countries'?",
+    "options": [
+      "treety",
+      "tready",
+      "treaty",
+      "treatie"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'treaty,' a formal agreement between nations."
+  },
+  {
+    "id": "vscsbb-new-509",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a person who commits a crime'?",
+    "options": [
+      "criminal",
+      "criminall",
+      "criminel",
+      "crimminal"
+    ],
+    "correctIndex": 0,
+    "explanation": "The correct spelling is 'criminal,' a person who has committed a crime."
+  },
+  {
+    "id": "vscsbb-new-510",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the ability to understand and share the feelings of another'?",
+    "options": [
+      "empathie",
+      "empathy",
+      "empaty",
+      "emmpathy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'empathy,' the ability to understand and share another's feelings."
+  },
+  {
+    "id": "vscsbb-new-511",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'very determined and not giving up'?",
+    "options": [
+      "persistant",
+      "persistent",
+      "persistint",
+      "persistend"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'persistent,' meaning continuing despite obstacles."
+  },
+  {
+    "id": "vscsbb-new-512",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the separation of different groups of people'?",
+    "options": [
+      "segragation",
+      "segregasion",
+      "segregation",
+      "segragtion"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'segregation,' the enforced separation of groups."
+  },
+  {
+    "id": "vscsbb-new-513",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a belief that something is untrue'?",
+    "options": [
+      "skeptacism",
+      "skepticism",
+      "scepticizm",
+      "skepticizm"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'skepticism,' doubt about accepted beliefs or facts."
+  },
+  {
+    "id": "vscsbb-new-514",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'having the power to produce results'?",
+    "options": [
+      "efficasious",
+      "effficacious",
+      "efficacious",
+      "efficacous"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'efficacious,' meaning producing the desired result."
+  },
+  {
+    "id": "vscsbb-new-515",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a branch of science dealing with living organisms'?",
+    "options": [
+      "biolegy",
+      "biology",
+      "biolojy",
+      "byology"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'biology,' the study of living organisms."
+  },
+  {
+    "id": "vscsbb-new-516",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'having to do with government and managing a country'?",
+    "options": [
+      "politicle",
+      "politecal",
+      "political",
+      "politicall"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'political,' relating to politics and government."
+  },
+  {
+    "id": "vscsbb-new-517",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'something given as a reward for winning'?",
+    "options": [
+      "trophie",
+      "trofy",
+      "trophy",
+      "trophey"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'trophy,' an award given as a prize."
+  },
+  {
+    "id": "vscsbb-new-518",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a feeling of extreme happiness'?",
+    "options": [
+      "euphoreea",
+      "euphoria",
+      "euphoreah",
+      "euforia"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'euphoria,' an intense feeling of happiness or excitement."
+  },
+  {
+    "id": "vscsbb-new-519",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a period of economic decline'?",
+    "options": [
+      "reccession",
+      "recesion",
+      "recession",
+      "recission"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'recession,' a period of temporary economic decline."
+  },
+  {
+    "id": "vscsbb-new-520",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the study of the mind and behavior'?",
+    "options": [
+      "psycology",
+      "psychology",
+      "psychollogy",
+      "psichology"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'psychology,' the scientific study of the mind and behavior."
+  },
+  {
+    "id": "vscsbb-new-521",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'tending to keep things to oneself; not open'?",
+    "options": [
+      "secretive",
+      "secretave",
+      "secreteve",
+      "secrative"
+    ],
+    "correctIndex": 0,
+    "explanation": "The correct spelling is 'secretive,' tending to keep things private."
+  },
+  {
+    "id": "vscsbb-new-522",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a person who tells jokes and entertains'?",
+    "options": [
+      "commedian",
+      "comedian",
+      "comediann",
+      "comedien"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'comedian,' a person who performs comedy."
+  },
+  {
+    "id": "vscsbb-new-523",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'formally accusing someone of a crime'?",
+    "options": [
+      "inditement",
+      "indicment",
+      "indictment",
+      "indictmant"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'indictment,' a formal charge or accusation of a serious crime."
+  },
+  {
+    "id": "vscsbb-new-524",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a word that has the same meaning as another'?",
+    "options": [
+      "sinonim",
+      "synonim",
+      "synonym",
+      "synonymn"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'synonym,' a word with the same or similar meaning as another."
+  },
+  {
+    "id": "vscsbb-new-525",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'based on assumptions rather than facts'?",
+    "options": [
+      "hypotheticle",
+      "hypothetical",
+      "hypothetikal",
+      "hypothettical"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'hypothetical,' relating to a hypothesis or supposition."
+  },
+  {
+    "id": "vscsbb-new-526",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'an underwater research vessel'?",
+    "options": [
+      "submaren",
+      "submarine",
+      "submerine",
+      "submarene"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'submarine,' a vessel designed to operate underwater."
+  },
+  {
+    "id": "vscsbb-new-527",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the process of absorbing nutrients from food'?",
+    "options": [
+      "diggestion",
+      "digesion",
+      "digestion",
+      "dijestion"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'digestion,' the process of breaking down food to absorb nutrients."
+  },
+  {
+    "id": "vscsbb-new-528",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'caused by a germ or microorganism'?",
+    "options": [
+      "infectous",
+      "infectious",
+      "infectiuos",
+      "infecshus"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'infectious,' capable of being transmitted through microorganisms."
+  },
+  {
+    "id": "vscsbb-new-529",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'happening by chance without a plan'?",
+    "options": [
+      "spontanious",
+      "spontaneous",
+      "spontaneus",
+      "sponaneous"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'spontaneous,' occurring without advance planning."
+  },
+  {
+    "id": "vscsbb-new-530",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a declaration made under oath'?",
+    "options": [
+      "afidavit",
+      "affidavit",
+      "affadavit",
+      "affidavet"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'affidavit,' a written statement confirmed by oath."
+  },
+  {
+    "id": "vscsbb-new-531",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'of great importance or consequence'?",
+    "options": [
+      "signiffcant",
+      "significent",
+      "significant",
+      "significiant"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'significant,' meaning of notable importance."
+  },
+  {
+    "id": "vscsbb-new-532",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a legal agreement or arrangement'?",
+    "options": [
+      "negociation",
+      "negotiasion",
+      "negotiation",
+      "negotitation"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'negotiation,' discussion aimed at reaching an agreement."
+  },
+  {
+    "id": "vscsbb-new-533",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a substance that speeds up a chemical reaction'?",
+    "options": [
+      "catalist",
+      "catalyst",
+      "catalest",
+      "catylast"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'catalyst,' a substance that increases the rate of a chemical reaction."
+  },
+  {
+    "id": "vscsbb-new-534",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'relating to the nervous system'?",
+    "options": [
+      "nuerological",
+      "neurologicle",
+      "neurological",
+      "neuorogical"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'neurological,' relating to the nervous system."
+  },
+  {
+    "id": "vscsbb-new-535",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the action of including people from all groups equally'?",
+    "options": [
+      "inclussion",
+      "inclusion",
+      "incloosion",
+      "inclushion"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'inclusion,' the practice of including all people equally."
+  },
+  {
+    "id": "vscsbb-new-536",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'not able to be defeated or overcome'?",
+    "options": [
+      "invinsible",
+      "invinceable",
+      "invincible",
+      "invincibel"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'invincible,' too powerful to be defeated."
+  },
+  {
+    "id": "vscsbb-new-537",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a person who works to promote a cause'?",
+    "options": [
+      "advocat",
+      "advocate",
+      "advocaet",
+      "advocatte"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'advocate,' a person who supports or promotes a cause."
+  },
+  {
+    "id": "vscsbb-new-538",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'related to the interpretation of written text'?",
+    "options": [
+      "literasy",
+      "literacy",
+      "litteracy",
+      "literace"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'literacy,' the ability to read and write."
+  },
+  {
+    "id": "vscsbb-new-539",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the formal system of rules for a language'?",
+    "options": [
+      "gramar",
+      "grammar",
+      "grammer",
+      "grammarr"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'grammar,' the system of rules governing language use."
+  },
+  {
+    "id": "vscsbb-new-540",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'very harmful or damaging in a gradual way'?",
+    "options": [
+      "pernishus",
+      "pernicius",
+      "pernicious",
+      "pernicous"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'pernicious,' having a harmful effect, especially in a subtle way."
+  },
+  {
+    "id": "vscsbb-new-541",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the state of perfect happiness'?",
+    "options": [
+      "felicety",
+      "felicity",
+      "felisity",
+      "feliciti"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'felicity,' intense happiness or bliss."
+  },
+  {
+    "id": "vscsbb-new-542",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a substance produced by a gland in the body'?",
+    "options": [
+      "hormonne",
+      "hormone",
+      "harmone",
+      "hormoone"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'hormone,' a chemical substance produced by a gland."
+  },
+  {
+    "id": "vscsbb-new-543",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'able to use both hands with equal skill'?",
+    "options": [
+      "ambidexterous",
+      "ambidextrous",
+      "amibdextrous",
+      "ambidextrious"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'ambidextrous,' able to use both hands equally well."
+  },
+  {
+    "id": "vscsbb-new-544",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a government in which citizens vote for leaders'?",
+    "options": [
+      "democrasy",
+      "democrcy",
+      "democracy",
+      "democrocy"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct spelling is 'democracy,' a system of government by elected representatives."
+  },
+  {
+    "id": "vscsbb-new-545",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the belief that all people are equal and deserve equal rights'?",
+    "options": [
+      "equallity",
+      "equality",
+      "equalety",
+      "equalitty"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'equality,' the state of being equal in rights and opportunities."
+  },
+  {
+    "id": "vscsbb-new-546",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the process of breaking down organic matter'?",
+    "options": [
+      "decomposision",
+      "decomposition",
+      "decompasition",
+      "decompostion"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'decomposition,' the process of rotting or breaking down."
+  },
+  {
+    "id": "vscsbb-new-547",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'very complex and detailed'?",
+    "options": [
+      "intricat",
+      "intricate",
+      "intricaet",
+      "intrikate"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'intricate,' having many complex and interrelated parts."
+  },
+  {
+    "id": "vscsbb-new-548",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the quality of being morally right or justified'?",
+    "options": [
+      "righteoussness",
+      "rightousness",
+      "rightiousness",
+      "righteousness"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct spelling is 'righteousness,' the quality of being morally right."
+  },
+  {
+    "id": "vscsbb-new-549",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'the formal statement of a mathematical rule'?",
+    "options": [
+      "equasion",
+      "equation",
+      "equaytion",
+      "equattion"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'equation,' a mathematical statement that two expressions are equal."
+  },
+  {
+    "id": "vscsbb-new-550",
+    "subject": "spelling",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Spelling",
+    "question": "Which is the correct spelling of the word that means 'a written document listing items or events in order'?",
+    "options": [
+      "chranicle",
+      "chronicle",
+      "chronicel",
+      "cronicle"
+    ],
+    "correctIndex": 1,
+    "explanation": "The correct spelling is 'chronicle,' a factual written account of important events in order."
+  }
+]

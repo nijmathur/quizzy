@@ -8,8 +8,6 @@ export interface Question {
   options: string[];
   correctIndex: number;
   explanation: string;
-  /** Set by the Admin editor; protects a seed question from being overwritten by a seed re-sync. */
-  userEdited?: boolean;
 }
 
 export interface QuizAttempt {

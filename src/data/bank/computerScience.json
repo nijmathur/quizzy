@@ -1,0 +1,322 @@
+[
+  {
+    "id": "cs-1",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Computing Basics",
+    "question": "What does 'CPU' stand for?",
+    "options": [
+      "Computer Processing Unit",
+      "Central Processing Unit",
+      "Core Power Unit",
+      "Central Program Utility"
+    ],
+    "correctIndex": 1,
+    "explanation": "CPU = Central Processing Unit. It executes instructions and performs calculations — the 'brain' of the computer."
+  },
+  {
+    "id": "cs-2",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary",
+    "question": "What is the decimal value of the binary number 1010?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "correctIndex": 1,
+    "explanation": "1010 = 1×8 + 0×4 + 1×2 + 0×1 = 8+0+2+0 = 10."
+  },
+  {
+    "id": "cs-3",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary",
+    "question": "What is the binary representation of the decimal number 7?",
+    "options": [
+      "011",
+      "101",
+      "110",
+      "111"
+    ],
+    "correctIndex": 3,
+    "explanation": "7 = 4+2+1 = 1×4 + 1×2 + 1×1 = 111 in binary."
+  },
+  {
+    "id": "cs-4",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "In programming, what is a 'loop' used for?",
+    "options": [
+      "To stop a program",
+      "To repeat instructions multiple times",
+      "To store a single value",
+      "To connect to the internet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Loops repeat a block of code — either a set number of times (for loop) or until a condition is met (while loop)."
+  },
+  {
+    "id": "cs-5",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet",
+    "question": "What does 'HTTP' stand for?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "High Technology Transfer Program",
+      "HyperText Tracking Program",
+      "Home Text Transfer Protocol"
+    ],
+    "correctIndex": 0,
+    "explanation": "HTTP (HyperText Transfer Protocol) defines how messages are formatted and transmitted on the World Wide Web."
+  },
+  {
+    "id": "cs-6",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms",
+    "question": "What is an algorithm?",
+    "options": [
+      "A type of virus",
+      "A step-by-step set of instructions to solve a problem",
+      "A programming language",
+      "A type of memory"
+    ],
+    "correctIndex": 1,
+    "explanation": "An algorithm is a finite, ordered set of well-defined instructions to solve a problem or complete a task."
+  },
+  {
+    "id": "cs-7",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Data",
+    "question": "How many bits are in one byte?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctIndex": 2,
+    "explanation": "1 byte = 8 bits. A bit is 0 or 1 (binary digit). Bytes are used to measure memory and file sizes."
+  },
+  {
+    "id": "cs-8",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What does an 'if-else' statement do?",
+    "options": [
+      "Repeats code a fixed number of times",
+      "Stores a value",
+      "Executes different code based on whether a condition is true or false",
+      "Connects two computers"
+    ],
+    "correctIndex": 2,
+    "explanation": "An if-else statement is a conditional: if the condition is true, execute block A; otherwise, execute block B. It enables decision-making in code."
+  },
+  {
+    "id": "cs-9",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Data",
+    "question": "What is the difference between RAM and ROM?",
+    "options": [
+      "RAM is permanent; ROM is temporary",
+      "RAM is temporary (volatile); ROM is permanent (non-volatile)",
+      "They are the same",
+      "RAM is input; ROM is output"
+    ],
+    "correctIndex": 1,
+    "explanation": "RAM (Random Access Memory) is temporary and loses data when power is off. ROM (Read-Only Memory) is permanent, retaining data without power (e.g., firmware)."
+  },
+  {
+    "id": "cs-10",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Networks",
+    "question": "What does 'IP' stand for in 'IP address'?",
+    "options": [
+      "Internet Processor",
+      "Internet Protocol",
+      "Internal Program",
+      "Interconnect Point"
+    ],
+    "correctIndex": 1,
+    "explanation": "IP stands for Internet Protocol. An IP address is a unique numeric label assigned to each device on a network for identification and communication."
+  },
+  {
+    "id": "cs-11",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is a variable in programming?",
+    "options": [
+      "A function that loops",
+      "A named storage location that holds a value",
+      "A type of error",
+      "An output device"
+    ],
+    "correctIndex": 1,
+    "explanation": "A variable is a named container in memory that stores a value which can be accessed and modified by the program. Example: x = 5 stores the value 5 in variable x."
+  },
+  {
+    "id": "cs-12",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Security",
+    "question": "What is the purpose of a firewall?",
+    "options": [
+      "Speed up internet connection",
+      "Store large amounts of data",
+      "Monitor and control incoming/outgoing network traffic to protect against threats",
+      "Design websites"
+    ],
+    "correctIndex": 2,
+    "explanation": "A firewall is a network security system that monitors and controls incoming and outgoing network traffic based on security rules, forming a barrier against unauthorized access."
+  },
+  {
+    "id": "cs-13",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is debugging in programming?",
+    "options": [
+      "Writing new code",
+      "The process of finding and fixing errors in code",
+      "Deleting a program",
+      "Creating a database"
+    ],
+    "correctIndex": 1,
+    "explanation": "Debugging is the process of identifying, analyzing, and fixing bugs (errors) in a computer program. The term originated when a real moth caused an early computer malfunction."
+  },
+  {
+    "id": "cs-14",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Data",
+    "question": "What does GUI stand for?",
+    "options": [
+      "General Unified Interface",
+      "Graphical User Interface",
+      "Global Utility Interpreter",
+      "General User Input"
+    ],
+    "correctIndex": 1,
+    "explanation": "GUI stands for Graphical User Interface. It allows users to interact with electronic devices through visual icons, buttons, and menus rather than text commands."
+  },
+  {
+    "id": "cs-15",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Binary",
+    "question": "How many different values can 3 bits represent?",
+    "options": [
+      "3",
+      "6",
+      "8",
+      "16"
+    ],
+    "correctIndex": 2,
+    "explanation": "3 bits can represent 2³ = 8 different values (000, 001, 010, 011, 100, 101, 110, 111)."
+  },
+  {
+    "id": "cs-16",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Algorithms",
+    "question": "What is the time complexity described as when an algorithm's time grows proportionally with input size?",
+    "options": [
+      "O(1) – constant",
+      "O(log n) – logarithmic",
+      "O(n) – linear",
+      "O(n²) – quadratic"
+    ],
+    "correctIndex": 2,
+    "explanation": "O(n) linear time complexity means the running time grows directly proportional to the size of the input (n). If n doubles, the time doubles."
+  },
+  {
+    "id": "cs-17",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Data Structures",
+    "question": "What is an array in programming?",
+    "options": [
+      "A loop that repeats indefinitely",
+      "A function that sorts data",
+      "A collection of elements stored at contiguous memory locations",
+      "A type of conditional statement"
+    ],
+    "correctIndex": 2,
+    "explanation": "An array is a data structure that stores a fixed-size sequential collection of elements of the same type. Elements are accessed by their index (position number)."
+  },
+  {
+    "id": "cs-18",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Internet",
+    "question": "What does URL stand for?",
+    "options": [
+      "Universal Resource Locator",
+      "Uniform Resource Locator",
+      "Universal Record Link",
+      "Unified Routing Language"
+    ],
+    "correctIndex": 1,
+    "explanation": "URL stands for Uniform Resource Locator — the address of a specific web resource (page, image, file) on the internet. Example: https://www.example.com"
+  },
+  {
+    "id": "cs-19",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Programming",
+    "question": "What is the output of: x = 5; x = x + 3; print(x)?",
+    "options": [
+      "5",
+      "3",
+      "8",
+      "x+3"
+    ],
+    "correctIndex": 2,
+    "explanation": "x starts at 5. Then x is updated to x+3 = 5+3 = 8. The output is 8."
+  },
+  {
+    "id": "cs-20",
+    "subject": "computerScience",
+    "level": "CS",
+    "gradeRange": "Grades 4-8",
+    "topic": "Encoding",
+    "question": "What encoding system do computers use at the lowest level to represent all data?",
+    "options": [
+      "Decimal (base 10)",
+      "Hexadecimal (base 16)",
+      "Binary (base 2)",
+      "Octal (base 8)"
+    ],
+    "correctIndex": 2,
+    "explanation": "All computer data — text, images, sound, video — is ultimately stored and processed in binary (base 2), using only 0s and 1s, because electronic circuits represent two states: off (0) and on (1)."
+  }
+]

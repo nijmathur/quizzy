@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "jgb-us-1",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "US States & Capitals",
+    "question": "What is the capital of the United States?",
+    "options": [
+      "New York City",
+      "Los Angeles",
+      "Washington, D.C.",
+      "Chicago"
+    ],
+    "correctIndex": 2,
+    "explanation": "Washington, D.C. (District of Columbia) is the capital of the United States. It is home to the White House, Congress, and the Supreme Court."
+  },
+  {
+    "id": "jgb-us-2",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "US States & Capitals",
+    "question": "How many states are there in the United States?",
+    "options": [
+      "48",
+      "49",
+      "50",
+      "52"
+    ],
+    "correctIndex": 2,
+    "explanation": "The United States has 50 states. The 48 contiguous (connected) states plus Alaska (northwest of Canada) and Hawaii (in the Pacific Ocean)."
+  },
+  {
+    "id": "jgb-us-3",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "US States & Capitals",
+    "question": "Which state is the largest in area in the United States?",
+    "options": [
+      "Texas",
+      "California",
+      "Montana",
+      "Alaska"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alaska is the largest US state by area, at about 1.7 million km² — more than twice the size of Texas, which is the second largest."
+  },
+  {
+    "id": "jgb-us-4",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "US States & Capitals",
+    "question": "What is the capital of Texas?",
+    "options": [
+      "Houston",
+      "Dallas",
+      "Austin",
+      "San Antonio"
+    ],
+    "correctIndex": 2,
+    "explanation": "Austin is the capital of Texas. It is also the fastest-growing large city in the US. Houston is the largest city in Texas, but not the capital."
+  },
+  {
+    "id": "jgb-us-5",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "US States & Capitals",
+    "question": "Which ocean is on the EAST coast of the United States?",
+    "options": [
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Atlantic Ocean"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Atlantic Ocean borders the eastern United States. The Pacific Ocean borders the western coast. This is easy to remember: \"Atlantic = East.\""
+  },
+  {
+    "id": "jgb-cont-1",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Continents & Oceans",
+    "question": "How many continents are there on Earth?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Earth has 7 continents: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America, and South America."
+  },
+  {
+    "id": "jgb-cont-2",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Continents & Oceans",
+    "question": "Which is the largest continent?",
+    "options": [
+      "Africa",
+      "North America",
+      "Asia",
+      "Europe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Asia is the largest continent, covering about 44.6 million km² — about 30% of Earth's total land area. It is also the most populous continent."
+  },
+  {
+    "id": "jgb-cont-3",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Continents & Oceans",
+    "question": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Pacific Ocean is the largest and deepest ocean, covering about 165 million km² — nearly half of the world's ocean area. It contains the Mariana Trench, the deepest point on Earth."
+  },
+  {
+    "id": "jgb-cont-4",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Continents & Oceans",
+    "question": "Which continent is located entirely in the Southern Hemisphere and is covered in ice?",
+    "options": [
+      "Australia",
+      "South America",
+      "Africa",
+      "Antarctica"
+    ],
+    "correctIndex": 3,
+    "explanation": "Antarctica is the southernmost continent, surrounding the South Pole. It is covered by an ice sheet averaging 2.3 km thick and is the coldest, driest, and windiest continent."
+  },
+  {
+    "id": "jgb-cont-5",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Continents & Oceans",
+    "question": "The equator is an imaginary line that:",
+    "options": [
+      "Separates North America from South America",
+      "Runs from the North Pole to the South Pole",
+      "Divides Earth into the Northern and Southern Hemispheres at 0° latitude",
+      "Marks the international date line"
+    ],
+    "correctIndex": 2,
+    "explanation": "The equator is an imaginary circle at 0° latitude that divides Earth into the Northern and Southern Hemispheres. Regions near the equator receive the most direct sunlight and are typically tropical."
+  },
+  {
+    "id": "jgb-world-1",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Basic World Geography",
+    "question": "Which is the longest river in the world?",
+    "options": [
+      "Amazon River",
+      "Mississippi River",
+      "Nile River",
+      "Yangtze River"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Nile River in Africa is generally considered the longest river in the world at approximately 6,650 km. It flows northward through northeastern Africa into the Mediterranean Sea."
+  },
+  {
+    "id": "jgb-world-2",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Basic World Geography",
+    "question": "What is the capital of France?",
+    "options": [
+      "London",
+      "Berlin",
+      "Madrid",
+      "Paris"
+    ],
+    "correctIndex": 3,
+    "explanation": "Paris is the capital and largest city of France. It is known as the \"City of Light\" and is home to famous landmarks like the Eiffel Tower and the Louvre Museum."
+  },
+  {
+    "id": "jgb-world-3",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Basic World Geography",
+    "question": "Which mountain range is the highest in the world?",
+    "options": [
+      "The Andes",
+      "The Rocky Mountains",
+      "The Alps",
+      "The Himalayas"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Himalayas in Asia are the world's highest mountain range, containing Mount Everest — the tallest peak on Earth at 8,849 m (29,032 ft). The range spans five countries."
+  },
+  {
+    "id": "jgb-world-4",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Basic World Geography",
+    "question": "What is the capital of China?",
+    "options": [
+      "Shanghai",
+      "Hong Kong",
+      "Beijing",
+      "Tokyo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Beijing is the capital of China. It has been China's political center for much of the past eight centuries and is home to the Forbidden City and Tiananmen Square."
+  },
+  {
+    "id": "jgb-world-5",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades 1-3",
+    "topic": "Basic World Geography",
+    "question": "Which continent is the country of Brazil located on?",
+    "options": [
+      "North America",
+      "Africa",
+      "South America",
+      "Asia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Brazil is located in South America. It is the largest country in South America and the fifth largest in the world, covering nearly half the continent's land area."
+  },
+  {
+    "id": "sgb-cap-1",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Countries & Capitals",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Brisbane"
+    ],
+    "correctIndex": 2,
+    "explanation": "Canberra is the capital of Australia. It was purpose-built as the capital as a compromise between Sydney and Melbourne, and became the capital in 1913."
+  },
+  {
+    "id": "sgb-cap-2",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Countries & Capitals",
+    "question": "Which country has the largest population in the world?",
+    "options": [
+      "USA",
+      "India",
+      "China",
+      "Indonesia"
+    ],
+    "correctIndex": 1,
+    "explanation": "India surpassed China to become the world's most populous country in 2023, with over 1.4 billion people. China is second, followed by the USA, Indonesia, and Pakistan."
+  },
+  {
+    "id": "sgb-cap-3",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Countries & Capitals",
+    "question": "What is the capital of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Montreal",
+      "Ottawa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ottawa, in the province of Ontario, is the capital of Canada. Toronto is the largest city in Canada, but Ottawa has been the capital since 1857."
+  },
+  {
+    "id": "sgb-cap-4",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Countries & Capitals",
+    "question": "Which country is both a continent and a country?",
+    "options": [
+      "Greenland",
+      "New Zealand",
+      "Antarctica",
+      "Australia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Australia is unique in being both a continent and a sovereign country. The country (Commonwealth of Australia) occupies the entire Australian continent."
+  },
+  {
+    "id": "sgb-cap-5",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Countries & Capitals",
+    "question": "The Amazon River flows through which country before emptying into the Atlantic Ocean?",
+    "options": [
+      "Colombia",
+      "Peru",
+      "Bolivia",
+      "Brazil"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Amazon River flows primarily through Brazil, entering the Atlantic Ocean near the city of Belém. It carries about 20% of all fresh water discharged into Earth's oceans."
+  },
+  {
+    "id": "sgb-phys-1",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Physical Geography",
+    "question": "The Sahara Desert is located on which continent?",
+    "options": [
+      "Asia",
+      "Australia",
+      "South America",
+      "Africa"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Sahara is located in North Africa and is the world's largest hot desert, covering about 9.2 million km² — roughly the size of the United States."
+  },
+  {
+    "id": "sgb-phys-2",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Physical Geography",
+    "question": "Mount Everest, the world's tallest peak, is located in the:",
+    "options": [
+      "Andes Mountains, South America",
+      "Rocky Mountains, North America",
+      "Himalayas, on the border of Nepal and Tibet (China)",
+      "Alps, Europe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mount Everest (8,849 m / 29,032 ft) is in the Himalayan range on the border between Nepal and Tibet (China). It was first summited by Edmund Hillary and Tenzing Norgay in 1953."
+  },
+  {
+    "id": "sgb-phys-3",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Physical Geography",
+    "question": "The Great Barrier Reef is located off the coast of which country?",
+    "options": [
+      "Brazil",
+      "Indonesia",
+      "Australia",
+      "Philippines"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Great Barrier Reef is located in the Coral Sea, off the northeastern coast of Australia (Queensland). It is the world's largest coral reef system and a UNESCO World Heritage Site."
+  },
+  {
+    "id": "sgb-phys-4",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Physical Geography",
+    "question": "Which of the following is the deepest lake in the world?",
+    "options": [
+      "Lake Superior",
+      "Caspian Sea",
+      "Lake Baikal",
+      "Lake Titicaca"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lake Baikal in Siberia, Russia, is the world's deepest lake at 1,642 m. It contains about 20% of the world's unfrozen fresh surface water and is the oldest lake on Earth."
+  },
+  {
+    "id": "sgb-phys-5",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Physical Geography",
+    "question": "The Andes Mountains run along the western edge of which continent?",
+    "options": [
+      "North America",
+      "Europe",
+      "Africa",
+      "South America"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Andes are the world's longest mountain range, running about 7,000 km along the western coast of South America through Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile, and Argentina."
+  },
+  {
+    "id": "sgb-us-1",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "US Geography",
+    "question": "The Mississippi River empties into which body of water?",
+    "options": [
+      "Atlantic Ocean",
+      "Gulf of Mexico",
+      "Pacific Ocean",
+      "Caribbean Sea"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Mississippi River, the second-longest river in North America, flows southward through the central US and empties into the Gulf of Mexico near New Orleans, Louisiana."
+  },
+  {
+    "id": "sgb-us-2",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "US Geography",
+    "question": "Which US state is made up entirely of islands in the Pacific Ocean?",
+    "options": [
+      "Florida",
+      "California",
+      "Hawaii",
+      "Alaska"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hawaii is the only US state composed entirely of islands. It consists of 8 main islands and 129 smaller ones in the central Pacific Ocean, formed by volcanic activity over a hot spot."
+  },
+  {
+    "id": "sgb-us-3",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "US Geography",
+    "question": "The Great Lakes are a group of five large freshwater lakes in North America. Which lake is the largest by surface area?",
+    "options": [
+      "Lake Michigan",
+      "Lake Erie",
+      "Lake Superior",
+      "Lake Ontario"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lake Superior is the largest of the Great Lakes by surface area (82,100 km²) and is the largest freshwater lake in the world by surface area. The Great Lakes spell HOMES: Huron, Ontario, Michigan, Erie, Superior."
+  },
+  {
+    "id": "sgb-us-4",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "US Geography",
+    "question": "Which mountain range runs along the eastern United States?",
+    "options": [
+      "The Rocky Mountains",
+      "The Sierra Nevada",
+      "The Appalachian Mountains",
+      "The Cascade Range"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Appalachian Mountains run roughly parallel to the east coast of North America, stretching from Alabama in the south to Maine in the north. They are among the oldest mountain ranges in the world."
+  },
+  {
+    "id": "sgb-us-5",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "US Geography",
+    "question": "Which US state borders both Canada and Mexico?",
+    "options": [
+      "New Mexico",
+      "Arizona",
+      "Montana",
+      "No US state borders both"
+    ],
+    "correctIndex": 3,
+    "explanation": "No US state borders both Canada and Mexico. States bordering Mexico are Texas, New Mexico, Arizona, and California. States bordering Canada include Montana, North Dakota, Minnesota, and others along the northern border."
+  },
+  {
+    "id": "sgb-cult-1",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cultural & Regional Geography",
+    "question": "The Nile River flows through Egypt and empties into the:",
+    "options": [
+      "Red Sea",
+      "Mediterranean Sea",
+      "Indian Ocean",
+      "Atlantic Ocean"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Nile River flows northward through northeastern Africa, passing through Sudan and Egypt, and empties into the Mediterranean Sea through a large delta near Alexandria."
+  },
+  {
+    "id": "sgb-cult-2",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cultural & Regional Geography",
+    "question": "Which country is home to the Amazon Rainforest, the world's largest tropical rainforest?",
+    "options": [
+      "Venezuela",
+      "Brazil",
+      "Peru",
+      "Colombia"
+    ],
+    "correctIndex": 1,
+    "explanation": "About 60% of the Amazon Rainforest is located in Brazil. The Amazon spans 9 countries in South America and is the world's largest tropical rainforest, covering over 5.5 million km²."
+  },
+  {
+    "id": "sgb-cult-3",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cultural & Regional Geography",
+    "question": "The Panama Canal connects which two oceans?",
+    "options": [
+      "Atlantic and Indian Oceans",
+      "Pacific and Indian Oceans",
+      "Atlantic and Pacific Oceans",
+      "Arctic and Atlantic Oceans"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Panama Canal cuts through the Isthmus of Panama in Central America, connecting the Atlantic Ocean (via the Caribbean Sea) to the Pacific Ocean. It opened in 1914 and dramatically shortened shipping routes."
+  },
+  {
+    "id": "sgb-cult-4",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cultural & Regional Geography",
+    "question": "The Suez Canal connects the Mediterranean Sea to the:",
+    "options": [
+      "Red Sea (and thus the Indian Ocean)",
+      "Black Sea",
+      "Persian Gulf",
+      "Atlantic Ocean"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Suez Canal in Egypt connects the Mediterranean Sea to the Red Sea, providing a direct shipping route between Europe and Asia without going around Africa. It opened in 1869."
+  },
+  {
+    "id": "sgb-cult-5",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Cultural & Regional Geography",
+    "question": "Which continent has the most countries?",
+    "options": [
+      "Asia",
+      "South America",
+      "Europe",
+      "Africa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Africa has the most countries of any continent — 54 recognized sovereign nations. Nigeria is the most populous, and Algeria is the largest by area."
+  },
+  {
+    "id": "g-jgb-4",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "USA",
+    "question": "Which is the largest U.S. state by area?",
+    "options": [
+      "Texas",
+      "California",
+      "Montana",
+      "Alaska"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alaska is the largest U.S. state, more than twice the size of Texas."
+  },
+  {
+    "id": "g-jgb-5",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "India",
+    "question": "What is the capital city of India?",
+    "options": [
+      "Mumbai",
+      "Kolkata",
+      "New Delhi",
+      "Chennai"
+    ],
+    "correctIndex": 2,
+    "explanation": "New Delhi is the capital of India and seat of government."
+  },
+  {
+    "id": "g-jgb-6",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "Map Skills",
+    "question": "On a compass, which direction is opposite to North?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "Northeast"
+    ],
+    "correctIndex": 2,
+    "explanation": "South is directly opposite North on a compass."
+  },
+  {
+    "id": "g-jgb-7",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "Landforms",
+    "question": "What is the name for a large flowing body of freshwater that empties into the sea?",
+    "options": [
+      "Lake",
+      "Pond",
+      "River",
+      "Ocean"
+    ],
+    "correctIndex": 2,
+    "explanation": "A river is a large natural stream of water flowing toward the ocean, lake, or another river."
+  },
+  {
+    "id": "g-jgb-8",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "Landforms",
+    "question": "What do we call a large area of flat land higher than the surrounding land?",
+    "options": [
+      "Valley",
+      "Plateau",
+      "Canyon",
+      "Peninsula"
+    ],
+    "correctIndex": 1,
+    "explanation": "A plateau is an elevated flat-topped landform rising steeply above the surrounding area."
+  },
+  {
+    "id": "g-jgb-9",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "Continents",
+    "question": "On which continent is the Amazon rainforest located?",
+    "options": [
+      "Africa",
+      "Asia",
+      "South America",
+      "North America"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Amazon rainforest is located in South America, primarily in Brazil."
+  },
+  {
+    "id": "g-jgb-10",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "Countries",
+    "question": "Which country is known as the 'Land of the Rising Sun'?",
+    "options": [
+      "China",
+      "Korea",
+      "Japan",
+      "India"
+    ],
+    "correctIndex": 2,
+    "explanation": "Japan is known as the Land of the Rising Sun. Its name in Japanese (Nihon) means 'origin of the sun.'"
+  },
+  {
+    "id": "g-jgb-11",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "USA",
+    "question": "On which coast of the United States is California located?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+    ],
+    "correctIndex": 1,
+    "explanation": "California is on the West Coast of the United States, bordering the Pacific Ocean."
+  },
+  {
+    "id": "g-jgb-12",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "World",
+    "question": "Which is the smallest continent?",
+    "options": [
+      "Europe",
+      "Antarctica",
+      "Australia",
+      "South America"
+    ],
+    "correctIndex": 2,
+    "explanation": "Australia is the smallest continent (Oceania), though it is also the world's largest island."
+  },
+  {
+    "id": "g-jgb-13",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "India",
+    "question": "Which ocean lies to the south of India?",
+    "options": [
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Indian Ocean borders India to the south. India's peninsular shape means it has the Arabian Sea on the west and the Bay of Bengal on the east."
+  },
+  {
+    "id": "g-jgb-14",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "Landmarks",
+    "question": "The Statue of Liberty is located in which U.S. city?",
+    "options": [
+      "Washington D.C.",
+      "Chicago",
+      "New York City",
+      "Los Angeles"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Statue of Liberty is on Liberty Island in New York Harbor, New York City. It was a gift from France."
+  },
+  {
+    "id": "g-jgb-15",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "World",
+    "question": "Which mountain range separates Europe from Asia?",
+    "options": [
+      "Alps",
+      "Himalayas",
+      "Ural Mountains",
+      "Rockies"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ural Mountains in Russia form the traditional boundary between the European and Asian parts of Eurasia."
+  },
+  {
+    "id": "g-jgb-16",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "USA",
+    "question": "How many states make up the United States of America?",
+    "options": [
+      "48",
+      "49",
+      "50",
+      "52"
+    ],
+    "correctIndex": 2,
+    "explanation": "The USA has 50 states. The 48 contiguous states plus Alaska (northwest of Canada) and Hawaii (Pacific Ocean)."
+  },
+  {
+    "id": "g-jgb-17",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "World",
+    "question": "What is the largest country in the world by land area?",
+    "options": [
+      "China",
+      "United States",
+      "Canada",
+      "Russia"
+    ],
+    "correctIndex": 3,
+    "explanation": "Russia is the world's largest country by area, spanning 17.1 million km² across Europe and Asia."
+  },
+  {
+    "id": "g-jgb-18",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "India",
+    "question": "What is the longest river in India?",
+    "options": [
+      "Yamuna",
+      "Indus",
+      "Ganga (Ganges)",
+      "Godavari"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ganga (Ganges) is India's longest river at about 2,525 km, originating in the Himalayas and emptying into the Bay of Bengal."
+  },
+  {
+    "id": "g-jgb-19",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "Climate",
+    "question": "Which region of Earth receives the most direct sunlight year-round and is generally the warmest?",
+    "options": [
+      "Polar regions",
+      "Temperate zones",
+      "The Equator",
+      "Mountain peaks"
+    ],
+    "correctIndex": 2,
+    "explanation": "The equator receives direct, concentrated sunlight year-round. It has no seasons and remains warm and humid, supporting tropical rainforests."
+  },
+  {
+    "id": "g-jgb-20",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "USA",
+    "question": "Which is the longest river in the United States?",
+    "options": [
+      "Colorado River",
+      "Ohio River",
+      "Missouri River",
+      "Mississippi River"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Missouri River is technically the longest, but the Mississippi-Missouri river system is the largest. The Mississippi River is the most significant, stretching ~3,730 km."
+  },
+  {
+    "id": "g-sgb-2",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Mountains",
+    "question": "Which mountain range contains Mount Everest?",
+    "options": [
+      "Alps",
+      "Andes",
+      "Himalayas",
+      "Rockies"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mount Everest (8,849 m) is on the Nepal-Tibet border in the Himalayas."
+  },
+  {
+    "id": "g-sgb-3",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "India – Rivers",
+    "question": "Which river is considered most sacred in Hinduism?",
+    "options": [
+      "Indus",
+      "Brahmaputra",
+      "Ganga (Ganges)",
+      "Yamuna"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Ganga is India's holiest river, originating in the Gangotri glacier and considered sacred in Hinduism."
+  },
+  {
+    "id": "g-sgb-4",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Climate",
+    "question": "Which biome is characterized by less than 250mm annual rain and extreme temperatures?",
+    "options": [
+      "Tropical rainforest",
+      "Tundra",
+      "Desert",
+      "Savanna"
+    ],
+    "correctIndex": 2,
+    "explanation": "Deserts receive < 250 mm/year, have sparse vegetation, and often large day/night temperature swings."
+  },
+  {
+    "id": "g-sgb-5",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Population",
+    "question": "Which country has the largest population in the world (as of 2023)?",
+    "options": [
+      "United States",
+      "India",
+      "China",
+      "Indonesia"
+    ],
+    "correctIndex": 1,
+    "explanation": "India surpassed China as the world's most populous country in 2023 with over 1.4 billion people."
+  },
+  {
+    "id": "g-sgb-7",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Environment",
+    "question": "Which weather phenomenon involves unusual warming of Pacific Ocean surface temperatures?",
+    "options": [
+      "La Niña",
+      "El Niño",
+      "Monsoon",
+      "Trade winds"
+    ],
+    "correctIndex": 1,
+    "explanation": "El Niño is a climate pattern with unusually warm central/eastern Pacific temperatures, disrupting global weather."
+  },
+  {
+    "id": "g-sgb-8",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "India – States",
+    "question": "Which Indian state is known as the 'Land of Five Rivers'?",
+    "options": [
+      "Rajasthan",
+      "Haryana",
+      "Punjab",
+      "Himachal Pradesh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Punjab means 'Land of Five Rivers' (panj=five, ab=water). The rivers are Sutlej, Beas, Ravi, Chenab, Jhelum."
+  },
+  {
+    "id": "g-sgb-9",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Capitals",
+    "question": "What is the capital of Brazil?",
+    "options": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Brasília",
+      "Salvador"
+    ],
+    "correctIndex": 2,
+    "explanation": "Brasília is Brazil's capital, built in the 1950s-60s as a planned city. São Paulo is the largest city."
+  },
+  {
+    "id": "g-sgb-11",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Geography",
+    "question": "Which ocean lies between Europe/Africa and the Americas?",
+    "options": [
+      "Pacific",
+      "Indian",
+      "Atlantic",
+      "Arctic"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Atlantic Ocean separates the Americas (West) from Europe and Africa (East)."
+  },
+  {
+    "id": "g-sgb-13",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "India – Geography",
+    "question": "Which mountain range runs along the western coast of India?",
+    "options": [
+      "Vindhya Range",
+      "Eastern Ghats",
+      "Western Ghats",
+      "Satpura Range"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Western Ghats (Sahyadri) run parallel to India's western coast. They are a UNESCO World Heritage Site and biodiversity hotspot."
+  },
+  {
+    "id": "g-sgb-14",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Geography",
+    "question": "What is the term for the imaginary line at 0° latitude?",
+    "options": [
+      "Prime Meridian",
+      "Tropic of Cancer",
+      "Equator",
+      "International Date Line"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Equator is the imaginary circle at 0° latitude that divides Earth into the Northern and Southern Hemispheres."
+  },
+  {
+    "id": "g-sgb-15",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Geography",
+    "question": "Which is the world's smallest country by area?",
+    "options": [
+      "Monaco",
+      "San Marino",
+      "Liechtenstein",
+      "Vatican City"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vatican City (~0.44 km²), the headquarters of the Catholic Church located within Rome, is the world's smallest country."
+  },
+  {
+    "id": "g-sgb-16",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Geography",
+    "question": "On which continent is the Amazon River located?",
+    "options": [
+      "Africa",
+      "North America",
+      "South America",
+      "Asia"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Amazon River flows through South America, primarily through Brazil. It is the world's largest river by discharge volume."
+  },
+  {
+    "id": "g-sgb-17",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "India",
+    "question": "What is the currency of India?",
+    "options": [
+      "Rupee",
+      "Taka",
+      "Yen",
+      "Dollar"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Indian Rupee (₹) is the official currency of India. The Reserve Bank of India manages the issuance."
+  },
+  {
+    "id": "g-sgb-18",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Plate Tectonics",
+    "question": "What do we call the boundary where two tectonic plates collide?",
+    "options": [
+      "Divergent boundary",
+      "Transform boundary",
+      "Convergent boundary",
+      "Rift zone"
+    ],
+    "correctIndex": 2,
+    "explanation": "A convergent boundary is where two plates collide. Oceanic plate subducts under continental plate (forming trenches), or two continents collide (forming mountains like the Himalayas)."
+  },
+  {
+    "id": "g-sgb-19",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Geography",
+    "question": "Which country has the world's longest coastline?",
+    "options": [
+      "United States",
+      "Russia",
+      "Australia",
+      "Canada"
+    ],
+    "correctIndex": 3,
+    "explanation": "Canada has the world's longest coastline (~202,080 km), due to its vast northern territory and many islands."
+  },
+  {
+    "id": "g-sgb-20",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "India",
+    "question": "Which is the largest state in India by area?",
+    "options": [
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Rajasthan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rajasthan is India's largest state by area (~342,239 km²), known for the Thar Desert. Uttar Pradesh is most populous."
+  },
+  {
+    "id": "g-sgb-22",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Physical Geography",
+    "question": "What is the term for a narrow strip of land connecting two larger land areas?",
+    "options": [
+      "Peninsula",
+      "Cape",
+      "Isthmus",
+      "Strait"
+    ],
+    "correctIndex": 2,
+    "explanation": "An isthmus is a narrow strip of land with water on both sides that connects two larger landmasses. Example: the Isthmus of Panama connects North and South America."
+  },
+  {
+    "id": "g-sgb-23",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "World Geography",
+    "question": "Which sea separates Europe from Africa?",
+    "options": [
+      "Red Sea",
+      "Black Sea",
+      "Mediterranean Sea",
+      "Arabian Sea"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Mediterranean Sea separates southern Europe (north) from North Africa (south), bordered by 21 countries."
+  },
+  {
+    "id": "g-sgb-24",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "India",
+    "question": "How many states does India have (as of 2024)?",
+    "options": [
+      "25",
+      "28",
+      "29",
+      "32"
+    ],
+    "correctIndex": 1,
+    "explanation": "India currently has 28 states and 8 Union Territories, for a total of 36 administrative divisions."
+  },
+  {
+    "id": "g-sgb-25",
+    "subject": "geography",
+    "level": "SGB",
+    "gradeRange": "Grades 4-8",
+    "topic": "Deserts",
+    "question": "Which is the largest cold desert in the world?",
+    "options": [
+      "Gobi Desert",
+      "Sahara Desert",
+      "Patagonian Desert",
+      "Antarctic Desert"
+    ],
+    "correctIndex": 3,
+    "explanation": "Antarctica is the world's largest cold desert (~14.2 million km²). A desert is defined by low precipitation — Antarctica receives very little snow/rain annually."
+  }
+]

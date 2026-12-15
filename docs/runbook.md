@@ -78,7 +78,7 @@ Faster, but only a stop-gap: in the Cloudflare dashboard open Workers, then `qui
 
 **A merge did not start a build.** Start one by hand (above). Then check that the Cloudflare GitHub app still has access to the `quizzy` repository (GitHub settings, Applications). This happened once after the setup on 2026-12-15.
 
-**Users report a wrong answer or odd explanation.** Not an outage. Use the "Wrong or unclear question" issue template, fix the data in a pull request, and bump `SEED_VERSION` if the question already existed.
+**Users report a wrong answer or odd explanation.** Not an outage. Use the "Wrong or unclear question" issue template, and fix the data in a pull request. The fix reaches everyone after the merge deploys.
 
 **Users report a white screen.** Ask them to clear the site's data in the browser (their quiz history is stored there and will be lost). Then look for a recent change to `src/data/` or the storage code.
 

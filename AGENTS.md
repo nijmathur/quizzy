@@ -29,8 +29,8 @@ User flow: `/` pick subject -> level -> topic -> `/quiz/:subject/:level/:topic` 
    unless the user explicitly says to.
 5. **No AI attribution** anywhere in git: no `Co-Authored-By:` trailers, no "Generated with ..." lines, and no AI tool or assistant as author, committer or co-author, in commits, PR titles, PR bodies or comments. Commits are authored by the owner only.
 6. **Never force-push or rewrite history on a shared branch** (certainly not `main`) without explicit owner approval.
-7. If you correct, change or remove an **existing** question, **bump `SEED_VERSION`** in `src/hooks/useQuestions.ts`.
-8. **Don't open `src/data/bulkQuestions.ts` whole** (83k lines, 2.2 MB). Use `grep -n`, `sed -n 'A,Bp'`, or Read with offset/limit.
+7. Built-in questions live in `src/data/bank/<subject>.json` and are loaded from the site on every visit, so corrections, removals and new questions reach everyone on the next deploy. There is nothing to bump.
+8. **Don't open `src/data/bank/math.json` or `science.json` whole** (about 1 MB each). Use `grep -n`, `jq`, a Node or Python script, or Read with offset/limit.
 9. Don't weaken or delete a test to get green. Fix the cause. New behaviour needs a test.
 10. **Check every change against the license and the privacy notice before you call it done.** The checklist is in [the license and privacy check](#license-privacy-check). If a change would collect data, add a tracker, or bring in code or content with an incompatible license, stop and ask the owner first.
 
@@ -51,7 +51,7 @@ npm run preview      # serve ./dist
 Before every push run: `npm run lint && npm test && npm run build` - the same three things CI runs.
 
 Notes: the build emits one ~2.2 MB chunk and a Vite size warning plus a Babel "deoptimised styling" note for
-`bulkQuestions.ts`; both are expected. `dist/` and `node_modules/` are gitignored. tsconfig is strict with `noUnusedLocals`,
+the largest data files; both are expected. `dist/` and `node_modules/` are gitignored. tsconfig is strict with `noUnusedLocals`,
 `noUnusedParameters`, `verbatimModuleSyntax` (use `import type`) and `erasableSyntaxOnly` (no `enum`/`namespace`/parameter properties).
 
 ## 4. File structure
@@ -82,14 +82,13 @@ Notes: the build emits one ~2.2 MB chunk and a Vite size warning plus a Babel "d
     ├── pages/                                    # Home, Quiz, Results, Progress, History, Admin, Disclaimer
     │   └── QuizFlow.test.tsx  AppRoutes.test.tsx # page / flow tests
     ├── hooks/
-    │   ├── useQuestions.ts (+ .test.tsx)         # question bank in localStorage, SEED_VERSION sync, CRUD
+    │   ├── useQuestions.ts (+ .test.tsx)         # loads built-in questions per subject, keeps the user's own changes, CRUD
     │   └── useProgress.ts  (+ .test.tsx)         # quiz history in localStorage, per-topic aggregates
     ├── types/index.ts                            # Question, QuizAttempt, TopicProgress
     ├── test/setup.ts                             # jest-dom matchers, clears localStorage between tests
     └── data/
-        ├── seedQuestions.ts                      # own array + exports `seedQuestions` (concatenates the three below)
-        ├── iscSscGeoQuestions.ts  jsonNewQuestions.ts
-        ├── bulkQuestions.ts                      # ~5,200 generated questions - HUGE
+        ├── bank/<subject>.json                   # the built-in questions, one file per subject (math and science ~1 MB)
+        ├── bank/index.ts                         # loads a subject's file on demand (one download per subject)
         ├── questions.test.ts                     # data integrity tests (run on all 5,782 questions)
         ├── knownDataIssues.ts                    # ids with leaked authoring text; empty and must stay empty
         └── (no other files: the old temp_*.json batches and helper scripts were removed)
@@ -148,12 +147,12 @@ A required check name must match the CI job `name:` exactly; if you rename a job
 
 ## 6. Testing
 
-`npm test` runs everything (Vitest, jsdom). CI runs it on every PR. Current suite (59 tests):
+`npm test` runs everything (Vitest, jsdom). CI runs it on every PR. Current suite (60 tests):
 
 | File | Covers |
 |---|---|
-| `src/data/questions.test.ts` | all 5,782 questions: unique ids, no holes, non-empty text, ≥ 2 distinct options, valid `correctIndex`, valid level/subject, grade-range format, no *new* leaked-reasoning explanations, `knownDataIssues.ts` not stale (the list is empty) |
-| `src/hooks/useQuestions.test.tsx` | first load, corrupt/`null` storage, appending new seed ids, `SEED_VERSION` re-sync (refresh stale, keep edited + custom, drop removed, runs once), CRUD, reset, topic queries |
+| `src/data/questions.test.ts` | all 5,782 questions, each in its own subject's file: unique ids, no holes, non-empty text, ≥ 2 distinct options, valid `correctIndex`, valid level/subject, grade-range format, no *new* leaked-reasoning explanations, `knownDataIssues.ts` not stale (the list is empty) |
+| `src/hooks/useQuestions.test.tsx` | per-subject loading, no bank copy in storage, add/edit/move/delete (deletes are permanent), reset, corrupt storage, one-time move from the old storage format |
 | `src/quizSelection.test.ts` | 15-question picking: no repeats until a topic is used up, oldest seen reused first, small topics, corrupt `quiz_seen` storage |
 | `src/hooks/useProgress.test.tsx` | save attempt, ordering, persistence, per-topic best/last/attempts, clear |
 | `src/pages/QuizFlow.test.tsx` | whole quiz -> feedback -> saved attempt -> results; single-answer rule; empty topic; unknown result id |
@@ -167,7 +166,7 @@ is cleared before each test; avoid asserting on random shuffle order (see how `Q
 
 Not automated (check by hand when you touch them): the Admin form, Progress and History pages, real-browser layout on a phone.
 Manual smoke test: `npm run dev` -> complete a quiz -> results/history/progress -> Admin add/edit/delete/reset -> reload a deep link
-(`/progress`) -> test with empty `localStorage` **and** with existing data (delete only `quiz_seed_version` to replay the re-sync).
+(`/progress`) -> test with empty `localStorage` **and** with existing data (and with old-format data: put a JSON array of questions in `quiz_questions` to replay the one-time move).
 
 ## 7. Code style
 
@@ -182,14 +181,14 @@ Manual smoke test: `npm run dev` -> complete a quiz -> results/history/progress 
 
 <a id="section-8"></a>
 
-## 8. Data (large dataset) and the seed-sync mechanism
+## 8. Data (large dataset) and how questions are loaded
 
-`seedQuestions` = hand-written math + `iscSscGeoQuestions` + `jsonNewQuestions` + `bulkQuestions`: **5,782 questions** - science 1,908,
-math 3,159, geography 72, vocabulary 473, spelling 130, neuroscience 20, computer science 20; ~190 topics (1-108 questions each). Serialised it is ~2.0 M
-characters, **about 40% of the ~5 M character `localStorage` quota**; quiz history (which copies questions) shares that quota.
+The built-in bank is **5,782 questions** in `src/data/bank/<subject>.json`: science 1,908, math 3,159, geography 72, vocabulary 473,
+spelling 130, neuroscience 20, computer science 20; ~190 topics (1-108 questions each). Each file is a JSON array of question objects.
+The app downloads a subject's file only when that subject is opened, and never copies it into browser storage.
 
 ```ts
-interface Question { id; subject; level; gradeRange; topic; question; options: string[]; correctIndex; explanation; userEdited? }
+interface Question { id; subject; level; gradeRange; topic; question; options: string[]; correctIndex; explanation }
 ```
 Levels: JSC/ISC/SSC (science), MB1/MB2/MB3 (math), JGB/SGB (geography), JSB/SSB (vocabulary **and** spelling), CS, BB - always filter by subject **and** level.
 
@@ -197,19 +196,15 @@ Levels: JSC/ISC/SSC (science), MB1/MB2/MB3 (math), JGB/SGB (geography), JSB/SSB 
 - **Provenance:** only add questions that were written for this project or that the owner has the right to publish. Never paste questions from exams, books or websites. State the source (own work, or a license or permission) in the PR description.
 - Ids are globally unique (prefixes: `s-…`, `m3-…`, `isc-…`, `jsc-new-N`, `isc-new-N`, `ssc-new-N`, `mb1mb2-new-N`, `mb3geo-new-N`, `vscsbb-new-N`,
   `mb1-bulk-N`, `mb2-bulk-N`, `isc2-bulk-N`, `ssc2-bulk-N`; user-created ones are UUIDs). Use a new prefix for a new batch.
-- Match the generated format (one object per question, `id` first, single quotes with `\'`, `subject: '…' as Question['subject']`). Never emit `,,` (array holes break the app; lint and tests catch it).
+- Keep the JSON format: a 2-space indented array, one object per question with the fields in the order `id, subject, level, gradeRange, topic, question, options, correctIndex, explanation`. A question goes in the file of its subject..
 - Prefer a Node script over hand-editing; run it against explicit paths. **Verify answer keys** - LLM-generated keys are the usual source of errors
   (19 duplicate-option questions, 3 of them with wrong keys, were found by the data tests). Write explanations as clean student-facing text.
 - `npm test` must pass without adding to `knownDataIssues.ts`. That list is empty and must stay empty: fix the question instead (text *and* answer key).
 
-**How seed data reaches users** (`useQuestions.loadQuestions`):
-1. No/corrupt stored questions -> write the whole seed + `quiz_seed_version`.
-2. Stored seed version == `SEED_VERSION` -> keep stored questions, append seed ids not stored yet. *New* questions need no bump.
-3. Stored seed version < `SEED_VERSION` -> one-time `syncWithSeed`: user-created (UUID) and `userEdited` questions are kept; other stored seed questions
-   are replaced by the current source version or dropped if removed; missing ones appended.
-
-**Bump `SEED_VERSION` (currently 2) whenever you correct, change or delete an existing seed question**, otherwise returning users keep the old copy.
-Known quirk: deleting a *seed* question in Admin is not permanent (it returns on next load).
+**How questions reach users** (`useQuestions` and `src/data/bank/index.ts`):
+- Built-in questions are fetched from the site per subject on every visit, so a fix or new question is live after the next deploy. No version number to bump.
+- Browser storage (`quiz_user_questions`) only holds the user's own changes: questions they added, edited copies of built-in ones, and ids of built-in ones they deleted (deletes are permanent).
+- People who used the old version had the whole bank copied into `quiz_questions`. On their first visit it is converted once: their added and edited questions are kept, the copy is deleted.
 
 The Tailwind setup scans only listed sources: `src/index.css` has `@import "tailwindcss" source(none)` and `@source` lines for `index.html`,
 `App.tsx`, `pages`, `components`. **A new folder with Tailwind classes needs its own `@source` line**, or its classes silently won't exist
@@ -316,9 +311,9 @@ The code is MIT licensed, and the app tells visitors, many of them children, tha
 | White screen, console `Cannot read properties of undefined/null` | Hole/`,,` in a data file, or corrupt `quiz_history`. `npm run lint`, `npm test`; clear site data |
 | Tailwind classes missing in production | Folder not covered by an `@source` line in `src/index.css` |
 | Deep link (`/progress`) 404s after deploy | `[assets] not_found_handling` removed from `wrangler.toml`, or a different host config |
-| Correction not visible to existing users | `SEED_VERSION` not bumped, or the user edited that question in Admin |
+| Correction not visible to a user | Not deployed yet, the browser still has the old subject file cached (hard reload), or the user has their own edited copy of that question |
 | `Branch name` check fails | Branch must be `feature/…` or `hotfix/…`; rename with `git branch -m`, push the new name, reopen the PR |
 | Cloudflare build fails with a name mismatch | Dashboard Worker name ≠ `name` in `wrangler.toml` |
 | Cloudflare build fails on Node/Vite | Node < 20.19: ensure `.nvmrc` is honoured or set `NODE_VERSION=22` |
 | `tsc -b` errors | Strict flags; fix the types, don't loosen tsconfig |
-| Tool/agent slow or out of context | Opened `bulkQuestions.ts` whole - use `grep`/`sed -n` |
+| Tool/agent slow or out of context | Opened `math.json` or `science.json` whole - use `grep`, `jq` or a script |

@@ -63,8 +63,8 @@ flowchart TD
     Routes --> Home & Quiz & Results & Progress & History & Admin & Disclaimer
     Home & Quiz & Admin --> UQ[useQuestions]
     Quiz & Results & Progress & History --> UP[useProgress]
-    UQ --> Seed[(seedQuestions<br/>bundled)]
-    UQ <--> LS1[(localStorage<br/>quiz_questions, quiz_seed_version)]
+    UQ --> Bank[(src/data/bank/*.json<br/>one download per subject)]
+    UQ <--> LS1[(localStorage<br/>quiz_user_questions)]
     UP <--> LS2[(localStorage<br/>quiz_history)]
 ```
 
@@ -82,17 +82,21 @@ in one mounted component is visible in another.
 ## 4. Data architecture
 
 ### 4.1 The question bank
-`src/data/seedQuestions.ts` concatenates four modules:
+The built-in questions are in `src/data/bank/<subject>.json`, one JSON array per subject. `src/data/bank/index.ts` loads a subject's file
+with a dynamic import, so Vite builds each subject as its own file and the browser downloads it only when that subject is opened.
 
-| Module | Content | Origin |
+| File | Questions | Download (gzip) |
 |---|---|---|
-| `seedQuestions.ts` (own array) | ~114 hand-written math questions | hand-written |
-| `iscSscGeoQuestions.ts` | ~140 ISC/SSC science and geography | hand-written |
-| `jsonNewQuestions.ts` | ~310 questions | generated from a JSON export (the source file has been removed from the repo) |
-| `bulkQuestions.ts` | ~5,200 questions, **~2.2 MB source** | machine-generated in batches (the intermediate files and helper scripts have been removed) |
+| `math.json` | 3,159 | ~153 KB |
+| `science.json` | 1,908 | ~193 KB |
+| `vocabulary.json` | 473 | ~34 KB |
+| `spelling.json` | 130 | ~8 KB |
+| `geography.json` | 72 | ~7 KB |
+| `brainBee.json` (neuroscience) | 20 | ~3 KB |
+| `computerScience.json` | 20 | ~3 KB |
 
-Total **5,782** questions; 7 subjects, 14 subject/level pairs, ~190 topics (1-108 questions per topic, median 5).
-The intermediate batch files and helper scripts used to build the bank are no longer in the repository; they remain in git history.
+Total **5,782** questions; 7 subjects, 14 subject/level pairs, ~190 topics (1-108 questions per topic, median 5). The app itself is
+~276 KB (~87 KB gzip) without any questions.
 
 ### 4.2 Integrity
 `src/data/questions.test.ts` runs on every PR: unique ids, no holes, non-empty text, ≥ 2 distinct options, valid
@@ -103,32 +107,29 @@ The intermediate batch files and helper scripts used to build the bank are no lo
 
 | Key | Owner | Content | Size note |
 |---|---|---|---|
-| `quiz_questions` | `useQuestions` | whole bank + user changes | ~2.0 M characters |
-| `quiz_seed_version` | `useQuestions` | integer | tiny |
+| `quiz_user_questions` | `useQuestions` | only the user's own changes: added questions, edited copies, deleted ids | small |
 | `quiz_history` | `useProgress` | attempts, each with copies of its questions | unbounded |
 | `quiz_seen` | `quizSelection.ts` | per topic, ids of questions already shown | at most one id per question |
 
-The commonly cited per-origin limit is ~5 M characters, so the bank alone uses about 40%. This is the main scaling
-limit of the design ([section 8](#section-8)).
+The built-in bank is not stored in the browser, so the bank can grow without filling the ~5 M character per-origin limit.
+Quiz history is now the largest item ([section 8](#section-8)).
 
 <a id="section-4-4"></a>
 
-### 4.4 Seed synchronisation
-
-On load, `useQuestions` reconciles stored data with the bundled bank. User-created questions (UUID ids) and
-admin-edited questions (`userEdited`) are never overwritten.
+### 4.4 Built-in questions and the user's changes
 
 ```mermaid
 flowchart TD
-    A[load] --> B{stored questions<br/>valid?}
-    B -- no / corrupt --> C[write whole seed + version] --> Z[done]
-    B -- yes --> D{stored seed version<br/>< SEED_VERSION?}
-    D -- yes --> E[syncWithSeed: refresh stale seed questions,<br/>drop removed ones, keep user + edited,<br/>append missing] --> F[write version] --> Z
-    D -- no --> G[append seed questions<br/>whose id is not stored yet] --> Z
+    A[page needs a subject] --> B[download src/data/bank/subject.json<br/>once per visit, cached]
+    B --> C[drop ids the user deleted]
+    C --> D[swap in the user's edited copies]
+    D --> E[add the user's own questions]
+    E --> F[questions shown]
 ```
 
-**Rule:** correcting, changing or deleting an existing built-in question requires bumping `SEED_VERSION`
-(currently `2`); adding new questions does not.
+Because built-in questions come from the site on every visit, a correction or removal reaches everyone after the next deploy.
+There is no version number to raise. If an old-format copy of the bank (`quiz_questions`) is found, it is converted once:
+added and edited questions are kept and the copy is deleted.
 
 ## 5. Build and delivery architecture
 
@@ -214,10 +215,8 @@ this replaces the former `public/_redirects`.
 
 ## 8. Capacity, limits and scaling path
 
-- **Bundle:** ~2.2 MB (~480 KB gzip) because every question ships to every visitor. If the bank doubles, split per
-  subject into lazily imported chunks (`import()`).
-- **`localStorage`:** bank (~2.0 M chars) + history (full copies of questions per attempt) approach the ~5 M character limit.
-  Mitigations, in order: store question **ids** (not copies) in attempts; cap history length; move to IndexedDB.
+- **Download:** the app is ~87 KB gzip; each subject's questions download only when opened (math and science ~150-190 KB gzip).
+- **`localStorage`:** only quiz history (full copies of questions per attempt), seen-question ids and the user's own changes. History is the item that can grow; store ids instead of copies or cap it if that becomes a problem.
 - **Quiz size:** 15 questions per session, unseen first. With at least 60 questions per topic, about 4 sessions in a row have no repeats.
 - **Concurrency/traffic:** static assets on Cloudflare's edge; no server scaling concerns.
 
@@ -228,7 +227,7 @@ this replaces the former `public/_redirects`.
 | # | Decision / debt | Rationale or consequence |
 |---|---|---|
 | D1 | Client-only, `localStorage` | simplest, private; no cross-device sync |
-| D2 | Seed bank bundled in JS, merged by id with a version number | users receive new/corrected questions without server; see [section 4.4](#section-4-4) |
+| D2 | Built-in questions loaded per subject from the site; only the user's own changes in browser storage | corrections reach everyone automatically and storage stays small; see [section 4.4](#section-4-4) |
 | D3 | Tailwind v4 `source(none)` + explicit `@source` globs in `src/index.css` | scanning `src/data` choked the build on megabytes of text; **any new top-level source folder needs its own `@source` line** or its classes won't be generated |
 | D4 | Cloudflare builds and deploys; GitHub only gates | no deploy credentials in GitHub; PR gates still guarantee tested code reaches `main` |
 | D5 | Worker + static assets instead of Pages | Cloudflare's current direction; requires `wrangler.toml` `[assets]` and the Worker name to match |

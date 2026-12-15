@@ -47,7 +47,7 @@ const LEVELS: Record<string, { level: string; gradeRange: string }[]> = {
 };
 
 export default function AdminPage() {
-  const { questions, addQuestion, updateQuestion, deleteQuestion, resetToDefaults } = useQuestions();
+  const { status, questions, addQuestion, updateQuestion, deleteQuestion, resetToDefaults } = useQuestions('all');
   const [editing, setEditing] = useState<string | null>(null);
   const [form, setForm] = useState<FormData>(EMPTY_FORM);
   const [showForm, setShowForm] = useState(false);
@@ -104,6 +104,11 @@ export default function AdminPage() {
     setEditing(null);
   }
 
+  if (status === 'loading') return <p className="text-center py-20 text-slate-500">Loading questions...</p>;
+  if (status === 'error') {
+    return <p className="text-center py-20 text-slate-500">The questions could not be loaded. Check your connection and reload the page.</p>;
+  }
+
   return (
     <div>
       <div className="flex items-center justify-between mb-6">
@@ -114,7 +119,7 @@ export default function AdminPage() {
         <div className="flex gap-3">
           <button
             onClick={() => {
-              if (window.confirm('Reset all questions to defaults? Custom questions will be lost.')) resetToDefaults();
+              if (window.confirm('Reset all questions to defaults? Questions you added, edited or deleted here will be restored to the built-in set.')) resetToDefaults();
             }}
             className="px-4 py-2 text-sm bg-slate-100 hover:bg-slate-200 text-slate-600 border border-slate-200 rounded-lg font-medium transition-colors"
           >
