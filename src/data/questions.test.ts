@@ -116,4 +116,20 @@ describe('bundled question bank', () => {
     });
     expect(bad).toEqual([]);
   });
+
+  it('every topic has at least 60 questions, so a 15-question quiz can run several times without repeats', () => {
+    const MIN_PER_TOPIC = 60;
+    const counts = new Map<string, number>();
+    for (const q of builtIn) {
+      const key = `${q.subject}/${q.level}/${q.topic}`;
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+    }
+    const short = Object.entries(TOPICS).flatMap(([pair, topics]) =>
+      topics
+        .map(t => ({ key: `${pair}/${t}`, n: counts.get(`${pair}/${t}`) ?? 0 }))
+        .filter(x => x.n < MIN_PER_TOPIC)
+        .map(x => `${x.key}: ${x.n}`),
+    );
+    expect(short).toEqual([]);
+  });
 });
