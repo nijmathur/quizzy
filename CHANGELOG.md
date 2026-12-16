@@ -5,6 +5,7 @@ All notable changes to this project are listed here, newest first. The format fo
 ## Unreleased
 
 ### Added
+- Admin can export your added, edited and deleted questions to a CSV file (opens in any spreadsheet) and import it again. Importing adds to what you already have and reports any rows it skipped. The privacy notice mentions it. The files stay on your device.
 - About 2,600 new questions, so every one of the 119 topics now has at least 60 (the bank grew from 5,782 to 8,370 questions): Neuroscience 358, Computer Science 379, Vocabulary 99, Geography 618, Science 707 and Math 427. They were written for this project, and each one was checked separately for a correct answer, topic fit and grade level. Doubtful ones were dropped. A test now fails if any topic has fewer than 60 questions.
 - Quizzes are now 15 questions. Questions you haven't seen in a topic come first, and repeats only start once the whole topic has been used. The privacy notice lists the new saved item.
 - App icon: browser tab icon, home-screen icons, a web app manifest, and a small logo next to the name in the navigation bar. Made from the clipboard part of the source art in `design/`, with image metadata removed.
@@ -18,6 +19,7 @@ All notable changes to this project are listed here, newest first. The format fo
 - GitHub secret scanning, push protection and Dependabot alerts turned on.
 
 ### Changed
+- The Admin list shows 200 questions at a time (use the filters or search to find others), because showing all 8,000 made the page slow.
 - Topics were tidied up: 191 topics, many of them tiny duplicates, became 119. 263 questions moved, each checked for its new topic; a few went to a better-fitting topic or level. Old progress and history links to a renamed topic still open the new one.
 - Each subject's questions now download only when that subject is opened. The app itself shrank from about 2.2 MB to about 280 KB (87 KB compressed).
 - The built-in questions are no longer copied into browser storage. Only your own added, edited or deleted questions are stored, and existing data is converted once. Corrections reach everyone after the next deploy, with no version number to raise.

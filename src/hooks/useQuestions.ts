@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { v4 as uuidv4 } from 'uuid';
 import type { Question } from '../types';
 import { isQuestion, loadBuiltIn, SUBJECT_IDS, type Subject } from '../data/bank';
+import { mergeChanges } from '../changesCsv';
 
 /**
  * Built-in questions are NOT kept in browser storage. They are loaded from the site (one file per subject)
@@ -154,6 +155,11 @@ export function useQuestions(scope?: Subject | 'all') {
     });
   }
 
+  /** Adds changes read from an imported file to the user's current changes. */
+  function importChanges(incoming: UserChanges) {
+    setChanges(c => mergeChanges(c, incoming));
+  }
+
   function resetToDefaults() {
     setChanges(NO_CHANGES);
   }
@@ -166,5 +172,5 @@ export function useQuestions(scope?: Subject | 'all') {
     return questions.filter(q => q.subject === subject && q.level === level && q.topic === topic);
   }
 
-  return { status, questions, addQuestion, updateQuestion, deleteQuestion, resetToDefaults, getTopics, getByTopic };
+  return { status, questions, changes, addQuestion, updateQuestion, deleteQuestion, importChanges, resetToDefaults, getTopics, getByTopic };
 }

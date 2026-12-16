@@ -21,7 +21,7 @@ questions with instant feedback and explanations, and track your progress over t
 | Results | Score, percentage, a breakdown of every question with the correct answer, and "Try again" |
 | Progress | Best and last score and number of attempts per topic, with a one-click "Practice again" |
 | History | Every attempt, which you can review later or clear |
-| Admin | Add, edit, delete, search and filter questions in your own browser, and reset to the built-in set |
+| Admin | Add, edit, delete, search and filter questions in your own browser, back them up to a CSV file and load them back, and reset to the built-in set |
 
 ## Tech stack
 
