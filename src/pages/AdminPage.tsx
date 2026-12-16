@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { useQuestions } from '../hooks/useQuestions';
+import { changesToCsv, countChanges, csvToChanges } from '../changesCsv';
 import type { Question } from '../types';
 
 type FormData = Omit<Question, 'id'>;
@@ -14,6 +15,9 @@ const EMPTY_FORM: FormData = {
   correctIndex: 0,
   explanation: '',
 };
+
+// Showing every question at once makes the page very slow with a bank this size.
+const MAX_ROWS = 200;
 
 const LEVELS: Record<string, { level: string; gradeRange: string }[]> = {
   science: [
@@ -47,7 +51,9 @@ const LEVELS: Record<string, { level: string; gradeRange: string }[]> = {
 };
 
 export default function AdminPage() {
-  const { status, questions, addQuestion, updateQuestion, deleteQuestion, resetToDefaults } = useQuestions('all');
+  const { status, questions, changes, addQuestion, updateQuestion, deleteQuestion, importChanges, resetToDefaults } = useQuestions('all');
+  const fileInput = useRef<HTMLInputElement>(null);
+  const [fileMessage, setFileMessage] = useState('');
   const [editing, setEditing] = useState<string | null>(null);
   const [form, setForm] = useState<FormData>(EMPTY_FORM);
   const [showForm, setShowForm] = useState(false);
@@ -63,6 +69,34 @@ export default function AdminPage() {
     if (search && !q.question.toLowerCase().includes(search.toLowerCase())) return false;
     return true;
   });
+
+  function exportCsv() {
+    const blob = new Blob([changesToCsv(changes)], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `quizzy-my-questions-${new Date().toISOString().slice(0, 10)}.csv`;
+    link.click();
+    URL.revokeObjectURL(url);
+    setFileMessage(`Exported ${countChanges(changes)} changes. Keep the file somewhere safe; it is your backup.`);
+  }
+
+  async function importCsv(file: File | undefined) {
+    if (!file) return;
+    const result = csvToChanges(await file.text());
+    if (fileInput.current) fileInput.current.value = ''; // lets the same file be chosen again
+    if (result.error) {
+      setFileMessage(`Import failed: ${result.error}`);
+      return;
+    }
+    importChanges(result.changes);
+    const shown = result.skipped.slice(0, 5).map(s => `row ${s.row}: ${s.reason}`).join('; ');
+    const more = result.skipped.length > 5 ? ` and ${result.skipped.length - 5} more` : '';
+    setFileMessage(
+      `Imported ${countChanges(result.changes)} changes.` +
+        (result.skipped.length ? ` Skipped ${result.skipped.length} rows (${shown}${more}).` : ''),
+    );
+  }
 
   function openAdd() {
     setEditing(null);
@@ -115,8 +149,29 @@ export default function AdminPage() {
         <div>
           <h1 className="text-2xl font-bold text-slate-800">Admin Panel</h1>
           <p className="text-slate-500 text-sm mt-1">{questions.length} total questions</p>
+          {fileMessage && <p role="status" className="text-sm text-indigo-700 mt-2">{fileMessage}</p>}
         </div>
-        <div className="flex gap-3">
+        <div className="flex flex-wrap gap-3">
+          <button
+            onClick={exportCsv}
+            className="px-4 py-2 text-sm bg-slate-100 hover:bg-slate-200 text-slate-600 border border-slate-200 rounded-lg font-medium transition-colors"
+          >
+            Export my changes (CSV)
+          </button>
+          <button
+            onClick={() => fileInput.current?.click()}
+            className="px-4 py-2 text-sm bg-slate-100 hover:bg-slate-200 text-slate-600 border border-slate-200 rounded-lg font-medium transition-colors"
+          >
+            Import CSV
+          </button>
+          <input
+            ref={fileInput}
+            type="file"
+            accept=".csv,text/csv"
+            aria-label="Choose a CSV file to import"
+            className="hidden"
+            onChange={e => void importCsv(e.target.files?.[0])}
+          />
           <button
             onClick={() => {
               if (window.confirm('Reset all questions to defaults? Questions you added, edited or deleted here will be restored to the built-in set.')) resetToDefaults();
@@ -184,7 +239,7 @@ export default function AdminPage() {
           <option value="">All topics</option>
           {topics.map(t => <option key={t} value={t}>{t}</option>)}
         </select>
-        <span className="text-sm text-slate-500 self-center">{filtered.length} shown</span>
+        <span className="text-sm text-slate-500 self-center">{filtered.length > MAX_ROWS ? `${filtered.length} match. Showing the first ${MAX_ROWS}: use the filters or search to narrow down.` : `${filtered.length} shown`}</span>
       </div>
 
       {/* Questions table */}
@@ -200,7 +255,7 @@ export default function AdminPage() {
             </tr>
           </thead>
           <tbody>
-            {filtered.map(q => (
+            {filtered.slice(0, MAX_ROWS).map(q => (
               <tr key={q.id} className="border-b border-slate-100 hover:bg-slate-50">
                 <td className="px-4 py-3 max-w-xs">
                   <p className="truncate text-slate-700">{q.question}</p>

@@ -105,6 +105,9 @@ in the browser. See [Arch.md](Arch.md) for the design.
 | FR-33 | The user shall be able to delete a question after a confirmation. Deleting a built-in question is permanent in that browser. | S | `useQuestions.test.tsx` (hook), manual |
 | FR-34 | The user shall be able to reset the bank to the built-in questions after a confirmation; custom questions are discarded. | S | `useQuestions.test.tsx` |
 | FR-35 | Admin changes shall affect only the current browser and shall persist across reloads. | M | `useQuestions.test.tsx` |
+| FR-36 | The user shall be able to export their added, edited and deleted questions to a CSV file that opens in a spreadsheet, as a backup. Text that a spreadsheet could run as a formula shall be protected. | S | `changesCsv.test.ts`, `AdminPage.test.tsx` |
+| FR-37 | The user shall be able to import such a CSV file. Rows are added to the current changes, bad rows are skipped and reported with a reason, and the file size and row count are limited. | S | `changesCsv.test.ts`, `AdminPage.test.tsx` |
+| FR-38 | The admin list shall show at most 200 questions at a time and say so, so the page stays fast. | S | `AdminPage.test.tsx` (manual) |
 
 ### 3.5 Question bank and the user's changes
 | ID | Requirement | Pri | Test |

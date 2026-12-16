@@ -14,6 +14,8 @@ The app saves a few things in your browser's local storage, on your own device o
 
 This information is not sent to us or to anyone else. Nobody who runs this project can see it.
 
+The Admin page can save your added, changed and deleted questions to a CSV file on your device, and read such a file back in. This happens only in your browser. The file goes where you choose to save it, and nothing is uploaded. Treat the file like any other document on your device.
+
 ## What Quizzy does not do
 
 - It has no sign-in or accounts, and it never asks for your name, email, age, school or location.
