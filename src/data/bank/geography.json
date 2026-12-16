@@ -48,22 +48,6 @@
     "explanation": "Alaska is the largest US state by area, at about 1.7 million km² — more than twice the size of Texas, which is the second largest."
   },
   {
-    "id": "jgb-us-4",
-    "subject": "geography",
-    "level": "JGB",
-    "gradeRange": "Grades 1-3",
-    "topic": "US States & Capitals",
-    "question": "What is the capital of Texas?",
-    "options": [
-      "Houston",
-      "Dallas",
-      "Austin",
-      "San Antonio"
-    ],
-    "correctIndex": 2,
-    "explanation": "Austin is the capital of Texas. It is also the fastest-growing large city in the US. Houston is the largest city in Texas, but not the capital."
-  },
-  {
     "id": "jgb-us-5",
     "subject": "geography",
     "level": "JGB",
@@ -302,22 +286,6 @@
     ],
     "correctIndex": 3,
     "explanation": "Australia is unique in being both a continent and a sovereign country. The country (Commonwealth of Australia) occupies the entire Australian continent."
-  },
-  {
-    "id": "sgb-cap-5",
-    "subject": "geography",
-    "level": "SGB",
-    "gradeRange": "Grades 4-8",
-    "topic": "World Countries & Capitals",
-    "question": "The Amazon River flows through which country before emptying into the Atlantic Ocean?",
-    "options": [
-      "Colombia",
-      "Peru",
-      "Bolivia",
-      "Brazil"
-    ],
-    "correctIndex": 3,
-    "explanation": "The Amazon River flows primarily through Brazil, entering the Atlantic Ocean near the city of Belém. It carries about 20% of all fresh water discharged into Earth's oceans."
   },
   {
     "id": "sgb-phys-1",
@@ -688,22 +656,6 @@
     "explanation": "California is on the West Coast of the United States, bordering the Pacific Ocean."
   },
   {
-    "id": "g-jgb-12",
-    "subject": "geography",
-    "level": "JGB",
-    "gradeRange": "Grades K-3",
-    "topic": "World Countries",
-    "question": "Which is the smallest continent?",
-    "options": [
-      "Europe",
-      "Antarctica",
-      "Australia",
-      "South America"
-    ],
-    "correctIndex": 2,
-    "explanation": "Australia is the smallest continent (Oceania), though it is also the world's largest island."
-  },
-  {
     "id": "g-jgb-13",
     "subject": "geography",
     "level": "JGB",
@@ -828,7 +780,7 @@
       "Missouri River",
       "Mississippi River"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "The Missouri River is technically the longest, but the Mississippi-Missouri river system is the largest. The Mississippi River is the most significant, stretching ~3,730 km."
   },
   {
@@ -862,22 +814,6 @@
     ],
     "correctIndex": 2,
     "explanation": "The Ganga is India's holiest river, originating in the Gangotri glacier and considered sacred in Hinduism."
-  },
-  {
-    "id": "g-sgb-4",
-    "subject": "geography",
-    "level": "SGB",
-    "gradeRange": "Grades 4-8",
-    "topic": "Climate & Environment",
-    "question": "Which biome is characterized by less than 250mm annual rain and extreme temperatures?",
-    "options": [
-      "Tropical rainforest",
-      "Tundra",
-      "Desert",
-      "Savanna"
-    ],
-    "correctIndex": 2,
-    "explanation": "Deserts receive < 250 mm/year, have sparse vegetation, and often large day/night temperature swings."
   },
   {
     "id": "g-sgb-5",

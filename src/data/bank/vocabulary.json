@@ -2992,22 +2992,6 @@
     "explanation": "A fly landing on the apple refers to the small winged insect."
   },
   {
-    "id": "vscsbb-new-163",
-    "subject": "vocabulary",
-    "level": "JSB",
-    "gradeRange": "Grades 1-5",
-    "topic": "Multiple Meanings",
-    "question": "Which sentence uses the word 'plane' to mean a flat surface?",
-    "options": [
-      "The plane took off from the runway.",
-      "The carpenter used a plane to smooth the wood.",
-      "They flew on a plane to the island.",
-      "The plane was delayed for one hour."
-    ],
-    "correctIndex": 1,
-    "explanation": "A carpenter's plane is a tool to smooth wood to a flat surface."
-  },
-  {
     "id": "vscsbb-new-164",
     "subject": "vocabulary",
     "level": "JSB",
@@ -5984,22 +5968,6 @@
     "explanation": "Hot and cold are opposites; day and night are opposites."
   },
   {
-    "id": "vscsbb-new-352",
-    "subject": "vocabulary",
-    "level": "SSB",
-    "gradeRange": "Grades 6-8",
-    "topic": "Analogies",
-    "question": "Author is to book as composer is to ___.",
-    "options": [
-      "song",
-      "concert",
-      "instrument",
-      "symphony"
-    ],
-    "correctIndex": 3,
-    "explanation": "An author creates books; a composer creates symphonies."
-  },
-  {
     "id": "vscsbb-new-353",
     "subject": "vocabulary",
     "level": "SSB",
@@ -6046,22 +6014,6 @@
     ],
     "correctIndex": 2,
     "explanation": "A surgeon uses a scalpel as a tool; a painter uses a brush as a tool."
-  },
-  {
-    "id": "vscsbb-new-356",
-    "subject": "vocabulary",
-    "level": "SSB",
-    "gradeRange": "Grades 6-8",
-    "topic": "Analogies",
-    "question": "Marathon is to running as regatta is to ___.",
-    "options": [
-      "swimming",
-      "cycling",
-      "sailing",
-      "rowing"
-    ],
-    "correctIndex": 2,
-    "explanation": "A marathon is a race involving running; a regatta is a race involving sailing."
   },
   {
     "id": "vscsbb-new-357",
@@ -6174,22 +6126,6 @@
     ],
     "correctIndex": 3,
     "explanation": "Botany is the study of plants; ornithology is the study of birds."
-  },
-  {
-    "id": "vscsbb-new-364",
-    "subject": "vocabulary",
-    "level": "SSB",
-    "gradeRange": "Grades 6-8",
-    "topic": "Analogies",
-    "question": "Pen is to ink as chalk is to ___.",
-    "options": [
-      "powder",
-      "board",
-      "white",
-      "dust"
-    ],
-    "correctIndex": 3,
-    "explanation": "A pen uses ink to write; chalk produces dust when used to write."
   },
   {
     "id": "vscsbb-new-365",
@@ -6672,22 +6608,6 @@
     "explanation": "Merciful and ruthless are antonyms; prudent and reckless are antonyms."
   },
   {
-    "id": "vscsbb-new-395",
-    "subject": "vocabulary",
-    "level": "SSB",
-    "gradeRange": "Grades 6-8",
-    "topic": "Analogies",
-    "question": "Velocity is to direction as mass is to ___.",
-    "options": [
-      "gravity",
-      "force",
-      "weight",
-      "density"
-    ],
-    "correctIndex": 2,
-    "explanation": "Velocity is speed with a direction component; mass is the basis of weight (force of gravity on mass)."
-  },
-  {
     "id": "vscsbb-new-396",
     "subject": "vocabulary",
     "level": "SSB",
@@ -6766,22 +6686,6 @@
     ],
     "correctIndex": 1,
     "explanation": "Infantry are the foot soldiers of an army; crew are the workers on a ship."
-  },
-  {
-    "id": "vscsbb-new-401",
-    "subject": "vocabulary",
-    "level": "SSB",
-    "gradeRange": "Grades 6-8",
-    "topic": "Word Roots",
-    "question": "The root \"aud\" means \"to hear.\" Which word does NOT use this root?",
-    "options": [
-      "auditorium",
-      "audible",
-      "audience",
-      "audit"
-    ],
-    "correctIndex": 3,
-    "explanation": "'Audit' comes from Latin 'audire' (to hear) — actually all four do share this root! But 'audit' in modern use (financial audit) is most distant from the hearing meaning."
   },
   {
     "id": "vscsbb-new-402",

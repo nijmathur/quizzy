@@ -1232,22 +1232,6 @@
     "explanation": "The correct spelling is 'concrete,' meaning real and definite (also a building material)."
   },
   {
-    "id": "vscsbb-new-498",
-    "subject": "spelling",
-    "level": "JSB",
-    "gradeRange": "Grades 1-5",
-    "topic": "Spelling",
-    "question": "Which is the correct spelling of the word that means 'a very long story about heroic adventures'?",
-    "options": [
-      "adventore",
-      "adventure",
-      "adventur",
-      "adventture"
-    ],
-    "correctIndex": 1,
-    "explanation": "The correct spelling is 'adventure,' an exciting or dangerous experience."
-  },
-  {
     "id": "vscsbb-new-499",
     "subject": "spelling",
     "level": "JSB",
@@ -1470,22 +1454,6 @@
     ],
     "correctIndex": 2,
     "explanation": "The correct spelling is 'segregation,' the enforced separation of groups."
-  },
-  {
-    "id": "vscsbb-new-513",
-    "subject": "spelling",
-    "level": "SSB",
-    "gradeRange": "Grades 6-8",
-    "topic": "Spelling",
-    "question": "Which is the correct spelling of the word that means 'a belief that something is untrue'?",
-    "options": [
-      "skeptacism",
-      "skepticism",
-      "scepticizm",
-      "skepticizm"
-    ],
-    "correctIndex": 1,
-    "explanation": "The correct spelling is 'skepticism,' doubt about accepted beliefs or facts."
   },
   {
     "id": "vscsbb-new-514",
@@ -1774,22 +1742,6 @@
     ],
     "correctIndex": 2,
     "explanation": "The correct spelling is 'significant,' meaning of notable importance."
-  },
-  {
-    "id": "vscsbb-new-532",
-    "subject": "spelling",
-    "level": "SSB",
-    "gradeRange": "Grades 6-8",
-    "topic": "Spelling",
-    "question": "Which is the correct spelling of the word that means 'a legal agreement or arrangement'?",
-    "options": [
-      "negociation",
-      "negotiasion",
-      "negotiation",
-      "negotitation"
-    ],
-    "correctIndex": 2,
-    "explanation": "The correct spelling is 'negotiation,' discussion aimed at reaching an agreement."
   },
   {
     "id": "vscsbb-new-533",

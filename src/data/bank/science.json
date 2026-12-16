@@ -1616,22 +1616,6 @@
     "explanation": "Plate tectonics theory states that Earth's lithosphere (crust + upper mantle) is broken into large pieces called tectonic plates that slowly move over the semi-fluid asthenosphere."
   },
   {
-    "id": "isc-geol-2",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Rocks and Minerals",
-    "question": "Which type of fossil forms when an organism leaves an impression in sediment, which then hardens?",
-    "options": [
-      "Amber fossil",
-      "Cast fossil",
-      "Mold fossil",
-      "Trace fossil"
-    ],
-    "correctIndex": 2,
-    "explanation": "A mold fossil forms when an organism is buried in sediment, decomposes, and leaves behind a hollow impression (mold). If the mold fills with minerals, a cast fossil forms."
-  },
-  {
     "id": "isc-geol-3",
     "subject": "science",
     "level": "ISC",
@@ -1822,22 +1806,6 @@
     ],
     "correctIndex": 1,
     "explanation": "A cold front is the leading edge of a cold air mass moving in. As cold air pushes under warm, moist air, the warm air rises rapidly, often causing thunderstorms and then cooler, clearer weather."
-  },
-  {
-    "id": "isc-wea-5",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Earth Science",
-    "question": "Trade winds blow from the:",
-    "options": [
-      "Poles toward the equator, from east to west in tropical regions",
-      "Equator toward the poles",
-      "West to east in the mid-latitudes",
-      "North to south everywhere"
-    ],
-    "correctIndex": 0,
-    "explanation": "Trade winds blow from subtropical high-pressure zones toward the equator. In the Northern Hemisphere, they blow from the northeast; in the Southern Hemisphere, from the southeast."
   },
   {
     "id": "isc-dis-1",
@@ -4144,22 +4112,6 @@
     "explanation": "The Richter scale (and more modern moment magnitude scale) measures the magnitude (energy released) of earthquakes. Each whole number increase represents about 31.6 times more energy."
   },
   {
-    "id": "s-ssc-18",
-    "subject": "science",
-    "level": "SSC",
-    "gradeRange": "Grades 6-8",
-    "topic": "Earth Science",
-    "question": "What is the theory that Earth's continents were once joined in a single landmass called?",
-    "options": [
-      "Plate tectonics",
-      "Continental drift",
-      "Seafloor spreading",
-      "Wegener's hypothesis"
-    ],
-    "correctIndex": 1,
-    "explanation": "Continental drift, first proposed by Alfred Wegener in 1912, suggests that today's continents were once joined in a supercontinent called Pangaea and have drifted apart over millions of years."
-  },
-  {
     "id": "s-ssc-19",
     "subject": "science",
     "level": "SSC",
@@ -6128,22 +6080,6 @@
     "explanation": "An octopus is an invertebrate—it has no backbone. Frogs, snakes, and eagles are all vertebrates."
   },
   {
-    "id": "isc-new-93",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Classification",
-    "question": "What is the main difference between a crocodile and an alligator in terms of classification?",
-    "options": [
-      "They are in different kingdoms",
-      "They are different species in the same family",
-      "They are in different phyla",
-      "One is a mammal"
-    ],
-    "correctIndex": 1,
-    "explanation": "Crocodiles and alligators are different species within the same order (Crocodilia) but belong to different families."
-  },
-  {
     "id": "isc-new-94",
     "subject": "science",
     "level": "ISC",
@@ -6894,22 +6830,6 @@
     ],
     "correctIndex": 2,
     "explanation": "Pangaea was the supercontinent that existed about 300 million years ago. It slowly broke apart into the continents we know today."
-  },
-  {
-    "id": "isc-new-143",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Earth Science",
-    "question": "What makes a mountain different from a hill?",
-    "options": [
-      "Mountains are always volcanic",
-      "Mountains are taller and steeper, typically over 1000 feet high",
-      "Hills are found near oceans",
-      "Mountains are only in cold areas"
-    ],
-    "correctIndex": 1,
-    "explanation": "While definitions vary, mountains are generally much taller, steeper, and more rugged than hills, typically rising more than 1000 feet."
   },
   {
     "id": "isc-new-144",
@@ -8672,22 +8592,6 @@
     "explanation": "Producers have the most energy available because they capture energy directly from the Sun. Energy is lost at each subsequent trophic level."
   },
   {
-    "id": "isc-new-263",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Food Webs",
-    "question": "What is a tertiary consumer?",
-    "options": [
-      "An organism that eats producers",
-      "An organism that eats primary consumers",
-      "An organism that eats secondary consumers",
-      "A decomposer"
-    ],
-    "correctIndex": 2,
-    "explanation": "A tertiary consumer eats secondary consumers. For example, an eagle eating a snake (which ate frogs, which ate insects) is a tertiary consumer."
-  },
-  {
     "id": "isc-new-264",
     "subject": "science",
     "level": "ISC",
@@ -9038,22 +8942,6 @@
     ],
     "correctIndex": 0,
     "explanation": "A mixotroph is an organism capable of both photosynthesis (making its own food) and consuming other organisms. Some protists are mixotrophs."
-  },
-  {
-    "id": "isc-new-287",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Food Webs",
-    "question": "Why is it significant that wolves eat deer in Yellowstone National Park?",
-    "options": [
-      "Wolves make the forest safer for people",
-      "Wolves help control deer populations, which prevents overgrazing and benefits the entire ecosystem",
-      "Wolves compete with bears for food",
-      "Wolves make rivers cleaner directly"
-    ],
-    "correctIndex": 1,
-    "explanation": "When wolves control deer populations, deer avoid grazing in certain areas, allowing vegetation to recover. This affects soil, rivers, and many other species—a trophic cascade."
   },
   {
     "id": "isc-new-288",
@@ -11136,22 +11024,6 @@
     "explanation": "Solar wind is a stream of charged particles (mostly electrons and protons) that flows outward from the Sun in all directions."
   },
   {
-    "id": "ssc-new-29",
-    "subject": "science",
-    "level": "SSC",
-    "gradeRange": "Grades 6-8",
-    "topic": "Astronomy",
-    "question": "What is a dwarf planet?",
-    "options": [
-      "A planet smaller than Mercury",
-      "A planet that orbits a star but has not cleared its orbital neighborhood",
-      "A moon that orbits a planet",
-      "A small asteroid near the Sun"
-    ],
-    "correctIndex": 1,
-    "explanation": "A dwarf planet is a celestial body that orbits the Sun and has enough mass to be roughly spherical, but has not cleared other objects from its orbital path."
-  },
-  {
     "id": "ssc-new-30",
     "subject": "science",
     "level": "SSC",
@@ -11694,22 +11566,6 @@
     ],
     "correctIndex": 1,
     "explanation": "Cellular respiration is the process by which cells break down glucose to produce ATP (usable energy), using oxygen and releasing carbon dioxide."
-  },
-  {
-    "id": "ssc-new-67",
-    "subject": "science",
-    "level": "SSC",
-    "gradeRange": "Grades 6-8",
-    "topic": "Cell Biology",
-    "question": "What are the small hair-like structures that help some cells move?",
-    "options": [
-      "Flagella",
-      "Cilia",
-      "Dendrites",
-      "Microvilli"
-    ],
-    "correctIndex": 1,
-    "explanation": "Cilia are small hair-like projections on cell surfaces that beat in coordinated waves to move substances or propel the cell."
   },
   {
     "id": "ssc-new-68",
@@ -13052,7 +12908,7 @@
       "Proteins",
       "Glucose"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Ribosomes are the organelles responsible for synthesizing proteins from amino acids."
   },
   {
@@ -13068,7 +12924,7 @@
       "Prokaryotic cell",
       "Fungal cell"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Prokaryotic cells, such as bacteria, have no membrane-bound nucleus. Among the choices, prokaryotic cell is correct."
   },
   {
@@ -13132,7 +12988,7 @@
       "Charles Darwin",
       "Gregor Mendel"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Robert Hooke first observed and named cells in 1665 when he looked at cork under a microscope."
   },
   {
@@ -13148,7 +13004,7 @@
       "Respiration",
       "Digestion"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Cell division (mitosis) is the process by which cells copy themselves to create new cells."
   },
   {
@@ -13308,7 +13164,7 @@
       "Colonial",
       "Tissue"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "A unicellular organism consists of a single cell, like an amoeba or bacterium."
   },
   {
@@ -13324,7 +13180,7 @@
       "Carbon dioxide",
       "Hydrogen"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Cells release carbon dioxide as a waste product when they break down glucose for energy."
   },
   {
@@ -13788,7 +13644,7 @@
       "Genus and species",
       "Family and genus"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Scientific names use binomial nomenclature with genus and species (e.g., Homo sapiens)."
   },
   {
@@ -14380,7 +14236,7 @@
       "Cones",
       "Bulbs"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Ferns reproduce by releasing spores from structures on the underside of their leaves."
   },
   {
@@ -14796,7 +14652,7 @@
       "Deposition",
       "Compaction"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Deposition occurs when eroded sediment is dropped in a new location, often building up landforms."
   },
   {
@@ -15790,22 +15646,6 @@
     ],
     "correctIndex": 1,
     "explanation": "The taiga, or boreal forest, is the world's largest land biome, dominated by coniferous trees."
-  },
-  {
-    "id": "isc2-bulk-180",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Ecosystems",
-    "question": "How do coral reefs benefit ocean ecosystems?",
-    "options": [
-      "They produce fresh water",
-      "They provide shelter and food for many marine species",
-      "They reduce wave height",
-      "They filter pollution only"
-    ],
-    "correctIndex": 1,
-    "explanation": "Coral reefs support enormous marine biodiversity by providing food and shelter for countless species."
   },
   {
     "id": "isc2-bulk-181",
@@ -17488,22 +17328,6 @@
     "explanation": "Producers (plants) occupy the first trophic level, capturing energy from sunlight."
   },
   {
-    "id": "isc2-bulk-286",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Food Webs",
-    "question": "A hawk eats snakes that eat frogs that eat grasshoppers that eat grass. What is the hawk?",
-    "options": [
-      "Primary consumer",
-      "Secondary consumer",
-      "Tertiary consumer",
-      "Quaternary consumer"
-    ],
-    "correctIndex": 3,
-    "explanation": "Hawk is fourth in the chain: grass(1)→grasshopper(2)→frog(3)→snake(4)→hawk(5th=quaternary consumer)."
-  },
-  {
     "id": "isc2-bulk-287",
     "subject": "science",
     "level": "ISC",
@@ -17534,22 +17358,6 @@
     ],
     "correctIndex": 2,
     "explanation": "Caterpillars eat leaves and plants, making them primary consumers (herbivores)."
-  },
-  {
-    "id": "isc2-bulk-289",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Food Webs",
-    "question": "Why do trees in a forest food web support many more organisms than trees at the top?",
-    "options": [
-      "Trees are predators",
-      "Trees produce large amounts of energy that flows through the web",
-      "Trees have no role in food webs",
-      "Trees eat other organisms"
-    ],
-    "correctIndex": 1,
-    "explanation": "Trees are producers that capture large amounts of solar energy, supporting all the consumers above them."
   },
   {
     "id": "isc2-bulk-290",
@@ -17854,22 +17662,6 @@
     ],
     "correctIndex": 0,
     "explanation": "Inertia is the tendency of an object to resist changes to its state of motion or rest."
-  },
-  {
-    "id": "isc2-bulk-309",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Forces",
-    "question": "If two equal and opposite forces act on an object, what happens?",
-    "options": [
-      "The object accelerates",
-      "The object moves in circles",
-      "The forces are balanced and the object doesn't move",
-      "One force cancels the other and the object falls"
-    ],
-    "correctIndex": 2,
-    "explanation": "When balanced forces act on an object, they cancel each other out and the object does not change its motion."
   },
   {
     "id": "isc2-bulk-310",
@@ -21200,22 +20992,6 @@
     "explanation": "Feldspar is the most abundant mineral group in Earth's crust, making up about 60% of it."
   },
   {
-    "id": "isc2-bulk-518",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Rocks and Minerals",
-    "question": "What mineral is found in all three major rock types?",
-    "options": [
-      "Diamond",
-      "Quartz",
-      "Calcite",
-      "Mica"
-    ],
-    "correctIndex": 1,
-    "explanation": "Quartz is a very common mineral found in igneous, sedimentary, and metamorphic rocks."
-  },
-  {
     "id": "isc2-bulk-519",
     "subject": "science",
     "level": "ISC",
@@ -22382,22 +22158,6 @@
     ],
     "correctIndex": 2,
     "explanation": "Mars has two small moons: Phobos (fear) and Deimos (dread), named after the companions of Mars in myth."
-  },
-  {
-    "id": "isc2-bulk-592",
-    "subject": "science",
-    "level": "ISC",
-    "gradeRange": "Grades 4-5",
-    "topic": "Solar System",
-    "question": "What is the outer edge of our solar system called?",
-    "options": [
-      "The Kuiper Belt",
-      "The asteroid belt",
-      "The Oort Cloud",
-      "The heliopause"
-    ],
-    "correctIndex": 2,
-    "explanation": "The Oort Cloud is a distant, spherical shell of icy objects thought to mark the outermost boundary of our solar system."
   },
   {
     "id": "isc2-bulk-593",
@@ -24528,22 +24288,6 @@
     "explanation": "Oxidation occurs when a substance loses electrons or gains oxygen; rusting is a common example of oxidation."
   },
   {
-    "id": "ssc2-bulk-126",
-    "subject": "science",
-    "level": "SSC",
-    "gradeRange": "Grades 6-8",
-    "topic": "Chemistry",
-    "question": "What is the boiling point of water at standard atmospheric pressure?",
-    "options": [
-      "0°C",
-      "50°C",
-      "100°C",
-      "212°F only"
-    ],
-    "correctIndex": 2,
-    "explanation": "Water boils at 100°C (212°F) at standard atmospheric pressure (1 atm or 101.3 kPa)."
-  },
-  {
     "id": "ssc2-bulk-127",
     "subject": "science",
     "level": "SSC",
@@ -24606,22 +24350,6 @@
     ],
     "correctIndex": 1,
     "explanation": "An ion is an atom or molecule that has gained or lost electrons, giving it a positive charge (cation) or negative charge (anion)."
-  },
-  {
-    "id": "ssc2-bulk-131",
-    "subject": "science",
-    "level": "SSC",
-    "gradeRange": "Grades 6-8",
-    "topic": "Chemistry",
-    "question": "What is the melting point of water (ice)?",
-    "options": [
-      "-10°C",
-      "0°C",
-      "10°C",
-      "32°F only"
-    ],
-    "correctIndex": 1,
-    "explanation": "Water (ice) melts at 0°C (32°F) at standard atmospheric pressure; below this temperature, water is a solid."
   },
   {
     "id": "ssc2-bulk-132",
@@ -27550,22 +27278,6 @@
     ],
     "correctIndex": 1,
     "explanation": "Variation (differences in traits among individuals) is essential for natural selection; without variation, there would be nothing for selection to act upon to cause evolutionary change."
-  },
-  {
-    "id": "ssc2-bulk-315",
-    "subject": "science",
-    "level": "SSC",
-    "gradeRange": "Grades 6-8",
-    "topic": "Evolution",
-    "question": "What is a vestigial structure?",
-    "options": [
-      "A structure used only in juvenile organisms",
-      "A reduced structure that appears to have no current function but was functional in an ancestor",
-      "A structure unique to a species",
-      "A structure that evolved recently"
-    ],
-    "correctIndex": 1,
-    "explanation": "Vestigial structures are reduced, non-functional remnants of structures that were functional in ancestors; the human appendix and coccyx (tailbone) are examples."
   },
   {
     "id": "ssc2-bulk-316",
