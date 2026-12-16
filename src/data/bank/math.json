@@ -50542,5 +50542,6837 @@
     ],
     "correctIndex": 2,
     "explanation": "Before: 2/5×8.4=3.36 km. After: 3/8×8.4=3.15 km. Total=3.36+3.15=6.51 km."
+  },
+  {
+    "id": "mat-n1",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "Which multiplication sentence matches 4 + 4 + 4 + 4 + 4?",
+    "options": [
+      "5 × 4",
+      "4 × 4",
+      "5 × 5",
+      "4 + 5"
+    ],
+    "correctIndex": 0,
+    "explanation": "There are five 4s being added, so the sentence is 5 × 4 = 20."
+  },
+  {
+    "id": "mat-n2",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "An array has 3 rows with 7 dots in each row. How many dots are in the array?",
+    "options": [
+      "10",
+      "18",
+      "21",
+      "24"
+    ],
+    "correctIndex": 2,
+    "explanation": "3 rows of 7 is 3 × 7 = 21 dots."
+  },
+  {
+    "id": "mat-n3",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "What is 10 × 7?",
+    "options": [
+      "17",
+      "70",
+      "77",
+      "700"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multiplying by 10 moves each digit one place left, so 7 becomes 70."
+  },
+  {
+    "id": "mat-n4",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "What is 346 × 0?",
+    "options": [
+      "346",
+      "1",
+      "3460",
+      "0"
+    ],
+    "correctIndex": 3,
+    "explanation": "Any number multiplied by 0 is 0."
+  },
+  {
+    "id": "mat-n5",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "A spider has 8 legs. How many legs do 3 spiders have in all?",
+    "options": [
+      "11",
+      "21",
+      "24",
+      "32"
+    ],
+    "correctIndex": 2,
+    "explanation": "3 spiders with 8 legs each is 3 × 8 = 24 legs."
+  },
+  {
+    "id": "mat-n6",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "What is 487 × 1?",
+    "options": [
+      "487",
+      "488",
+      "1",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Any number multiplied by 1 stays the same, so 487 × 1 = 487."
+  },
+  {
+    "id": "mat-n7",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "Which one has the same answer as 7 × 4?",
+    "options": [
+      "7 + 4",
+      "4 × 7",
+      "7 × 3",
+      "4 + 4 + 4 + 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multiplying in a different order gives the same answer, so 4 × 7 = 7 × 4 = 28."
+  },
+  {
+    "id": "mat-n8",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "There are 9 plates with 6 donuts on each plate. How many donuts are there in all?",
+    "options": [
+      "15",
+      "45",
+      "56",
+      "54"
+    ],
+    "correctIndex": 3,
+    "explanation": "9 plates of 6 donuts is 9 × 6 = 54 donuts."
+  },
+  {
+    "id": "mat-n9",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "What is 9 × 7?",
+    "options": [
+      "63",
+      "56",
+      "64",
+      "72"
+    ],
+    "correctIndex": 0,
+    "explanation": "9 × 7 = 63. Nine 7s is the same as 10 × 7 = 70 minus one 7, which is 63."
+  },
+  {
+    "id": "mat-n10",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Multiplication",
+    "question": "What number makes this true: 5 × ___ = 40?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "5 × 8 = 40, so the missing number is 8."
+  },
+  {
+    "id": "mat-n11",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "A pattern goes red, blue, blue, red, blue, blue, red, ___. What color comes next?",
+    "options": [
+      "red",
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "correctIndex": 1,
+    "explanation": "The pattern repeats red, blue, blue. After the red comes blue."
+  },
+  {
+    "id": "mat-n12",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "A table shows: In 1, Out 3. In 2, Out 6. In 3, Out 9. What is the Out number when In is 5?",
+    "options": [
+      "8",
+      "12",
+      "15",
+      "18"
+    ],
+    "correctIndex": 2,
+    "explanation": "The rule is multiply the In number by 3. So 5 × 3 = 15."
+  },
+  {
+    "id": "mat-n13",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "Which rule describes the pattern 12, 19, 26, 33?",
+    "options": [
+      "Add 5",
+      "Subtract 7",
+      "Multiply by 2",
+      "Add 7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each number is 7 more than the one before: 12 + 7 = 19, 19 + 7 = 26, 26 + 7 = 33."
+  },
+  {
+    "id": "mat-n14",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "A shape pattern goes triangle, circle, square, triangle, circle, square, triangle, ___. What shape comes next?",
+    "options": [
+      "circle",
+      "square",
+      "triangle",
+      "star"
+    ],
+    "correctIndex": 0,
+    "explanation": "The pattern repeats triangle, circle, square. After a triangle comes a circle."
+  },
+  {
+    "id": "mat-n15",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "One table seats 4 children, 2 tables seat 8 children, and 3 tables seat 12 children. If the pattern keeps going, how many children sit at 6 tables?",
+    "options": [
+      "24",
+      "20",
+      "22",
+      "28"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each table adds 4 children, so 6 tables seat 6 × 4 = 24 children."
+  },
+  {
+    "id": "mat-n16",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "What is the missing number: 64, 56, ___, 40, 32?",
+    "options": [
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "correctIndex": 1,
+    "explanation": "The pattern subtracts 8 each time. 56 - 8 = 48, and 48 - 8 = 40."
+  },
+  {
+    "id": "mat-n17",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "Which number does not belong in the pattern 3, 6, 9, 13, 15, 18?",
+    "options": [
+      "6",
+      "9",
+      "13",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "The pattern adds 3 each time, so 12 should come after 9. The number 13 does not fit."
+  },
+  {
+    "id": "mat-n18",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "A table shows: In 1, Out 5. In 2, Out 6. In 3, Out 7. What is the Out number when In is 10?",
+    "options": [
+      "11",
+      "13",
+      "15",
+      "14"
+    ],
+    "correctIndex": 3,
+    "explanation": "The rule is add 4 to the In number. So 10 + 4 = 14."
+  },
+  {
+    "id": "mat-n19",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "What comes next: 1, 1, 2, 2, 3, 3, ___?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each number is written twice and goes up by 1. After 3, 3 comes 4."
+  },
+  {
+    "id": "mat-n20",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Number Patterns",
+    "question": "A pattern starts at 100 and subtracts 25 each time. Which list shows the first four numbers?",
+    "options": [
+      "100, 125, 150, 175",
+      "100, 90, 80, 70",
+      "100, 75, 50, 25",
+      "100, 75, 55, 35"
+    ],
+    "correctIndex": 2,
+    "explanation": "100 - 25 = 75, 75 - 25 = 50, and 50 - 25 = 25."
+  },
+  {
+    "id": "mat-n21",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "13 children want to hold hands in pairs. How many children will be left without a partner?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "13 is odd. 6 pairs use 12 children, so 1 child is left over."
+  },
+  {
+    "id": "mat-n22",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "When you add an odd number and an even number, the answer is always...",
+    "options": [
+      "even",
+      "zero",
+      "sometimes odd and sometimes even",
+      "odd"
+    ],
+    "correctIndex": 3,
+    "explanation": "The odd number has one extra that cannot be paired, and the even number adds none, so the total is odd. For example, 3 + 4 = 7."
+  },
+  {
+    "id": "mat-n23",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "Look at the last digit of each number. Which number is odd?",
+    "options": [
+      "2,945",
+      "3,462",
+      "1,780",
+      "5,608"
+    ],
+    "correctIndex": 0,
+    "explanation": "2,945 ends in 5, which is odd. The others end in 2, 0 and 8, which are even."
+  },
+  {
+    "id": "mat-n24",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "Which number does not belong in this group: 12, 18, 25, 30?",
+    "options": [
+      "12",
+      "18",
+      "25",
+      "30"
+    ],
+    "correctIndex": 2,
+    "explanation": "12, 18 and 30 are all even. 25 ends in 5, so it is odd."
+  },
+  {
+    "id": "mat-n25",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "Which number of crayons can be shared equally between 2 children with none left over?",
+    "options": [
+      "15",
+      "22",
+      "27",
+      "31"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only even numbers split into 2 equal groups. 22 is even, so each child gets 11."
+  },
+  {
+    "id": "mat-n26",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "What is 3 + 5 + 7, and is the answer odd or even?",
+    "options": [
+      "15, odd",
+      "15, even",
+      "16, odd",
+      "14, even"
+    ],
+    "correctIndex": 0,
+    "explanation": "3 + 5 = 8 and 8 + 7 = 15. The number 15 ends in 5, so it is odd."
+  },
+  {
+    "id": "mat-n27",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "Take any odd number and add 1. The answer is...",
+    "options": [
+      "always odd",
+      "always zero",
+      "sometimes odd",
+      "always even"
+    ],
+    "correctIndex": 3,
+    "explanation": "The next number after an odd number is always even. For example, 7 + 1 = 8."
+  },
+  {
+    "id": "mat-n28",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "Which multiplication has an even answer?",
+    "options": [
+      "3 × 5",
+      "7 × 9",
+      "5 × 6",
+      "9 × 9"
+    ],
+    "correctIndex": 2,
+    "explanation": "5 × 6 = 30, which ends in 0 and is even. The others are 15, 63 and 81, which are odd."
+  },
+  {
+    "id": "mat-n29",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "How many even numbers are between 10 and 20? Do not count 10 or 20.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "The even numbers are 12, 14, 16 and 18, which makes 4."
+  },
+  {
+    "id": "mat-n30",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "What is the smallest 3-digit even number?",
+    "options": [
+      "100",
+      "101",
+      "102",
+      "110"
+    ],
+    "correctIndex": 0,
+    "explanation": "The smallest 3-digit number is 100, and it ends in 0, so it is even."
+  },
+  {
+    "id": "mat-n31",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "What is 17 - 9, and is the answer odd or even?",
+    "options": [
+      "9, odd",
+      "7, odd",
+      "8, odd",
+      "8, even"
+    ],
+    "correctIndex": 3,
+    "explanation": "17 - 9 = 8. The number 8 can be split into two equal groups, so it is even."
+  },
+  {
+    "id": "mat-n32",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Odd and Even",
+    "question": "When you double any whole number, the answer is always...",
+    "options": [
+      "odd",
+      "zero",
+      "even",
+      "sometimes odd"
+    ],
+    "correctIndex": 2,
+    "explanation": "Doubling makes two equal groups, so the answer can always be split in half. For example, 7 doubled is 14."
+  },
+  {
+    "id": "mat-n33",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "What is the value of the digit 7 in 4,732?",
+    "options": [
+      "7",
+      "70",
+      "700",
+      "7,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 7 is in the hundreds place, so its value is 700."
+  },
+  {
+    "id": "mat-n34",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "Which number is the greatest?",
+    "options": [
+      "493",
+      "439",
+      "394",
+      "349"
+    ],
+    "correctIndex": 0,
+    "explanation": "All have 3 digits. 493 has the most hundreds (4) and then the most tens (9), so it is the greatest."
+  },
+  {
+    "id": "mat-n35",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "Using the digits 3, 8 and 5 once each, what is the smallest number you can make?",
+    "options": [
+      "835",
+      "358",
+      "385",
+      "538"
+    ],
+    "correctIndex": 1,
+    "explanation": "Put the smallest digit in the hundreds place, then the next smallest, which gives 358."
+  },
+  {
+    "id": "mat-n36",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "What number is 5,000 + 300 + 20 + 1?",
+    "options": [
+      "5,231",
+      "5,312",
+      "5,321",
+      "53,201"
+    ],
+    "correctIndex": 2,
+    "explanation": "5 thousands, 3 hundreds, 2 tens and 1 one make 5,321."
+  },
+  {
+    "id": "mat-n37",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "What number is the same as 10 hundreds?",
+    "options": [
+      "100",
+      "110",
+      "10,000",
+      "1,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "10 hundreds is 10 × 100 = 1,000."
+  },
+  {
+    "id": "mat-n38",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "A number has 2 thousands, 0 hundreds, 6 tens and 4 ones. What is the number?",
+    "options": [
+      "2,604",
+      "2,064",
+      "2,640",
+      "2,046"
+    ],
+    "correctIndex": 1,
+    "explanation": "2 thousands is 2,000, 0 hundreds adds nothing, 6 tens is 60 and 4 ones is 4. The total is 2,064."
+  },
+  {
+    "id": "mat-n39",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "Which number has the digit 9 in the hundreds place?",
+    "options": [
+      "294",
+      "429",
+      "942",
+      "249"
+    ],
+    "correctIndex": 2,
+    "explanation": "In 942 the first digit, 9, is in the hundreds place. In the others the 9 is in the tens or ones place, or missing."
+  },
+  {
+    "id": "mat-n40",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "Which list shows the numbers in order from least to greatest?",
+    "options": [
+      "209, 290, 902",
+      "290, 209, 902",
+      "902, 290, 209",
+      "209, 902, 290"
+    ],
+    "correctIndex": 0,
+    "explanation": "Compare the hundreds first: 2 is less than 9. Then 209 has fewer tens than 290, so the order is 209, 290, 902."
+  },
+  {
+    "id": "mat-n41",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Place Value",
+    "question": "What number is the same as 45 tens?",
+    "options": [
+      "450",
+      "45",
+      "405",
+      "4,500"
+    ],
+    "correctIndex": 0,
+    "explanation": "45 tens is 45 × 10 = 450."
+  },
+  {
+    "id": "mat-n42",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Round each number to the nearest ten to estimate 48 + 33.",
+    "options": [
+      "70",
+      "80",
+      "90",
+      "100"
+    ],
+    "correctIndex": 1,
+    "explanation": "48 rounds to 50 and 33 rounds to 30. Then 50 + 30 = 80."
+  },
+  {
+    "id": "mat-n43",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Round each number to the nearest ten to estimate 62 - 28.",
+    "options": [
+      "30",
+      "20",
+      "40",
+      "50"
+    ],
+    "correctIndex": 0,
+    "explanation": "62 rounds to 60 and 28 rounds to 30. Then 60 - 30 = 30."
+  },
+  {
+    "id": "mat-n44",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "A dot on a number line is at 68, between 60 and 70. What does 68 round to, to the nearest ten?",
+    "options": [
+      "60",
+      "65",
+      "68",
+      "70"
+    ],
+    "correctIndex": 3,
+    "explanation": "68 is closer to 70 than to 60, so it rounds to 70."
+  },
+  {
+    "id": "mat-n45",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Which number rounds to 300 when rounded to the nearest hundred?",
+    "options": [
+      "249",
+      "351",
+      "295",
+      "410"
+    ],
+    "correctIndex": 2,
+    "explanation": "295 is closer to 300 than to 200. 249 rounds to 200, 351 rounds to 400 and 410 rounds to 400."
+  },
+  {
+    "id": "mat-n46",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Which number rounds to 50 when rounded to the nearest ten?",
+    "options": [
+      "46",
+      "44",
+      "56",
+      "61"
+    ],
+    "correctIndex": 0,
+    "explanation": "46 is closer to 50 than to 40. 44 rounds to 40, 56 rounds to 60 and 61 rounds to 60."
+  },
+  {
+    "id": "mat-n47",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Round each number to the nearest hundred to estimate 296 + 405.",
+    "options": [
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "correctIndex": 1,
+    "explanation": "296 rounds to 300 and 405 rounds to 400. Then 300 + 400 = 700."
+  },
+  {
+    "id": "mat-n48",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "There are 238 people at a show. To the nearest ten, about how many people is that?",
+    "options": [
+      "200",
+      "230",
+      "250",
+      "240"
+    ],
+    "correctIndex": 3,
+    "explanation": "238 has 8 ones, so it rounds up to the next ten, which is 240."
+  },
+  {
+    "id": "mat-n49",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Mia has $47 and Ben has $52. Round each amount to the nearest ten to estimate how much they have together.",
+    "options": [
+      "$90",
+      "$110",
+      "$100",
+      "$120"
+    ],
+    "correctIndex": 2,
+    "explanation": "$47 rounds to $50 and $52 rounds to $50. Then $50 + $50 = $100."
+  },
+  {
+    "id": "mat-n50",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "A dot on a number line is at 230, between 200 and 300. What does 230 round to, to the nearest hundred?",
+    "options": [
+      "200",
+      "100",
+      "300",
+      "400"
+    ],
+    "correctIndex": 0,
+    "explanation": "230 is closer to 200 than to 300, because 30 is less than 50 away from 200."
+  },
+  {
+    "id": "mat-n51",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Which group has numbers that all round to 70 when rounded to the nearest ten?",
+    "options": [
+      "64, 69, 74",
+      "65, 69, 74",
+      "66, 70, 75",
+      "60, 70, 80"
+    ],
+    "correctIndex": 1,
+    "explanation": "65, 69 and 74 are all between 65 and 74, so each rounds to 70. In the other groups, 64 rounds to 60, 75 rounds to 80, and 60 and 80 stay as they are."
+  },
+  {
+    "id": "mat-n52",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Round each number to the nearest hundred to estimate 489 - 203.",
+    "options": [
+      "200",
+      "400",
+      "700",
+      "300"
+    ],
+    "correctIndex": 3,
+    "explanation": "489 rounds to 500 and 203 rounds to 200. Then 500 - 200 = 300."
+  },
+  {
+    "id": "mat-n53",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Rounding",
+    "question": "Round each number to the nearest ten to estimate 29 + 41 + 18.",
+    "options": [
+      "80",
+      "100",
+      "90",
+      "110"
+    ],
+    "correctIndex": 2,
+    "explanation": "29 rounds to 30, 41 rounds to 40 and 18 rounds to 20. Then 30 + 40 + 20 = 90."
+  },
+  {
+    "id": "mat-n54",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "Count by 100s backward: 700, 600, 500, ___?",
+    "options": [
+      "400",
+      "300",
+      "500",
+      "600"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each step subtracts 100, so 500 - 100 = 400."
+  },
+  {
+    "id": "mat-n55",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "What is the missing number when counting by 3s: 24, 27, ___, 33?",
+    "options": [
+      "28",
+      "30",
+      "31",
+      "32"
+    ],
+    "correctIndex": 1,
+    "explanation": "Add 3 each time: 27 + 3 = 30, and 30 + 3 = 33."
+  },
+  {
+    "id": "mat-n56",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "Count by 10s starting at 3: 3, 13, 23, 33, ___?",
+    "options": [
+      "53",
+      "34",
+      "43",
+      "42"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each step adds 10, so 33 + 10 = 43."
+  },
+  {
+    "id": "mat-n57",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "Each nickel is worth 5 cents. Zoe has 7 nickels. Count by 5s to find how many cents she has.",
+    "options": [
+      "28",
+      "30",
+      "40",
+      "35"
+    ],
+    "correctIndex": 3,
+    "explanation": "Counting by 5s seven times: 5, 10, 15, 20, 25, 30, 35. She has 35 cents."
+  },
+  {
+    "id": "mat-n58",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "Count by 2s backward: 51, 49, 47, ___?",
+    "options": [
+      "45",
+      "46",
+      "44",
+      "43"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each step subtracts 2, so 47 - 2 = 45."
+  },
+  {
+    "id": "mat-n59",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "Count by 100s: 250, 350, 450, ___?",
+    "options": [
+      "650",
+      "550",
+      "560",
+      "500"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each step adds 100, so 450 + 100 = 550."
+  },
+  {
+    "id": "mat-n60",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "You count by 5s starting at 0. Which of these numbers will you say?",
+    "options": [
+      "32",
+      "37",
+      "35",
+      "39"
+    ],
+    "correctIndex": 2,
+    "explanation": "Counting by 5s gives numbers that end in 0 or 5. Of these, only 35 ends in 5."
+  },
+  {
+    "id": "mat-n61",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "Count by 10s backward: 120, 110, 100, ___?",
+    "options": [
+      "80",
+      "110",
+      "99",
+      "90"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each step subtracts 10, so 100 - 10 = 90."
+  },
+  {
+    "id": "mat-n62",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "What is the missing number when counting by 3s: 9, 12, ___, 18, 21?",
+    "options": [
+      "15",
+      "14",
+      "16",
+      "13"
+    ],
+    "correctIndex": 0,
+    "explanation": "Add 3 each time: 12 + 3 = 15, and 15 + 3 = 18."
+  },
+  {
+    "id": "mat-n63",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Skip Counting",
+    "question": "Socks come in pairs. Count by 2s to find how many socks are in 9 pairs.",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "14"
+    ],
+    "correctIndex": 1,
+    "explanation": "Counting by 2s nine times: 2, 4, 6, 8, 10, 12, 14, 16, 18. There are 18 socks."
+  },
+  {
+    "id": "mat-n64",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "What is 500 - 300?",
+    "options": [
+      "200",
+      "300",
+      "800",
+      "100"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 hundreds minus 3 hundreds is 2 hundreds, which is 200."
+  },
+  {
+    "id": "mat-n65",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "What is 82 - 38?",
+    "options": [
+      "54",
+      "44",
+      "46",
+      "56"
+    ],
+    "correctIndex": 1,
+    "explanation": "Regroup 1 ten to make 12 ones. 12 - 8 = 4 ones, and 7 tens - 3 tens = 4 tens. The answer is 44."
+  },
+  {
+    "id": "mat-n66",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "What is 305 - 128?",
+    "options": [
+      "187",
+      "223",
+      "177",
+      "183"
+    ],
+    "correctIndex": 2,
+    "explanation": "305 - 100 = 205, then 205 - 28 = 177."
+  },
+  {
+    "id": "mat-n67",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "What number makes this true: ___ - 15 = 20?",
+    "options": [
+      "5",
+      "25",
+      "45",
+      "35"
+    ],
+    "correctIndex": 3,
+    "explanation": "Add 15 back to 20 to find the starting number: 20 + 15 = 35."
+  },
+  {
+    "id": "mat-n68",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "What number makes this true: 40 - ___ = 17?",
+    "options": [
+      "23",
+      "13",
+      "27",
+      "33"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subtract 17 from 40 to find what was taken away: 40 - 17 = 23."
+  },
+  {
+    "id": "mat-n69",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "A library had 250 books. 70 books were borrowed. How many books are left?",
+    "options": [
+      "170",
+      "180",
+      "190",
+      "320"
+    ],
+    "correctIndex": 1,
+    "explanation": "250 - 70 = 180."
+  },
+  {
+    "id": "mat-n70",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "What is 700 - 50?",
+    "options": [
+      "750",
+      "600",
+      "650",
+      "695"
+    ],
+    "correctIndex": 2,
+    "explanation": "Regroup 700 as 6 hundreds and 10 tens. 10 tens - 5 tens = 5 tens, so the answer is 650."
+  },
+  {
+    "id": "mat-n71",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "A baker made 64 rolls and sold 29. How many rolls are left?",
+    "options": [
+      "45",
+      "37",
+      "93",
+      "35"
+    ],
+    "correctIndex": 3,
+    "explanation": "64 - 29 = 35. Regroup to make 14 ones: 14 - 9 = 5, and 5 tens - 2 tens = 3 tens."
+  },
+  {
+    "id": "mat-n72",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "What is 400 - 175?",
+    "options": [
+      "225",
+      "235",
+      "325",
+      "275"
+    ],
+    "correctIndex": 0,
+    "explanation": "400 - 100 = 300, 300 - 75 = 225."
+  },
+  {
+    "id": "mat-n73",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "Which addition sentence can be used to check that 63 - 28 = 35?",
+    "options": [
+      "35 - 28 = 7",
+      "35 + 28 = 63",
+      "35 + 63 = 98",
+      "28 + 63 = 91"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adding the answer to the number that was taken away gives the starting number: 35 + 28 = 63."
+  },
+  {
+    "id": "mat-n74",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Subtraction",
+    "question": "Tom has $90. He buys a game for $35. How much money does he have left?",
+    "options": [
+      "$45",
+      "$65",
+      "$55",
+      "$125"
+    ],
+    "correctIndex": 2,
+    "explanation": "$90 - $35 = $55."
+  },
+  {
+    "id": "mat-n75",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "Ava has 20 stickers. She buys 15 more and then gives 8 to her sister. How many stickers does Ava have now?",
+    "options": [
+      "23",
+      "27",
+      "35",
+      "43"
+    ],
+    "correctIndex": 1,
+    "explanation": "20 + 15 = 35, then 35 - 8 = 27."
+  },
+  {
+    "id": "mat-n76",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "A pencil costs 25 cents and an eraser costs 15 cents. How much do they cost together?",
+    "options": [
+      "30 cents",
+      "35 cents",
+      "40 cents",
+      "45 cents"
+    ],
+    "correctIndex": 2,
+    "explanation": "25 + 15 = 40 cents."
+  },
+  {
+    "id": "mat-n77",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "Art class starts at 9:00 and lasts 45 minutes. What time does it end?",
+    "options": [
+      "9:15",
+      "10:00",
+      "10:45",
+      "9:45"
+    ],
+    "correctIndex": 3,
+    "explanation": "45 minutes after 9:00 is 9:45."
+  },
+  {
+    "id": "mat-n78",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "A ribbon is 50 cm long. Jo cuts off 18 cm. How long is the ribbon that is left?",
+    "options": [
+      "32 cm",
+      "42 cm",
+      "38 cm",
+      "68 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "50 - 18 = 32 cm."
+  },
+  {
+    "id": "mat-n79",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "Dad shares 21 grapes equally between 3 children. How many grapes does each child get?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "21 shared into 3 equal groups is 7 each, because 3 × 7 = 21."
+  },
+  {
+    "id": "mat-n80",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "A box holds 6 pens. Mei has 3 full boxes and 4 extra pens. How many pens does she have?",
+    "options": [
+      "18",
+      "13",
+      "22",
+      "24"
+    ],
+    "correctIndex": 2,
+    "explanation": "3 boxes of 6 pens is 18 pens. Then 18 + 4 = 22."
+  },
+  {
+    "id": "mat-n81",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "A toy costs $7 and a card costs $2. Lee pays with a $20 bill. How much change should he get?",
+    "options": [
+      "$9",
+      "$13",
+      "$14",
+      "$11"
+    ],
+    "correctIndex": 3,
+    "explanation": "The total cost is $7 + $2 = $9. Change is $20 - $9 = $11."
+  },
+  {
+    "id": "mat-n82",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "Sam practices piano for 20 minutes each day for 5 days. How many minutes does he practice in all?",
+    "options": [
+      "100",
+      "25",
+      "75",
+      "200"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 days of 20 minutes is 5 × 20 = 100 minutes."
+  },
+  {
+    "id": "mat-n83",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "One table is 120 cm long. Another table is 85 cm long. How much longer is the first table?",
+    "options": [
+      "25 cm",
+      "35 cm",
+      "45 cm",
+      "205 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "120 - 85 = 35 cm."
+  },
+  {
+    "id": "mat-n84",
+    "subject": "math",
+    "level": "MB1",
+    "gradeRange": "Grades K-3",
+    "topic": "Word Problems",
+    "question": "A bag of apples weighs 3 kg. How many kilograms do 4 bags of apples weigh?",
+    "options": [
+      "7 kg",
+      "16 kg",
+      "34 kg",
+      "12 kg"
+    ],
+    "correctIndex": 3,
+    "explanation": "4 bags of 3 kg is 4 × 3 = 12 kg."
+  },
+  {
+    "id": "mat-n85",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "On a protractor, one arm of an angle points at 20 and the other arm points at 75 on the same scale. How big is the angle?",
+    "options": [
+      "45°",
+      "55°",
+      "75°",
+      "95°"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subtract the two readings: 75 - 20 = 55, so the angle is 55°."
+  },
+  {
+    "id": "mat-n86",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "Three angles sit side by side on a straight line. Two of them are 40° and 75°. What is the third angle?",
+    "options": [
+      "65°",
+      "75°",
+      "55°",
+      "115°"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angles on a straight line add to 180°. 40 + 75 = 115, and 180 - 115 = 65."
+  },
+  {
+    "id": "mat-n87",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "Two angles of a triangle measure 38° and 79°. What is the third angle?",
+    "options": [
+      "73°",
+      "117°",
+      "63°",
+      "53°"
+    ],
+    "correctIndex": 2,
+    "explanation": "The angles of a triangle add to 180°. 38 + 79 = 117, and 180 - 117 = 63."
+  },
+  {
+    "id": "mat-n88",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "Which pair of angles could be the two acute angles of a right triangle?",
+    "options": [
+      "50° and 50°",
+      "60° and 40°",
+      "45° and 55°",
+      "50° and 40°"
+    ],
+    "correctIndex": 3,
+    "explanation": "In a right triangle the two acute angles add to 90°. Only 50° + 40° equals 90°."
+  },
+  {
+    "id": "mat-n89",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "The supplement of an angle is 150°. What is the complement of the same angle?",
+    "options": [
+      "150°",
+      "120°",
+      "30°",
+      "60°"
+    ],
+    "correctIndex": 3,
+    "explanation": "The angle is 180 - 150 = 30°. Its complement is 90 - 30 = 60°."
+  },
+  {
+    "id": "mat-n90",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "Which list shows an acute angle, a right angle, an obtuse angle and a straight angle, in that order?",
+    "options": [
+      "30°, 90°, 120°, 180°",
+      "90°, 30°, 120°, 180°",
+      "30°, 90°, 180°, 120°",
+      "120°, 90°, 30°, 180°"
+    ],
+    "correctIndex": 0,
+    "explanation": "Acute is under 90°, right is exactly 90°, obtuse is between 90° and 180°, and straight is exactly 180°. Only the first list matches in order."
+  },
+  {
+    "id": "mat-n91",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "Two angles sit side by side on a straight line. One is 30° larger than the other. What is the larger angle?",
+    "options": [
+      "75°",
+      "90°",
+      "105°",
+      "150°"
+    ],
+    "correctIndex": 2,
+    "explanation": "If the smaller is x, then x + (x + 30) = 180, so 2x = 150 and x = 75. The larger angle is 75 + 30 = 105°."
+  },
+  {
+    "id": "mat-n92",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "A triangle has one angle of 40° and a second angle that is twice as big. What is the third angle?",
+    "options": [
+      "60°",
+      "70°",
+      "100°",
+      "120°"
+    ],
+    "correctIndex": 0,
+    "explanation": "The second angle is 80°. 40 + 80 = 120, and 180 - 120 = 60°."
+  },
+  {
+    "id": "mat-n93",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "When you measure an angle with a protractor, where should the center point of the protractor go?",
+    "options": [
+      "On the end of one arm",
+      "On the vertex of the angle",
+      "Anywhere inside the angle",
+      "On the middle of one arm"
+    ],
+    "correctIndex": 1,
+    "explanation": "The center mark of the protractor sits on the vertex, the point where the two arms meet, and one arm lines up with the zero line."
+  },
+  {
+    "id": "mat-n94",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "The hour hand of a clock moves from the 12 to the 4. Through how many degrees does it turn?",
+    "options": [
+      "90°",
+      "120°",
+      "100°",
+      "150°"
+    ],
+    "correctIndex": 1,
+    "explanation": "A full clock face is 360° with 12 numbers, so each number is 30°. 4 × 30° = 120°."
+  },
+  {
+    "id": "mat-n95",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "A ray splits a right angle into two parts. One part is 20° bigger than the other. How big is the smaller part?",
+    "options": [
+      "20°",
+      "45°",
+      "55°",
+      "35°"
+    ],
+    "correctIndex": 3,
+    "explanation": "If the smaller part is x, then x + (x + 20) = 90, so 2x = 70 and x = 35°."
+  },
+  {
+    "id": "mat-n96",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Angles",
+    "question": "A straight angle is divided into 3 equal angles. How big is each one?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "correctIndex": 2,
+    "explanation": "A straight angle is 180°. 180 ÷ 3 = 60°."
+  },
+  {
+    "id": "mat-n97",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "The area of a classroom floor could be measured in which unit?",
+    "options": [
+      "meters",
+      "square meters",
+      "cubic meters",
+      "kilograms"
+    ],
+    "correctIndex": 1,
+    "explanation": "Area measures flat surface, so it uses square units such as square meters."
+  },
+  {
+    "id": "mat-n98",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A rectangle is 3 m long and 80 cm wide. What is its area in square centimeters?",
+    "options": [
+      "2,400 cm²",
+      "240,000 cm²",
+      "380 cm²",
+      "24,000 cm²"
+    ],
+    "correctIndex": 3,
+    "explanation": "Change 3 m to 300 cm first. Then 300 × 80 = 24,000 cm²."
+  },
+  {
+    "id": "mat-n99",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A 10 cm by 6 cm rectangle has a 4 cm by 3 cm piece cut out of one corner. What is the perimeter of the new shape?",
+    "options": [
+      "32 cm",
+      "26 cm",
+      "38 cm",
+      "48 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cutting a rectangular notch from a corner removes some edge but adds the same length back, so the perimeter stays the same as the original rectangle: 2 × (10 + 6) = 32 cm."
+  },
+  {
+    "id": "mat-n100",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A square and a rectangle both have a perimeter of 40 cm. The rectangle is 14 cm long. How much bigger is the area of the square than the area of the rectangle?",
+    "options": [
+      "10 cm²",
+      "24 cm²",
+      "16 cm²",
+      "20 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "The square has side 10 cm, so its area is 100 cm². The rectangle has width 20 - 14 = 6 cm, so its area is 84 cm². The difference is 16 cm²."
+  },
+  {
+    "id": "mat-n101",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A rectangular yard is 18 m by 12 m. It is fenced all the way around, except for a gate 2 m wide. How many meters of fence are needed?",
+    "options": [
+      "58 m",
+      "60 m",
+      "56 m",
+      "30 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "The perimeter is 2 × (18 + 12) = 60 m. Take away the 2 m gate: 60 - 2 = 58 m."
+  },
+  {
+    "id": "mat-n102",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A floor is 2 m by 1 m. How many square tiles with sides of 20 cm are needed to cover it?",
+    "options": [
+      "5",
+      "10",
+      "100",
+      "50"
+    ],
+    "correctIndex": 3,
+    "explanation": "The floor is 200 cm by 100 cm. Along the length you need 10 tiles and along the width 5 tiles, and 10 × 5 = 50."
+  },
+  {
+    "id": "mat-n103",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A square patio has sides of 2.5 m. What is its area?",
+    "options": [
+      "5 m²",
+      "6.25 m²",
+      "10 m²",
+      "12.5 m²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Area of a square is side × side: 2.5 × 2.5 = 6.25 m²."
+  },
+  {
+    "id": "mat-n104",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A shape is made from an 8 by 2 rectangle and a 2 by 5 rectangle. They overlap in a 2 by 2 square. What is the total area of the shape?",
+    "options": [
+      "26",
+      "20",
+      "22",
+      "14"
+    ],
+    "correctIndex": 2,
+    "explanation": "Add the two rectangles: 16 + 10 = 26. The 2 by 2 overlap (area 4) was counted twice, so subtract it: 26 - 4 = 22."
+  },
+  {
+    "id": "mat-n105",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A rectangle is 45 cm long and 30 cm wide. What is its perimeter in meters?",
+    "options": [
+      "1.5 m",
+      "15 m",
+      "0.15 m",
+      "3.75 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "Perimeter is 2 × (45 + 30) = 150 cm. Since 100 cm = 1 m, that is 1.5 m."
+  },
+  {
+    "id": "mat-n106",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Area and Perimeter",
+    "question": "A rectangle has whole-number side lengths and a perimeter of 28 cm. Which of these could be its area?",
+    "options": [
+      "50 cm²",
+      "55 cm²",
+      "64 cm²",
+      "45 cm²"
+    ],
+    "correctIndex": 3,
+    "explanation": "The length and width add to 14. A 5 by 9 rectangle has area 45 cm². The biggest possible area is 7 × 7 = 49 cm², so the other choices cannot work."
+  },
+  {
+    "id": "mat-n107",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A bag of rice weighs 48 ounces. How many pounds is that? (1 pound = 16 ounces)",
+    "options": [
+      "3 pounds",
+      "4 pounds",
+      "6 pounds",
+      "8 pounds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Divide by 16: 48 ÷ 16 = 3 pounds."
+  },
+  {
+    "id": "mat-n108",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A movie starts at 2:45 pm and lasts 2 hours 50 minutes. When does it end?",
+    "options": [
+      "5:15 pm",
+      "5:25 pm",
+      "5:35 pm",
+      "5:55 pm"
+    ],
+    "correctIndex": 2,
+    "explanation": "2:45 pm plus 2 hours is 4:45 pm. Adding 50 more minutes gives 5:35 pm."
+  },
+  {
+    "id": "mat-n109",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A water bottle holds 750 mL. How many of these bottles can be filled completely from 6 L of water?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "6 L = 6,000 mL. 6,000 ÷ 750 = 8 bottles."
+  },
+  {
+    "id": "mat-n110",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "How many cups are in 6 quarts? (1 quart = 4 cups)",
+    "options": [
+      "12 cups",
+      "18 cups",
+      "32 cups",
+      "24 cups"
+    ],
+    "correctIndex": 3,
+    "explanation": "Multiply by 4: 6 × 4 = 24 cups."
+  },
+  {
+    "id": "mat-n111",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A hallway is 15 feet long. How many yards long is it? (1 yard = 3 feet)",
+    "options": [
+      "3 yards",
+      "5 yards",
+      "12 yards",
+      "45 yards"
+    ],
+    "correctIndex": 1,
+    "explanation": "Divide feet by 3 to get yards: 15 ÷ 3 = 5 yards."
+  },
+  {
+    "id": "mat-n112",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A baby weighs 3 kg 250 g. How many grams is that?",
+    "options": [
+      "3,250 g",
+      "325 g",
+      "3,025 g",
+      "32,500 g"
+    ],
+    "correctIndex": 0,
+    "explanation": "3 kg = 3,000 g. Add the 250 g: 3,000 + 250 = 3,250 g."
+  },
+  {
+    "id": "mat-n113",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "Which of these is the longest distance?",
+    "options": [
+      "0.5 km",
+      "450 m",
+      "52,000 cm",
+      "480,000 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Change everything to meters: 0.5 km = 500 m, 450 m, 52,000 cm = 520 m, 480,000 mm = 480 m. The longest is 520 m."
+  },
+  {
+    "id": "mat-n114",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A class lasts 135 minutes. How long is that in hours and minutes?",
+    "options": [
+      "1 h 35 min",
+      "2 h 15 min",
+      "2 h 35 min",
+      "2 h 30 min"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two hours is 120 minutes. 135 - 120 = 15, so the class is 2 hours 15 minutes."
+  },
+  {
+    "id": "mat-n115",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A bag of flour weighs 2 pounds 6 ounces. How many ounces is that? (1 pound = 16 ounces)",
+    "options": [
+      "26 ounces",
+      "36 ounces",
+      "48 ounces",
+      "38 ounces"
+    ],
+    "correctIndex": 3,
+    "explanation": "2 pounds = 2 × 16 = 32 ounces. Add 6 ounces: 32 + 6 = 38 ounces."
+  },
+  {
+    "id": "mat-n116",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A board is 2 yards long. A piece 1 foot 6 inches long is cut off. How many inches of board are left? (1 yard = 36 inches, 1 foot = 12 inches)",
+    "options": [
+      "42 inches",
+      "48 inches",
+      "54 inches",
+      "60 inches"
+    ],
+    "correctIndex": 2,
+    "explanation": "2 yards = 72 inches. The piece is 12 + 6 = 18 inches. 72 - 18 = 54 inches."
+  },
+  {
+    "id": "mat-n117",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "A park path is 1.2 km around. Mia walks around it 3 times. How many meters does she walk?",
+    "options": [
+      "360 m",
+      "1,200 m",
+      "36,000 m",
+      "3,600 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "1.2 km = 1,200 m. 3 × 1,200 = 3,600 m."
+  },
+  {
+    "id": "mat-n118",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Conversions",
+    "question": "Sam falls asleep at 9:30 pm and wakes up at 6:15 am. How long did he sleep?",
+    "options": [
+      "8 hours 45 minutes",
+      "8 hours 15 minutes",
+      "9 hours 15 minutes",
+      "9 hours 45 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation": "From 9:30 pm to midnight is 2 h 30 min. From midnight to 6:15 am is 6 h 15 min. Together that is 8 h 45 min."
+  },
+  {
+    "id": "mat-n119",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "Which number has a 7 in the hundredths place?",
+    "options": [
+      "7.12",
+      "1.72",
+      "1.27",
+      "0.712"
+    ],
+    "correctIndex": 2,
+    "explanation": "The hundredths place is the second digit after the decimal point. In 1.27 that digit is 7."
+  },
+  {
+    "id": "mat-n120",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "Which is the smallest: 0.38, 0.308, 0.83, or 0.3?",
+    "options": [
+      "0.3",
+      "0.308",
+      "0.38",
+      "0.83"
+    ],
+    "correctIndex": 0,
+    "explanation": "Write them with three decimal places: 0.380, 0.308, 0.830, 0.300. The smallest is 0.300, which is 0.3."
+  },
+  {
+    "id": "mat-n121",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "What is 15 - 6.38?",
+    "options": [
+      "9.62",
+      "8.62",
+      "8.72",
+      "9.38"
+    ],
+    "correctIndex": 1,
+    "explanation": "Write 15 as 15.00. Then 15.00 - 6.38 = 8.62."
+  },
+  {
+    "id": "mat-n122",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "What is 0.35 × 6?",
+    "options": [
+      "2.01",
+      "1.8",
+      "21",
+      "2.1"
+    ],
+    "correctIndex": 3,
+    "explanation": "35 × 6 = 210, and 0.35 has two decimal places, so the answer is 2.10, which is 2.1."
+  },
+  {
+    "id": "mat-n123",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "Ben buys a pen for $1.85 and a notebook for $3.40. He pays with a $10 bill. How much change does he get?",
+    "options": [
+      "$4.75",
+      "$5.25",
+      "$5.75",
+      "$6.75"
+    ],
+    "correctIndex": 0,
+    "explanation": "The total is 1.85 + 3.40 = $5.25. Change is 10.00 - 5.25 = $4.75."
+  },
+  {
+    "id": "mat-n124",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "Which amount of money is the same as 345 cents?",
+    "options": [
+      "$34.50",
+      "$3.45",
+      "$0.345",
+      "$345.00"
+    ],
+    "correctIndex": 1,
+    "explanation": "100 cents make $1, so 345 cents is 3 dollars and 45 cents, or $3.45."
+  },
+  {
+    "id": "mat-n125",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "Which list shows 2.4, 2.04, 2.44 and 2.404 in order from least to greatest?",
+    "options": [
+      "2.4, 2.04, 2.404, 2.44",
+      "2.44, 2.404, 2.4, 2.04",
+      "2.04, 2.4, 2.404, 2.44",
+      "2.04, 2.404, 2.4, 2.44"
+    ],
+    "correctIndex": 2,
+    "explanation": "With three decimal places the numbers are 2.040, 2.400, 2.404 and 2.440. In order: 2.04, 2.4, 2.404, 2.44."
+  },
+  {
+    "id": "mat-n126",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "What is 5 + 0.2 + 0.07 written as a decimal?",
+    "options": [
+      "5.72",
+      "52.7",
+      "5.207",
+      "5.27"
+    ],
+    "correctIndex": 3,
+    "explanation": "5 ones, 2 tenths and 7 hundredths make 5.27."
+  },
+  {
+    "id": "mat-n127",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "A ribbon is 3.5 m long. Sara cuts off 1.75 m and then another 0.8 m. How much ribbon is left?",
+    "options": [
+      "0.95 m",
+      "1.05 m",
+      "1.85 m",
+      "0.75 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "She cuts off 1.75 + 0.8 = 2.55 m in all. 3.5 - 2.55 = 0.95 m."
+  },
+  {
+    "id": "mat-n128",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "One lap of a track is 0.4 km. How far is 7 laps?",
+    "options": [
+      "2.4 km",
+      "0.28 km",
+      "2.8 km",
+      "28 km"
+    ],
+    "correctIndex": 2,
+    "explanation": "4 tenths × 7 = 28 tenths, which is 2.8 km."
+  },
+  {
+    "id": "mat-n129",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Decimals",
+    "question": "Which decimal is between 0.4 and 0.5?",
+    "options": [
+      "0.38",
+      "0.54",
+      "0.6",
+      "0.45"
+    ],
+    "correctIndex": 3,
+    "explanation": "0.45 is bigger than 0.40 and smaller than 0.50. The other choices fall outside that range."
+  },
+  {
+    "id": "mat-n130",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which of these numbers is NOT a factor of 54?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "18"
+    ],
+    "correctIndex": 2,
+    "explanation": "54 ÷ 6 = 9, 54 ÷ 9 = 6 and 54 ÷ 18 = 3, but 54 ÷ 12 = 4.5, so 12 is not a factor."
+  },
+  {
+    "id": "mat-n131",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which list shows all of the factors of 20?",
+    "options": [
+      "1, 2, 4, 5, 10, 20",
+      "1, 2, 4, 5, 8, 10, 20",
+      "1, 2, 5, 10, 20",
+      "2, 4, 5, 10, 20"
+    ],
+    "correctIndex": 0,
+    "explanation": "The factor pairs of 20 are 1 × 20, 2 × 10 and 4 × 5, which gives 1, 2, 4, 5, 10, 20."
+  },
+  {
+    "id": "mat-n132",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which of these numbers is divisible by 2, 3 and 5 but NOT by 4?",
+    "options": [
+      "60",
+      "30",
+      "120",
+      "180"
+    ],
+    "correctIndex": 1,
+    "explanation": "30 divides by 2, 3 and 5, but 30 ÷ 4 = 7.5. The numbers 60, 120 and 180 are all divisible by 4."
+  },
+  {
+    "id": "mat-n133",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which number of cookies CANNOT be shared equally among 3 friends with none left over?",
+    "options": [
+      "74",
+      "51",
+      "63",
+      "87"
+    ],
+    "correctIndex": 0,
+    "explanation": "A number divides by 3 if its digits add to a multiple of 3. 7 + 4 = 11 is not, but 51, 63 and 87 have digit sums 6, 9 and 15."
+  },
+  {
+    "id": "mat-n134",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which digit goes in the box so that 52□3 is divisible by 9?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "A number is divisible by 9 if its digits add to a multiple of 9. 5 + 2 + 3 = 10, and 10 + 8 = 18, so the digit is 8."
+  },
+  {
+    "id": "mat-n135",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which of these numbers is divisible by 3 but NOT by 9?",
+    "options": [
+      "1,305",
+      "4,500",
+      "6,318",
+      "2,112"
+    ],
+    "correctIndex": 3,
+    "explanation": "2,112 has digit sum 6, which is a multiple of 3 but not of 9. The other three have digit sums 9, 9 and 18, so they divide by 9."
+  },
+  {
+    "id": "mat-n136",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "How many multiples of 6 are there from 1 to 100?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "correctIndex": 2,
+    "explanation": "6 × 16 = 96 is the last multiple of 6 that is at most 100, and 6 × 17 = 102 is too big. So there are 16."
+  },
+  {
+    "id": "mat-n137",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "How many factors does 28 have?",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "The factors of 28 are 1, 2, 4, 7, 14 and 28, which is 6 factors."
+  },
+  {
+    "id": "mat-n138",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which pair of numbers is a factor pair of 72?",
+    "options": [
+      "6 and 11",
+      "7 and 10",
+      "8 and 9",
+      "9 and 9"
+    ],
+    "correctIndex": 2,
+    "explanation": "A factor pair multiplies to 72. 8 × 9 = 72, while 6 × 11 = 66, 7 × 10 = 70 and 9 × 9 = 81."
+  },
+  {
+    "id": "mat-n139",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "What is 42/56 in simplest form?",
+    "options": [
+      "6/8",
+      "3/4",
+      "7/8",
+      "21/28"
+    ],
+    "correctIndex": 1,
+    "explanation": "Divide the top and bottom by their greatest common factor, 14: 42 ÷ 14 = 3 and 56 ÷ 14 = 4, giving 3/4."
+  },
+  {
+    "id": "mat-n140",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "Which of these fractions is the greatest?",
+    "options": [
+      "5/6",
+      "7/9",
+      "3/4",
+      "11/12"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each fraction is one small piece short of a whole: 5/6 is missing 1/6, 7/9 is missing 2/9, 3/4 is missing 1/4 and 11/12 is missing only 1/12. The smallest missing piece belongs to 11/12, so it is the greatest."
+  },
+  {
+    "id": "mat-n141",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "What is 3 2/5 - 1 7/10?",
+    "options": [
+      "1 7/10",
+      "2 3/10",
+      "1 3/10",
+      "2 1/5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Write 3 2/5 as 3 4/10, then regroup as 2 14/10. Subtract: 2 14/10 - 1 7/10 = 1 7/10."
+  },
+  {
+    "id": "mat-n142",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "What is 5/9 of 72?",
+    "options": [
+      "32",
+      "45",
+      "40",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "72 ÷ 9 = 8, and 8 × 5 = 40."
+  },
+  {
+    "id": "mat-n143",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "What is 1 2/3 + 2 3/4?",
+    "options": [
+      "4 1/6",
+      "4 5/12",
+      "3 5/12",
+      "4 7/12"
+    ],
+    "correctIndex": 1,
+    "explanation": "Use twelfths: 1 8/12 + 2 9/12 = 3 17/12 = 4 5/12."
+  },
+  {
+    "id": "mat-n144",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "The ages of six children are 4, 9, 6, 12, 7 and 10. What is the median age?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "In order the ages are 4, 6, 7, 9, 10, 12. The two middle numbers are 7 and 9, and halfway between them is 8."
+  },
+  {
+    "id": "mat-n145",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "Five students have heights of 132, 145, 128, 150 and 139 cm. What is the range of the heights?",
+    "options": [
+      "18 cm",
+      "20 cm",
+      "22 cm",
+      "24 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Range is the greatest minus the least: 150 - 128 = 22 cm."
+  },
+  {
+    "id": "mat-n146",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "A team scored these goals in six games: 2, 0, 3, 1, 4, 2. What is the mean number of goals per game?",
+    "options": [
+      "1.5",
+      "2.5",
+      "3",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "The total is 2 + 0 + 3 + 1 + 4 + 2 = 12. Divide by 6 games: 12 ÷ 6 = 2."
+  },
+  {
+    "id": "mat-n147",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "In a pictograph, each car symbol stands for 5 cars. Red has 7 symbols, blue has 4 symbols and green has 2 symbols. How many cars are shown in all?",
+    "options": [
+      "65",
+      "13",
+      "55",
+      "75"
+    ],
+    "correctIndex": 0,
+    "explanation": "There are 7 + 4 + 2 = 13 symbols. 13 × 5 = 65 cars."
+  },
+  {
+    "id": "mat-n148",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "A tally chart shows Apples with 3 groups of five and 4 extra tallies. Bananas has 2 groups of five and 3 extra tallies. How many votes are there in all?",
+    "options": [
+      "22",
+      "32",
+      "24",
+      "36"
+    ],
+    "correctIndex": 1,
+    "explanation": "Apples = 15 + 4 = 19. Bananas = 10 + 3 = 13. Together 19 + 13 = 32."
+  },
+  {
+    "id": "mat-n149",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "Test scores are 70, 85, 85, 90, 95 and 100. Which statement is true?",
+    "options": [
+      "The mode is 90",
+      "The mean is 90",
+      "The range is 30",
+      "The median is 85"
+    ],
+    "correctIndex": 2,
+    "explanation": "The range is 100 - 70 = 30. The mode is 85, the median is (85 + 90) ÷ 2 = 87.5, and the mean is 525 ÷ 6 = 87.5."
+  },
+  {
+    "id": "mat-n150",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "A tally chart records shoe sizes: 5, 6, 6, 7, 5, 6, 8, 7. What is the mode?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Size 6 appears three times, more than any other size, so the mode is 6."
+  },
+  {
+    "id": "mat-n151",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "For the data 2, 3, 4, 5, 31, what is the mean minus the median?",
+    "options": [
+      "5",
+      "4",
+      "9",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "The mean is (2 + 3 + 4 + 5 + 31) ÷ 5 = 45 ÷ 5 = 9. The median is 4. The difference is 9 - 4 = 5."
+  },
+  {
+    "id": "mat-n152",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "A table shows favorite colors: Red 8, Blue 12, Green 6, Yellow 10. What fraction of the children chose blue?",
+    "options": [
+      "1/4",
+      "1/3",
+      "2/5",
+      "1/2"
+    ],
+    "correctIndex": 1,
+    "explanation": "There are 8 + 12 + 6 + 10 = 36 children. 12/36 simplifies to 1/3."
+  },
+  {
+    "id": "mat-n153",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "The range of a set of numbers is 15, and the smallest number is 12. What is the largest number?",
+    "options": [
+      "3",
+      "15",
+      "27",
+      "30"
+    ],
+    "correctIndex": 2,
+    "explanation": "Range = largest - smallest, so largest = 12 + 15 = 27."
+  },
+  {
+    "id": "mat-n154",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "A bar graph shows pets: Cats 14, Dogs 18, Fish 9, Birds 5. How many more pets are cats and dogs together than fish and birds together?",
+    "options": [
+      "4",
+      "14",
+      "32",
+      "18"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cats and dogs: 14 + 18 = 32. Fish and birds: 9 + 5 = 14. The difference is 32 - 14 = 18."
+  },
+  {
+    "id": "mat-n155",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Graphs",
+    "question": "A line graph shows the temperature each hour: 9 am 14°, 10 am 16°, 11 am 19°, 12 pm 23°, 1 pm 24°. During which hour did the temperature rise the most?",
+    "options": [
+      "11 am to 12 pm",
+      "9 am to 10 am",
+      "10 am to 11 am",
+      "12 pm to 1 pm"
+    ],
+    "correctIndex": 0,
+    "explanation": "The rises are 2°, 3°, 4° and 1° in order. The biggest rise, 4°, was from 11 am to 12 pm."
+  },
+  {
+    "id": "mat-n156",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "What is the least common multiple (LCM) of 10 and 15?",
+    "options": [
+      "30",
+      "25",
+      "5",
+      "150"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multiples of 10 are 10, 20, 30. Multiples of 15 are 15, 30. The first one they share is 30."
+  },
+  {
+    "id": "mat-n157",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "What is the greatest common factor (GCF) of 42 and 63?",
+    "options": [
+      "7",
+      "21",
+      "14",
+      "63"
+    ],
+    "correctIndex": 1,
+    "explanation": "42 = 2 × 3 × 7 and 63 = 3 × 3 × 7. They share 3 × 7 = 21."
+  },
+  {
+    "id": "mat-n158",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "A rope 24 m long and a rope 40 m long are cut into equal pieces that are as long as possible, with none left over. How long is each piece?",
+    "options": [
+      "4 m",
+      "6 m",
+      "8 m",
+      "12 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "The piece length must be the GCF of 24 and 40. The common factors are 1, 2, 4 and 8, so the greatest is 8 m."
+  },
+  {
+    "id": "mat-n159",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "Which is the prime factorization of 84?",
+    "options": [
+      "2 × 3 × 14",
+      "2 × 6 × 7",
+      "2 × 2 × 21",
+      "2 × 2 × 3 × 7"
+    ],
+    "correctIndex": 3,
+    "explanation": "84 = 4 × 21 = 2 × 2 × 3 × 7, and all of those factors are prime. The other choices contain 14, 6 or 21, which are not prime."
+  },
+  {
+    "id": "mat-n160",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "18 = 2 × 3 × 3 and 30 = 2 × 3 × 5. What is the LCM of 18 and 30?",
+    "options": [
+      "90",
+      "6",
+      "30",
+      "540"
+    ],
+    "correctIndex": 0,
+    "explanation": "The LCM uses each prime the most times it appears in either number: 2 × 3 × 3 × 5 = 90."
+  },
+  {
+    "id": "mat-n161",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "What is the LCM of 3, 5 and 7?",
+    "options": [
+      "15",
+      "105",
+      "35",
+      "21"
+    ],
+    "correctIndex": 1,
+    "explanation": "The three numbers share no common factor, so the LCM is their product: 3 × 5 × 7 = 105."
+  },
+  {
+    "id": "mat-n162",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "What is the LCM of 15 and 25?",
+    "options": [
+      "25",
+      "50",
+      "75",
+      "375"
+    ],
+    "correctIndex": 2,
+    "explanation": "15 = 3 × 5 and 25 = 5 × 5. The LCM is 3 × 5 × 5 = 75."
+  },
+  {
+    "id": "mat-n163",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "Hot dogs come in packs of 10 and buns come in packs of 8. What is the smallest number of hot dogs you can buy so that you can match every hot dog with a bun and have none left over?",
+    "options": [
+      "18",
+      "20",
+      "80",
+      "40"
+    ],
+    "correctIndex": 3,
+    "explanation": "You need the LCM of 10 and 8. Multiples of 10: 10, 20, 30, 40. Multiples of 8: 8, 16, 24, 32, 40. The first match is 40."
+  },
+  {
+    "id": "mat-n164",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "A garden 18 m by 30 m is split into equal square plots with no space left over. What is the longest possible side of a square plot?",
+    "options": [
+      "6 m",
+      "3 m",
+      "9 m",
+      "12 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "The side must divide both 18 and 30, so it is their GCF. The GCF of 18 and 30 is 6 m."
+  },
+  {
+    "id": "mat-n165",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "What is the LCM of 7 and 35?",
+    "options": [
+      "7",
+      "14",
+      "35",
+      "245"
+    ],
+    "correctIndex": 2,
+    "explanation": "35 is already a multiple of 7, so the smallest number that both divide into is 35."
+  },
+  {
+    "id": "mat-n166",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "LCM and GCF",
+    "question": "24 = 2 × 2 × 2 × 3 and 90 = 2 × 3 × 3 × 5. What is the GCF of 24 and 90?",
+    "options": [
+      "2",
+      "3",
+      "12",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "The GCF uses the primes both numbers share: one 2 and one 3. 2 × 3 = 6."
+  },
+  {
+    "id": "mat-n167",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "What is 8 + 12 ÷ 4 × 2?",
+    "options": [
+      "10",
+      "14",
+      "16",
+      "22"
+    ],
+    "correctIndex": 1,
+    "explanation": "Divide and multiply from left to right before adding: 12 ÷ 4 = 3, then 3 × 2 = 6, then 8 + 6 = 14."
+  },
+  {
+    "id": "mat-n168",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "What is 5 × (9 - 4) + 2²?",
+    "options": [
+      "29",
+      "45",
+      "33",
+      "54"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parentheses first: 9 - 4 = 5. Then the exponent: 2² = 4. Then 5 × 5 = 25, and 25 + 4 = 29."
+  },
+  {
+    "id": "mat-n169",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "What is 3² + 4²?",
+    "options": [
+      "49",
+      "14",
+      "24",
+      "25"
+    ],
+    "correctIndex": 3,
+    "explanation": "Square each number first: 9 and 16. Then add: 9 + 16 = 25."
+  },
+  {
+    "id": "mat-n170",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "What is 40 - (6 + 4) × 3?",
+    "options": [
+      "90",
+      "22",
+      "10",
+      "120"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parentheses first: 6 + 4 = 10. Multiply: 10 × 3 = 30. Subtract: 40 - 30 = 10."
+  },
+  {
+    "id": "mat-n171",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "What is 2 + 3 × 4²?",
+    "options": [
+      "80",
+      "50",
+      "98",
+      "66"
+    ],
+    "correctIndex": 1,
+    "explanation": "Exponent first: 4² = 16. Multiply: 3 × 16 = 48. Add: 2 + 48 = 50."
+  },
+  {
+    "id": "mat-n172",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "What is (15 - 3) ÷ 4 + 6?",
+    "options": [
+      "9",
+      "3",
+      "12",
+      "15"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parentheses first: 15 - 3 = 12. Divide: 12 ÷ 4 = 3. Add: 3 + 6 = 9."
+  },
+  {
+    "id": "mat-n173",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "What is 7 × 6 - 8 × 5?",
+    "options": [
+      "10",
+      "34",
+      "170",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Do both multiplications first: 42 and 40. Then subtract: 42 - 40 = 2."
+  },
+  {
+    "id": "mat-n174",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "Which expression shows: add 7 and 2, then multiply the result by 4?",
+    "options": [
+      "4 × 7 + 2",
+      "7 + 2 × 4",
+      "4 × (7 + 2)",
+      "4 + 7 × 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The addition has to happen first, so it needs parentheses: 4 × (7 + 2) = 36. The other choices multiply first."
+  },
+  {
+    "id": "mat-n175",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "Which expression has the greatest value?",
+    "options": [
+      "(2 + 3) × 4",
+      "2 + 3 × 4",
+      "2 × 3 + 4",
+      "2 + (3 × 4)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The values are 20, 14, 10 and 14. Only (2 + 3) × 4 gives 20."
+  },
+  {
+    "id": "mat-n176",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Order of Operations",
+    "question": "What is 10² - 36 ÷ 4?",
+    "options": [
+      "94",
+      "91",
+      "16",
+      "56"
+    ],
+    "correctIndex": 1,
+    "explanation": "Exponent: 10² = 100. Divide: 36 ÷ 4 = 9. Subtract: 100 - 9 = 91."
+  },
+  {
+    "id": "mat-n177",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Percentages",
+    "question": "What is 75% of 60?",
+    "options": [
+      "45",
+      "15",
+      "40",
+      "50"
+    ],
+    "correctIndex": 0,
+    "explanation": "75% is 3/4. One quarter of 60 is 15, so three quarters is 45."
+  },
+  {
+    "id": "mat-n178",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Percentages",
+    "question": "What is 3/20 written as a percent?",
+    "options": [
+      "30%",
+      "15%",
+      "20%",
+      "3.2%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multiply top and bottom by 5 to get 15/100, which is 15%."
+  },
+  {
+    "id": "mat-n179",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Percentages",
+    "question": "A bike helmet costs $80. It is on sale for 15% off. What is the sale price?",
+    "options": [
+      "$65",
+      "$12",
+      "$68",
+      "$72"
+    ],
+    "correctIndex": 2,
+    "explanation": "15% of 80 is 10% + 5% = 8 + 4 = $12 off. 80 - 12 = $68."
+  },
+  {
+    "id": "mat-n180",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Percentages",
+    "question": "A book costs $25 and sales tax is 10%. What is the total cost?",
+    "options": [
+      "$25.10",
+      "$35.00",
+      "$2.50",
+      "$27.50"
+    ],
+    "correctIndex": 3,
+    "explanation": "10% of $25 is $2.50. Add it to the price: 25 + 2.50 = $27.50."
+  },
+  {
+    "id": "mat-n181",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Percentages",
+    "question": "A team played 20 games and won 12 of them. What percent of the games did it NOT win?",
+    "options": [
+      "40%",
+      "60%",
+      "8%",
+      "12%"
+    ],
+    "correctIndex": 0,
+    "explanation": "It did not win 20 - 12 = 8 games. 8/20 = 40/100 = 40%."
+  },
+  {
+    "id": "mat-n182",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Percentages",
+    "question": "What is 50% of 36 plus 25% of 36?",
+    "options": [
+      "18",
+      "9",
+      "27",
+      "36"
+    ],
+    "correctIndex": 2,
+    "explanation": "50% of 36 is 18 and 25% of 36 is 9. 18 + 9 = 27."
+  },
+  {
+    "id": "mat-n183",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Percentages",
+    "question": "Maria got 90% of the 40 questions on a quiz right. How many questions did she get wrong?",
+    "options": [
+      "9",
+      "36",
+      "10",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "She got wrong 10% of 40, which is 4 questions. (90% of 40 is 36 right, and 40 - 36 = 4.)"
+  },
+  {
+    "id": "mat-n184",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Percentages",
+    "question": "Dad leaves a 20% tip on a $45 meal. How much is the tip?",
+    "options": [
+      "$4.50",
+      "$11.25",
+      "$9.00",
+      "$20.00"
+    ],
+    "correctIndex": 2,
+    "explanation": "10% of 45 is 4.50, so 20% is double that: $9.00."
+  },
+  {
+    "id": "mat-n185",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "How many prime numbers are there under 100?",
+    "options": [
+      "25",
+      "24",
+      "26",
+      "20"
+    ],
+    "correctIndex": 0,
+    "explanation": "Counting the primes 2, 3, 5, 7, 11 and so on up to 97 gives 25 primes."
+  },
+  {
+    "id": "mat-n186",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "When using the Sieve of Eratosthenes, you cross out multiples of 2 and then multiples of 3. Which number do you use next to cross out its multiples?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 1,
+    "explanation": "4 and 6 are already crossed out as multiples of 2. The next number still standing is 5, which is prime."
+  },
+  {
+    "id": "mat-n187",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "Which number is the product of two different prime numbers?",
+    "options": [
+      "16",
+      "27",
+      "49",
+      "21"
+    ],
+    "correctIndex": 3,
+    "explanation": "21 = 3 × 7, two different primes. 16 = 2 × 2 × 2 × 2, 27 = 3 × 3 × 3, and 49 = 7 × 7 uses the same prime twice."
+  },
+  {
+    "id": "mat-n188",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "Which list shows all of the factor pairs of 18?",
+    "options": [
+      "1 and 18, 2 and 9",
+      "1 and 18, 2 and 9, 3 and 6",
+      "1 and 18, 3 and 6",
+      "2 and 9, 3 and 6"
+    ],
+    "correctIndex": 1,
+    "explanation": "The pairs that multiply to 18 are 1 × 18, 2 × 9 and 3 × 6. Each of the other lists leaves one out."
+  },
+  {
+    "id": "mat-n189",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "Which number has the prime factorization 2 × 2 × 3 × 5?",
+    "options": [
+      "30",
+      "90",
+      "60",
+      "120"
+    ],
+    "correctIndex": 2,
+    "explanation": "2 × 2 = 4, then 4 × 3 = 12, then 12 × 5 = 60."
+  },
+  {
+    "id": "mat-n190",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "What is the smallest composite number?",
+    "options": [
+      "1",
+      "2",
+      "6",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "1 is neither prime nor composite, and 2 and 3 are prime. The first number with a factor other than 1 and itself is 4."
+  },
+  {
+    "id": "mat-n191",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "Which two prime numbers multiply to give 77?",
+    "options": [
+      "7 and 11",
+      "5 and 13",
+      "3 and 23",
+      "2 and 37"
+    ],
+    "correctIndex": 0,
+    "explanation": "7 × 11 = 77. The other pairs give 65, 69 and 74."
+  },
+  {
+    "id": "mat-n192",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "Which of these numbers is NOT prime?",
+    "options": [
+      "83",
+      "89",
+      "91",
+      "97"
+    ],
+    "correctIndex": 2,
+    "explanation": "91 = 7 × 13, so it is composite. 83, 89 and 97 are prime."
+  },
+  {
+    "id": "mat-n193",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "What is the greatest prime factor of 130?",
+    "options": [
+      "10",
+      "13",
+      "26",
+      "65"
+    ],
+    "correctIndex": 1,
+    "explanation": "130 = 2 × 5 × 13. The prime factors are 2, 5 and 13, and the greatest is 13. (10, 26 and 65 are not prime.)"
+  },
+  {
+    "id": "mat-n194",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "If you write 40 as a product of primes, how many prime factors are there, counting repeats?",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "40 = 2 × 2 × 2 × 5. That is four prime factors counting the three 2s."
+  },
+  {
+    "id": "mat-n195",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "In a bag, the ratio of red marbles to green marbles is 3:2. What fraction of the marbles are red?",
+    "options": [
+      "2/5",
+      "3/5",
+      "3/2",
+      "2/3"
+    ],
+    "correctIndex": 1,
+    "explanation": "There are 3 + 2 = 5 parts in all. Red is 3 of those 5 parts, so 3/5."
+  },
+  {
+    "id": "mat-n196",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "What number completes the equivalent ratio 5:7 = 20:__?",
+    "options": [
+      "28",
+      "25",
+      "27",
+      "35"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 was multiplied by 4 to get 20, so multiply 7 by 4 as well: 28."
+  },
+  {
+    "id": "mat-n197",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "12 oranges cost $4.20. How much does one orange cost?",
+    "options": [
+      "$0.30",
+      "$0.40",
+      "$0.35",
+      "$0.42"
+    ],
+    "correctIndex": 2,
+    "explanation": "Divide the cost by the number of oranges: 4.20 ÷ 12 = $0.35."
+  },
+  {
+    "id": "mat-n198",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "A recipe for 6 muffins uses 2 eggs. How many eggs are needed for 18 muffins?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "18 muffins is 3 times as many as 6, so you need 3 × 2 = 6 eggs."
+  },
+  {
+    "id": "mat-n199",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "A fruit punch uses 3 parts juice to 5 parts soda. How many cups of juice are in 24 cups of punch?",
+    "options": [
+      "9",
+      "15",
+      "8",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "There are 3 + 5 = 8 parts in all, so each part is 24 ÷ 8 = 3 cups. Juice is 3 parts: 9 cups."
+  },
+  {
+    "id": "mat-n200",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "A class has 12 girls and 18 boys. What is the ratio of girls to all the students in simplest form?",
+    "options": [
+      "2:3",
+      "3:5",
+      "5:2",
+      "2:5"
+    ],
+    "correctIndex": 3,
+    "explanation": "There are 12 + 18 = 30 students in all. 12:30 simplifies to 2:5."
+  },
+  {
+    "id": "mat-n201",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "Dani walks 3 km in 45 minutes. At the same pace, how far does she walk in 2 hours?",
+    "options": [
+      "6 km",
+      "8 km",
+      "9 km",
+      "12 km"
+    ],
+    "correctIndex": 1,
+    "explanation": "45 minutes for 3 km means 15 minutes for 1 km. 2 hours is 120 minutes, and 120 ÷ 15 = 8 km."
+  },
+  {
+    "id": "mat-n202",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "Blue and yellow beads are in the ratio 4:3. There are 28 beads in all. How many are blue?",
+    "options": [
+      "12",
+      "21",
+      "16",
+      "18"
+    ],
+    "correctIndex": 2,
+    "explanation": "There are 4 + 3 = 7 parts, so each part is 28 ÷ 7 = 4 beads. Blue is 4 parts: 16 beads."
+  },
+  {
+    "id": "mat-n203",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "A photo is 4 inches wide and 6 inches tall. It is enlarged so that it is 10 inches wide. How tall is the enlarged photo?",
+    "options": [
+      "15 inches",
+      "12 inches",
+      "16 inches",
+      "18 inches"
+    ],
+    "correctIndex": 0,
+    "explanation": "The width went from 4 to 10, which is 2.5 times as big. The height becomes 6 × 2.5 = 15 inches."
+  },
+  {
+    "id": "mat-n204",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "The ratio of cats to dogs at a shelter is 2:5 and there are 35 animals in all. How many more dogs than cats are there?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "correctIndex": 1,
+    "explanation": "There are 7 parts, so each part is 35 ÷ 7 = 5. Cats are 10 and dogs are 25, a difference of 15."
+  },
+  {
+    "id": "mat-n205",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Ratios",
+    "question": "What is the ratio 40 cm to 1 m in simplest form?",
+    "options": [
+      "40:1",
+      "4:1",
+      "5:2",
+      "2:5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Use the same unit: 1 m = 100 cm. The ratio is 40:100, which simplifies to 2:5."
+  },
+  {
+    "id": "mat-n206",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "What is 6.482 rounded to the nearest tenth?",
+    "options": [
+      "6.4",
+      "6.5",
+      "6.48",
+      "6.6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Look at the hundredths digit, 8. It is 5 or more, so round the tenths digit up: 6.5."
+  },
+  {
+    "id": "mat-n207",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "A shirt costs $18.76. What is that rounded to the nearest dollar?",
+    "options": [
+      "$18",
+      "$18.80",
+      "$19",
+      "$20"
+    ],
+    "correctIndex": 2,
+    "explanation": "The cents are 76, which is 50 or more, so round up to $19."
+  },
+  {
+    "id": "mat-n208",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "What is 74.96 rounded to the nearest tenth?",
+    "options": [
+      "74.9",
+      "74.0",
+      "76.0",
+      "75.0"
+    ],
+    "correctIndex": 3,
+    "explanation": "The hundredths digit is 6, so round up. 74.9 rounds up to 75.0."
+  },
+  {
+    "id": "mat-n209",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "Estimate 8.9 + 6.2 + 4.8 by rounding each number to the nearest whole number.",
+    "options": [
+      "20",
+      "19",
+      "21",
+      "18"
+    ],
+    "correctIndex": 0,
+    "explanation": "8.9 rounds to 9, 6.2 rounds to 6 and 4.8 rounds to 5. 9 + 6 + 5 = 20."
+  },
+  {
+    "id": "mat-n210",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "A bill is $23.48. What is it rounded to the nearest ten cents?",
+    "options": [
+      "$23.40",
+      "$23.50",
+      "$23.00",
+      "$24.00"
+    ],
+    "correctIndex": 1,
+    "explanation": "Look at the cents digit after the tenths place: 23.48 has 8 hundredths, so round the tenths up from 4 to 5. That gives $23.50."
+  },
+  {
+    "id": "mat-n211",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "Which number rounds to 4.2 when rounded to the nearest tenth?",
+    "options": [
+      "4.14",
+      "4.26",
+      "4.18",
+      "4.31"
+    ],
+    "correctIndex": 2,
+    "explanation": "4.18 is between 4.15 and 4.25, so it rounds to 4.2. 4.14 rounds to 4.1, and 4.26 and 4.31 round to 4.3."
+  },
+  {
+    "id": "mat-n212",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "A board is 3.68 m long. What is its length rounded to the nearest tenth of a meter?",
+    "options": [
+      "3.6 m",
+      "3.8 m",
+      "4.0 m",
+      "3.7 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "The hundredths digit is 8, so round the 6 tenths up to 7. The answer is 3.7 m."
+  },
+  {
+    "id": "mat-n213",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "Estimate 19.7 ÷ 4.1 by rounding each number to the nearest whole number first.",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation": "19.7 rounds to 20 and 4.1 rounds to 4. 20 ÷ 4 = 5."
+  },
+  {
+    "id": "mat-n214",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "What is 0.0850 rounded to the nearest hundredth?",
+    "options": [
+      "0.08",
+      "0.09",
+      "0.1",
+      "0.085"
+    ],
+    "correctIndex": 1,
+    "explanation": "The thousandths digit is 5, so round the hundredths digit up from 8 to 9. The answer is 0.09."
+  },
+  {
+    "id": "mat-n215",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "A pencil costs 47 cents. What is that rounded to the nearest ten cents?",
+    "options": [
+      "$0.40",
+      "$0.45",
+      "$0.50",
+      "$0.47"
+    ],
+    "correctIndex": 2,
+    "explanation": "The ones digit of the cents is 7, so round 40 cents up to 50 cents, or $0.50."
+  },
+  {
+    "id": "mat-n216",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "What is 8.949 rounded to the nearest tenth?",
+    "options": [
+      "8.8",
+      "9.0",
+      "8.95",
+      "8.9"
+    ],
+    "correctIndex": 3,
+    "explanation": "The hundredths digit is 4, which is less than 5, so the tenths digit stays the same. The answer is 8.9."
+  },
+  {
+    "id": "mat-n217",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "Which of these is the greatest number that still rounds to 7 when rounded to the nearest whole number?",
+    "options": [
+      "7.49",
+      "7.4",
+      "7.5",
+      "7.51"
+    ],
+    "correctIndex": 0,
+    "explanation": "Numbers from 7.5 up round to 8. 7.49 is below 7.5, so it rounds down to 7, and it is the greatest of the choices that does."
+  },
+  {
+    "id": "mat-n218",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "An isosceles triangle has two sides that are 9 cm long and a third side that is 5 cm long. What is its perimeter?",
+    "options": [
+      "23 cm",
+      "14 cm",
+      "18 cm",
+      "28 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Add all three sides: 9 + 9 + 5 = 23 cm."
+  },
+  {
+    "id": "mat-n219",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "One angle of a triangle is 112°. What do the other two angles add up to?",
+    "options": [
+      "78°",
+      "68°",
+      "90°",
+      "112°"
+    ],
+    "correctIndex": 1,
+    "explanation": "All three angles add to 180°. 180 - 112 = 68°."
+  },
+  {
+    "id": "mat-n220",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "Two sides of a triangle are 4 cm and 9 cm. Which of these could be the third side?",
+    "options": [
+      "3 cm",
+      "5 cm",
+      "12 cm",
+      "13 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "The third side must be more than 9 - 4 = 5 and less than 9 + 4 = 13. Only 12 fits."
+  },
+  {
+    "id": "mat-n221",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "An isosceles triangle has a perimeter of 34 cm. Its base is 10 cm. How long is each of the two equal sides?",
+    "options": [
+      "10 cm",
+      "11 cm",
+      "14 cm",
+      "12 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "The two equal sides together are 34 - 10 = 24 cm. Each one is 24 ÷ 2 = 12 cm."
+  },
+  {
+    "id": "mat-n222",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "Which type of triangle always has at least two equal angles?",
+    "options": [
+      "Isosceles triangle",
+      "Scalene triangle",
+      "Right triangle",
+      "Acute triangle"
+    ],
+    "correctIndex": 0,
+    "explanation": "An isosceles triangle has two equal sides, and the angles opposite those sides are equal too. A scalene triangle has no equal angles."
+  },
+  {
+    "id": "mat-n223",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "The angles of a triangle are x, x and 2x. What is x?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "correctIndex": 1,
+    "explanation": "x + x + 2x = 4x = 180°, so x = 45°. The triangle has angles 45°, 45° and 90°."
+  },
+  {
+    "id": "mat-n224",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "How many obtuse angles can an obtuse triangle have?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "An obtuse triangle has exactly one angle over 90°. Two such angles would already add up to more than 180°."
+  },
+  {
+    "id": "mat-n225",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "Which set of side lengths forms a scalene triangle?",
+    "options": [
+      "5 cm, 6 cm, 7 cm",
+      "4 cm, 4 cm, 7 cm",
+      "6 cm, 6 cm, 6 cm",
+      "5 cm, 5 cm, 8 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "A scalene triangle has three different side lengths and 5 + 6 > 7, so the sides fit. The other sets have two or three equal sides."
+  },
+  {
+    "id": "mat-n226",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "An isosceles triangle has one angle of 80°. Which pair could be the other two angles?",
+    "options": [
+      "40° and 60°",
+      "50° and 50°",
+      "70° and 30°",
+      "45° and 55°"
+    ],
+    "correctIndex": 1,
+    "explanation": "The three angles add to 180°, so the others add to 100°. For the triangle to be isosceles with 80° as the odd angle, the other two must be equal: 50° and 50°."
+  },
+  {
+    "id": "mat-n227",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Triangles",
+    "question": "One side of a triangle is 12 cm. A second side is 5 cm shorter than the first. The third side is twice as long as the second. What is the perimeter?",
+    "options": [
+      "28 cm",
+      "29 cm",
+      "31 cm",
+      "33 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "The second side is 12 - 5 = 7 cm and the third side is 2 × 7 = 14 cm. The perimeter is 12 + 7 + 14 = 33 cm."
+  },
+  {
+    "id": "mat-n228",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A cube has edges of 10 cm. How many liters of water can it hold? (1 L = 1,000 cm³)",
+    "options": [
+      "0.1 L",
+      "1 L",
+      "10 L",
+      "100 L"
+    ],
+    "correctIndex": 1,
+    "explanation": "Volume = 10 × 10 × 10 = 1,000 cm³, and 1,000 cm³ is 1 L."
+  },
+  {
+    "id": "mat-n229",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A box is 0.5 m long, 0.4 m wide and 0.3 m tall. What is its volume?",
+    "options": [
+      "0.06 m³",
+      "0.6 m³",
+      "1.2 m³",
+      "0.006 m³"
+    ],
+    "correctIndex": 0,
+    "explanation": "0.5 × 0.4 = 0.2, and 0.2 × 0.3 = 0.06 m³."
+  },
+  {
+    "id": "mat-n230",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A tank holds 2,400 cm³ of water when full. Its base is 20 cm by 8 cm. How tall is the tank?",
+    "options": [
+      "10 cm",
+      "12 cm",
+      "18 cm",
+      "15 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "The base area is 20 × 8 = 160 cm². Height = 2,400 ÷ 160 = 15 cm."
+  },
+  {
+    "id": "mat-n231",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A bottom box measures 6 cm by 4 cm by 3 cm. A second box 6 cm by 4 cm by 2 cm is stacked on top. What is the total volume?",
+    "options": [
+      "60 cm³",
+      "110 cm³",
+      "120 cm³",
+      "144 cm³"
+    ],
+    "correctIndex": 2,
+    "explanation": "The bottom box is 6 × 4 × 3 = 72 cm³ and the top box is 6 × 4 × 2 = 48 cm³. Together that is 120 cm³."
+  },
+  {
+    "id": "mat-n232",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A fish tank is 40 cm long, 25 cm wide and 20 cm tall. How many milliliters of water can it hold? (1 cm³ = 1 mL)",
+    "options": [
+      "20,000 mL",
+      "2,000 mL",
+      "200,000 mL",
+      "85 mL"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume = 40 × 25 × 20 = 20,000 cm³, which is 20,000 mL."
+  },
+  {
+    "id": "mat-n233",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A staircase is built from unit cubes. The columns are 1, 2, 3 and 4 cubes high, each one cube wide and one cube deep. How many unit cubes are used?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Add the columns: 1 + 2 + 3 + 4 = 10 unit cubes."
+  },
+  {
+    "id": "mat-n234",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "1 yard is 3 feet. How many cubic feet are in 1 cubic yard?",
+    "options": [
+      "3",
+      "9",
+      "27",
+      "81"
+    ],
+    "correctIndex": 2,
+    "explanation": "A cubic yard is 3 ft by 3 ft by 3 ft, so 3 × 3 × 3 = 27 cubic feet."
+  },
+  {
+    "id": "mat-n235",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A pool is 10 m long and 5 m wide. It is filled with water to a depth of 1.5 m. What is the volume of the water?",
+    "options": [
+      "50 m³",
+      "15 m³",
+      "150 m³",
+      "75 m³"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume of water = 10 × 5 × 1.5 = 75 m³."
+  },
+  {
+    "id": "mat-n236",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A box has a volume of 96 cm³. Its length is cut in half and the width and height stay the same. What is the new volume?",
+    "options": [
+      "48 cm³",
+      "24 cm³",
+      "94 cm³",
+      "192 cm³"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume depends on length in a straight way, so halving the length halves the volume: 96 ÷ 2 = 48 cm³."
+  },
+  {
+    "id": "mat-n237",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "A 10 cm by 10 cm by 10 cm cube of wood has a square hole 2 cm by 2 cm drilled straight through it, from one face to the opposite face. What volume of wood is left?",
+    "options": [
+      "900 cm³",
+      "960 cm³",
+      "996 cm³",
+      "40 cm³"
+    ],
+    "correctIndex": 1,
+    "explanation": "The cube is 1,000 cm³. The hole is 2 × 2 × 10 = 40 cm³. 1,000 - 40 = 960 cm³."
+  },
+  {
+    "id": "mat-n238",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "Which box has the greatest volume?",
+    "options": [
+      "3 cm by 4 cm by 10 cm",
+      "2 cm by 8 cm by 7 cm",
+      "5 cm by 5 cm by 5 cm",
+      "6 cm by 6 cm by 3 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "The volumes are 120, 112, 125 and 108 cm³. The 5 by 5 by 5 cube is greatest."
+  },
+  {
+    "id": "mat-n239",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Volume",
+    "question": "Which unit is best for measuring the volume of a swimming pool?",
+    "options": [
+      "cubic centimeters",
+      "cubic millimeters",
+      "square meters",
+      "cubic meters"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume uses cubic units, and a pool is large, so cubic meters are the sensible choice. Square meters measure area, not volume."
+  },
+  {
+    "id": "mat-n240",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "A bus has 48 seats. 3/4 of the seats are taken. Then 6 more people get on and each takes a seat. How many empty seats are left?",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "9"
+    ],
+    "correctIndex": 0,
+    "explanation": "3/4 of 48 is 36 seats taken. After 6 more get on, 42 are taken. 48 - 42 = 6 empty seats."
+  },
+  {
+    "id": "mat-n241",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "Lena buys 3 notebooks at $2.40 each and a pen for $1.35. She pays with a $10 bill. How much change does she get?",
+    "options": [
+      "$2.55",
+      "$1.45",
+      "$1.55",
+      "$8.55"
+    ],
+    "correctIndex": 1,
+    "explanation": "Notebooks cost 3 × 2.40 = $7.20. With the pen the total is 7.20 + 1.35 = $8.55. Change is 10 - 8.55 = $1.45."
+  },
+  {
+    "id": "mat-n242",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "A train leaves at 9:40 am. The trip takes 3 hours 35 minutes. When does the train arrive?",
+    "options": [
+      "12:15 pm",
+      "1:05 pm",
+      "1:15 pm",
+      "1:25 pm"
+    ],
+    "correctIndex": 2,
+    "explanation": "9:40 am plus 3 hours is 12:40 pm. Adding 35 more minutes gives 12:75, which is 1:15 pm."
+  },
+  {
+    "id": "mat-n243",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "A ribbon 5 m long is cut into pieces that are each 40 cm long. How many full pieces can be cut?",
+    "options": [
+      "13",
+      "15",
+      "125",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "5 m = 500 cm. 500 ÷ 40 = 12.5, so there are 12 full pieces."
+  },
+  {
+    "id": "mat-n244",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "Tom has $60. He spends 1/3 of it on a book and then spends half of what is left on lunch. How much money does he have now?",
+    "options": [
+      "$20",
+      "$10",
+      "$30",
+      "$25"
+    ],
+    "correctIndex": 0,
+    "explanation": "The book costs 60 ÷ 3 = $20, leaving $40. Lunch costs half of that, $20, so he has $20 left."
+  },
+  {
+    "id": "mat-n245",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "A car uses 6 liters of gas to travel 90 km. At the same rate, how many liters does it need to travel 240 km?",
+    "options": [
+      "14 L",
+      "16 L",
+      "15 L",
+      "18 L"
+    ],
+    "correctIndex": 1,
+    "explanation": "90 ÷ 6 = 15 km per liter. 240 ÷ 15 = 16 liters."
+  },
+  {
+    "id": "mat-n246",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "Movie tickets cost $6.50 for an adult and $4.25 for a child. How much do 2 adults and 3 children pay in all?",
+    "options": [
+      "$24.75",
+      "$27.75",
+      "$25.75",
+      "$10.75"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adults: 2 × 6.50 = $13.00. Children: 3 × 4.25 = $12.75. Total: 13.00 + 12.75 = $25.75."
+  },
+  {
+    "id": "mat-n247",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "A farmer packs 12 eggs in each carton. She sold 15 cartons in the morning and 9 in the afternoon, and 7 cartons are left. How many eggs did she start with?",
+    "options": [
+      "360",
+      "384",
+      "31",
+      "372"
+    ],
+    "correctIndex": 3,
+    "explanation": "She had 15 + 9 + 7 = 31 cartons. 31 × 12 = 372 eggs."
+  },
+  {
+    "id": "mat-n248",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "A book has 250 pages and Ravi has already read 70 of them. He reads 18 pages each day. How many more days does he need to finish the book?",
+    "options": [
+      "10",
+      "11",
+      "14",
+      "8"
+    ],
+    "correctIndex": 0,
+    "explanation": "He has 250 - 70 = 180 pages left. 180 ÷ 18 = 10 days."
+  },
+  {
+    "id": "mat-n249",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "Mia runs 2.5 km on each of 4 days and 3.2 km on each of 2 days. How many kilometers does she run in all?",
+    "options": [
+      "15.4 km",
+      "16.4 km",
+      "13.4 km",
+      "18.4 km"
+    ],
+    "correctIndex": 1,
+    "explanation": "4 × 2.5 = 10 km and 2 × 3.2 = 6.4 km. 10 + 6.4 = 16.4 km."
+  },
+  {
+    "id": "mat-n250",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Word Problems",
+    "question": "The sum of three consecutive whole numbers is 51. What is the smallest of the three numbers?",
+    "options": [
+      "15",
+      "17",
+      "16",
+      "18"
+    ],
+    "correctIndex": 2,
+    "explanation": "The middle number is 51 ÷ 3 = 17, so the numbers are 16, 17 and 18. The smallest is 16."
+  },
+  {
+    "id": "mat-n251",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Algebra",
+    "question": "Simplify: 7a + 3b - 2a + b",
+    "options": [
+      "5a + 4b",
+      "9a + 4b",
+      "5a + 3b",
+      "5a + 2b"
+    ],
+    "correctIndex": 0,
+    "explanation": "Combine like terms: 7a - 2a = 5a and 3b + b = 4b, so the result is 5a + 4b."
+  },
+  {
+    "id": "mat-n252",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Algebra",
+    "question": "Which expression means \"three less than four times a number n\"?",
+    "options": [
+      "3 - 4n",
+      "4n - 3",
+      "3n - 4",
+      "4(n - 3)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Four times n is 4n, and three less than that is 4n - 3."
+  },
+  {
+    "id": "mat-n253",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Algebra",
+    "question": "What is the value of 3(x + 2) - x when x = 5?",
+    "options": [
+      "12",
+      "26",
+      "16",
+      "21"
+    ],
+    "correctIndex": 2,
+    "explanation": "Substitute x = 5: 3(7) - 5 = 21 - 5 = 16."
+  },
+  {
+    "id": "mat-n254",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Algebra",
+    "question": "Simplify: 2(3x + 4) - 3(x - 1)",
+    "options": [
+      "3x + 5",
+      "9x + 5",
+      "3x + 7",
+      "3x + 11"
+    ],
+    "correctIndex": 3,
+    "explanation": "Distribute: 6x + 8 - 3x + 3. Combine like terms to get 3x + 11."
+  },
+  {
+    "id": "mat-n255",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Algebra",
+    "question": "Maya is 4 years older than twice her brother's age b. Which expression gives Maya's age?",
+    "options": [
+      "2b + 4",
+      "4b + 2",
+      "2(b + 4)",
+      "b + 6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Twice her brother's age is 2b, and 4 years older means adding 4, so 2b + 4."
+  },
+  {
+    "id": "mat-n256",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Algebra",
+    "question": "Which expression is equivalent to -2(x - 6)?",
+    "options": [
+      "-2x - 12",
+      "-2x + 12",
+      "2x - 12",
+      "-2x - 6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Distribute -2 to both terms: (-2)(x) = -2x and (-2)(-6) = +12, giving -2x + 12."
+  },
+  {
+    "id": "mat-n257",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Algebra",
+    "question": "What is the value of a² - 3a + 1 when a = 4?",
+    "options": [
+      "3",
+      "9",
+      "5",
+      "29"
+    ],
+    "correctIndex": 2,
+    "explanation": "Substitute a = 4: 16 - 12 + 1 = 5."
+  },
+  {
+    "id": "mat-n258",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Algebra",
+    "question": "The sides of a triangle are x, x + 3 and 2x - 1. Which expression gives the perimeter?",
+    "options": [
+      "4x + 4",
+      "3x + 2",
+      "4x - 2",
+      "4x + 2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Add the sides: x + (x + 3) + (2x - 1) = 4x + 2."
+  },
+  {
+    "id": "mat-n259",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "A drama club has 9 members and must send 3 of them to a festival. How many different groups of 3 are possible?",
+    "options": [
+      "504",
+      "84",
+      "27",
+      "126"
+    ],
+    "correctIndex": 1,
+    "explanation": "Order does not matter, so use C(9,3) = (9 x 8 x 7) / (3 x 2 x 1) = 504 / 6 = 84."
+  },
+  {
+    "id": "mat-n260",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "At a meeting, 8 people each shake hands once with every other person. How many handshakes happen?",
+    "options": [
+      "56",
+      "64",
+      "28",
+      "36"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each handshake is a pair of people, so C(8,2) = (8 x 7) / 2 = 28."
+  },
+  {
+    "id": "mat-n261",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "A student has 4 shirts, 3 pairs of pants and 2 hats. How many different outfits can be made with one of each item?",
+    "options": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "correctIndex": 3,
+    "explanation": "By the counting principle, multiply the choices: 4 x 3 x 2 = 24."
+  },
+  {
+    "id": "mat-n262",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "A team of 3 is chosen from 5 students, and Dana is one of the 5. How many possible teams include Dana?",
+    "options": [
+      "6",
+      "10",
+      "4",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dana is already on the team, so choose the other 2 from the remaining 4 students: C(4,2) = 6."
+  },
+  {
+    "id": "mat-n263",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "A lunch special lets you pick 1 main dish from 3 mains and 2 side dishes from 7 sides. How many different lunches are possible?",
+    "options": [
+      "63",
+      "42",
+      "126",
+      "21"
+    ],
+    "correctIndex": 0,
+    "explanation": "Choose the sides in C(7,2) = 21 ways and the main in 3 ways, so 21 x 3 = 63."
+  },
+  {
+    "id": "mat-n264",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "A quiz has 6 questions and you must answer exactly 4 of them. In how many ways can you choose which 4 to answer?",
+    "options": [
+      "24",
+      "15",
+      "30",
+      "20"
+    ],
+    "correctIndex": 1,
+    "explanation": "C(6,4) = C(6,2) = (6 x 5) / 2 = 15."
+  },
+  {
+    "id": "mat-n265",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "In a league of 7 teams, every team plays every other team exactly once. How many games are played in total?",
+    "options": [
+      "14",
+      "42",
+      "21",
+      "28"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each game is a pair of teams, so C(7,2) = (7 x 6) / 2 = 21."
+  },
+  {
+    "id": "mat-n266",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "A coin is flipped 4 times. How many different sequences of heads and tails contain exactly 2 heads?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Choose which 2 of the 4 flips are heads: C(4,2) = 6."
+  },
+  {
+    "id": "mat-n267",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "Six points are marked on a circle. How many different triangles can be formed using three of the points as corners?",
+    "options": [
+      "20",
+      "120",
+      "18",
+      "15"
+    ],
+    "correctIndex": 0,
+    "explanation": "Any 3 of the 6 points make a triangle, so C(6,3) = (6 x 5 x 4) / 6 = 20."
+  },
+  {
+    "id": "mat-n268",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "A bag holds 4 red marbles and 3 blue marbles. How many ways are there to pick 3 marbles with exactly 1 red marble?",
+    "options": [
+      "18",
+      "12",
+      "28",
+      "7"
+    ],
+    "correctIndex": 1,
+    "explanation": "Choose 1 red in 4 ways and 2 blue in C(3,2) = 3 ways, so 4 x 3 = 12."
+  },
+  {
+    "id": "mat-n269",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "From 6 students, how many more ways are there to pick a president, a vice president and a treasurer (different jobs) than to pick a 3-person committee (no jobs)?",
+    "options": [
+      "120",
+      "20",
+      "100",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jobs matter in the first case: 6 x 5 x 4 = 120. The committee is C(6,3) = 20. The difference is 120 - 20 = 100."
+  },
+  {
+    "id": "mat-n270",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Combinations",
+    "question": "In how many different ways can 4 people be split into two pairs? (The order of the pairs does not matter.)",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fix one person. They can be paired with any of the other 3 people, and the remaining two form the other pair, so there are 3 ways."
+  },
+  {
+    "id": "mat-n271",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "What is the value of 2³ × 3²?",
+    "options": [
+      "36",
+      "72",
+      "108",
+      "144"
+    ],
+    "correctIndex": 1,
+    "explanation": "2³ = 8 and 3² = 9, so 8 x 9 = 72."
+  },
+  {
+    "id": "mat-n272",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "Simplify: (x⁴ · x⁵) / x³",
+    "options": [
+      "x⁹",
+      "x¹²",
+      "x⁶",
+      "x³"
+    ],
+    "correctIndex": 2,
+    "explanation": "Add exponents in the product: x⁹. Then subtract in the quotient: x⁹ / x³ = x⁶."
+  },
+  {
+    "id": "mat-n273",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "What is the value of (-1)²⁵ + (-1)⁴⁰?",
+    "options": [
+      "-2",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctIndex": 3,
+    "explanation": "An odd power of -1 is -1 and an even power is 1, so -1 + 1 = 0."
+  },
+  {
+    "id": "mat-n274",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "Which of these numbers is the greatest?",
+    "options": [
+      "3⁴",
+      "4³",
+      "2⁶",
+      "5²"
+    ],
+    "correctIndex": 0,
+    "explanation": "3⁴ = 81, 4³ = 64, 2⁶ = 64 and 5² = 25, so 3⁴ is the greatest."
+  },
+  {
+    "id": "mat-n275",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "What is 2⁻³ × 2⁵?",
+    "options": [
+      "1/4",
+      "16",
+      "4",
+      "64"
+    ],
+    "correctIndex": 2,
+    "explanation": "When multiplying powers of the same base, add the exponents: 2^(-3 + 5) = 2² = 4."
+  },
+  {
+    "id": "mat-n276",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "What is the value of (2/3)⁻²?",
+    "options": [
+      "4/9",
+      "-4/9",
+      "-9/4",
+      "9/4"
+    ],
+    "correctIndex": 3,
+    "explanation": "A negative exponent flips the fraction: (2/3)⁻² = (3/2)² = 9/4."
+  },
+  {
+    "id": "mat-n277",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "What is the value of 5² - 3³?",
+    "options": [
+      "-2",
+      "2",
+      "16",
+      "-4"
+    ],
+    "correctIndex": 0,
+    "explanation": "5² = 25 and 3³ = 27, so 25 - 27 = -2."
+  },
+  {
+    "id": "mat-n278",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "Which of these numbers is both a perfect square and a perfect cube?",
+    "options": [
+      "16",
+      "27",
+      "64",
+      "81"
+    ],
+    "correctIndex": 2,
+    "explanation": "64 = 8² and 64 = 4³. The others are only one of the two: 16 = 4², 27 = 3³ and 81 = 9²."
+  },
+  {
+    "id": "mat-n279",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "What value of x makes 5ˣ = 1/25 true?",
+    "options": [
+      "2",
+      "-2",
+      "-5",
+      "25"
+    ],
+    "correctIndex": 1,
+    "explanation": "1/25 = 1/5² = 5⁻², so x = -2."
+  },
+  {
+    "id": "mat-n280",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "Simplify: (4x³)(5x⁴)",
+    "options": [
+      "20x⁷",
+      "9x⁷",
+      "20x¹²",
+      "9x¹²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multiply the coefficients (4 x 5 = 20) and add the exponents (3 + 4 = 7), giving 20x⁷."
+  },
+  {
+    "id": "mat-n281",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Exponents",
+    "question": "8 × 8 × 8 × 8 × 8 is written as a power of 2. Which is correct?",
+    "options": [
+      "2⁸",
+      "2¹⁵",
+      "2⁴⁰",
+      "2¹⁰"
+    ],
+    "correctIndex": 1,
+    "explanation": "8 = 2³, so 8⁵ = (2³)⁵ = 2¹⁵."
+  },
+  {
+    "id": "mat-n282",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A circle has a circumference of 37.68 cm. Using π = 3.14, what is its radius?",
+    "options": [
+      "3 cm",
+      "6 cm",
+      "12 cm",
+      "18.84 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "C = 2πr, so r = 37.68 / (2 x 3.14) = 37.68 / 6.28 = 6 cm."
+  },
+  {
+    "id": "mat-n283",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A semicircle has a diameter of 10 cm. What is its perimeter, including the straight edge?",
+    "options": [
+      "10π",
+      "5π",
+      "10π + 10",
+      "5π + 10"
+    ],
+    "correctIndex": 3,
+    "explanation": "The curved edge is half of the full circumference 10π, which is 5π. Add the 10 cm diameter to get 5π + 10."
+  },
+  {
+    "id": "mat-n284",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A rectangle is 8 units long and 6 units wide. A semicircle is attached to one 6-unit side, using that side as its diameter. What is the total area?",
+    "options": [
+      "48 + 3π",
+      "48 + 4.5π",
+      "48 + 9π",
+      "48 + 18π"
+    ],
+    "correctIndex": 1,
+    "explanation": "The rectangle has area 48. The semicircle has radius 3, so its area is (1/2)π(3²) = 4.5π."
+  },
+  {
+    "id": "mat-n285",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A circle has radius 12. What is the length of a 45° arc, in terms of π?",
+    "options": [
+      "6π",
+      "12π",
+      "3π",
+      "1.5π"
+    ],
+    "correctIndex": 2,
+    "explanation": "The full circumference is 2π x 12 = 24π. A 45° arc is 45/360 = 1/8 of it, which is 3π."
+  },
+  {
+    "id": "mat-n286",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A tangent line touches a circle at point T. How does the tangent line meet the radius drawn to T?",
+    "options": [
+      "It is parallel to the radius",
+      "It is perpendicular to the radius",
+      "It meets the radius at 45 degrees",
+      "It meets the radius at 60 degrees"
+    ],
+    "correctIndex": 1,
+    "explanation": "A tangent line is always perpendicular to the radius at the point of tangency."
+  },
+  {
+    "id": "mat-n287",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A circle has center O and radius 5. A point P outside the circle is 13 units from O, and a tangent from P touches the circle at T. How long is PT?",
+    "options": [
+      "12",
+      "8",
+      "14",
+      "18"
+    ],
+    "correctIndex": 0,
+    "explanation": "Triangle OTP has a right angle at T, so PT² = 13² - 5² = 169 - 25 = 144, and PT = 12."
+  },
+  {
+    "id": "mat-n288",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "The radius of a circle is tripled. By what factor does the circumference change?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "Circumference is 2πr, which is directly proportional to r. Tripling r triples the circumference."
+  },
+  {
+    "id": "mat-n289",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A pizza has a diameter of 12 inches. Using π = 3.14, what is its area?",
+    "options": [
+      "37.68 in²",
+      "452.16 in²",
+      "113.04 in²",
+      "226.08 in²"
+    ],
+    "correctIndex": 2,
+    "explanation": "The radius is 6, so A = 3.14 x 6² = 3.14 x 36 = 113.04 square inches."
+  },
+  {
+    "id": "mat-n290",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A square metal plate has sides of 10 cm. A circular hole with a radius of 3 cm is cut out of it. What is the area left, in terms of π?",
+    "options": [
+      "100 - 9π",
+      "100 - 6π",
+      "100 - 3π",
+      "100 - 36π"
+    ],
+    "correctIndex": 0,
+    "explanation": "The square has area 100 and the hole has area π x 3² = 9π, so the area left is 100 - 9π."
+  },
+  {
+    "id": "mat-n291",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A circle has an area of 50.24 cm². Using π = 3.14, what is its radius?",
+    "options": [
+      "8 cm",
+      "16 cm",
+      "25.12 cm",
+      "4 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "r² = 50.24 / 3.14 = 16, so r = 4 cm."
+  },
+  {
+    "id": "mat-n292",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A semicircular window has a diameter of 8 feet. Using π = 3.14, what is its area?",
+    "options": [
+      "12.56 sq ft",
+      "50.24 sq ft",
+      "25.12 sq ft",
+      "100.48 sq ft"
+    ],
+    "correctIndex": 2,
+    "explanation": "The radius is 4. A full circle has area 3.14 x 16 = 50.24, so the semicircle is half of that: 25.12 sq ft."
+  },
+  {
+    "id": "mat-n293",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Circles",
+    "question": "A circle is centered at the origin (0, 0) and passes through the point (3, 4). What is its radius?",
+    "options": [
+      "7",
+      "25",
+      "√7",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "The radius is the distance from (0, 0) to (3, 4): √(3² + 4²) = √25 = 5."
+  },
+  {
+    "id": "mat-n294",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A rectangular box is 8 cm long, 5 cm wide and 3 cm tall. What is its total surface area?",
+    "options": [
+      "120",
+      "79",
+      "316",
+      "158"
+    ],
+    "correctIndex": 3,
+    "explanation": "SA = 2(8x5 + 8x3 + 5x3) = 2(40 + 24 + 15) = 2 x 79 = 158 cm²."
+  },
+  {
+    "id": "mat-n295",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A triangular prism has right-triangle bases with legs 3 and 4 and hypotenuse 5. The prism is 10 long. What is its total surface area?",
+    "options": [
+      "132",
+      "72",
+      "120",
+      "144"
+    ],
+    "correctIndex": 0,
+    "explanation": "The two triangles total 2 x 6 = 12. The three rectangles have a combined area of (3 + 4 + 5) x 10 = 120. The total is 132."
+  },
+  {
+    "id": "mat-n296",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A net of a triangular prism is cut from paper. How many shapes does the net contain (triangles and rectangles together)?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": "A triangular prism has 2 triangular faces and 3 rectangular faces, so its net has 5 shapes."
+  },
+  {
+    "id": "mat-n297",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A cylinder has radius 2 and height 9. What is its total surface area, in terms of π?",
+    "options": [
+      "22π",
+      "36π",
+      "88π",
+      "44π"
+    ],
+    "correctIndex": 3,
+    "explanation": "SA = 2πr(r + h) = 2π x 2 x (2 + 9) = 4π x 11 = 44π."
+  },
+  {
+    "id": "mat-n298",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "Two cubes with edges of 2 cm are glued face to face to make one solid. What is the surface area of the new solid?",
+    "options": [
+      "48 cm²",
+      "40 cm²",
+      "32 cm²",
+      "24 cm²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two separate cubes have 2 x 24 = 48 cm². Gluing hides two faces of 4 cm² each, so subtract 8 to get 40 cm²."
+  },
+  {
+    "id": "mat-n299",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A room is 4 m long, 3 m wide and 2.5 m high. A litre of paint covers 5 m². How many litres are needed to paint the four walls once?",
+    "options": [
+      "7",
+      "5",
+      "14",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "The walls have area 2(4 + 3) x 2.5 = 35 m². Then 35 / 5 = 7 litres."
+  },
+  {
+    "id": "mat-n300",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A box with no lid is 6 cm long, 4 cm wide and 3 cm tall. What is the total outside area of its sides and bottom?",
+    "options": [
+      "108 cm²",
+      "96 cm²",
+      "84 cm²",
+      "72 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "A closed box has 2(24 + 18 + 12) = 108 cm². Remove the top (6 x 4 = 24) to get 84 cm²."
+  },
+  {
+    "id": "mat-n301",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A can has radius 5 cm and height 8 cm. A paper label covers only the curved side. Using π = 3.14, what is the area of the label?",
+    "options": [
+      "125.6 cm²",
+      "502.4 cm²",
+      "251.2 cm²",
+      "408.2 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "The curved side is 2πrh = 2 x 3.14 x 5 x 8 = 251.2 cm²."
+  },
+  {
+    "id": "mat-n302",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A rectangular prism has a square base of side 5 and a height of 10. What is its total surface area?",
+    "options": [
+      "200",
+      "350",
+      "250",
+      "300"
+    ],
+    "correctIndex": 2,
+    "explanation": "The two square ends give 2 x 25 = 50. The four sides give 4 x (5 x 10) = 200. The total is 250."
+  },
+  {
+    "id": "mat-n303",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Geometry – Surface Area",
+    "question": "A solid 3 x 3 x 3 cube has a 1 x 1 x 1 cube removed from one corner. What is the surface area of the new solid?",
+    "options": [
+      "51",
+      "57",
+      "45",
+      "54"
+    ],
+    "correctIndex": 3,
+    "explanation": "The original surface area is 6 x 9 = 54. Removing the corner takes away 3 unit faces but exposes 3 new unit faces, so the area stays 54."
+  },
+  {
+    "id": "mat-n304",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "Solve for x: 5x + 3 = 2x + 18",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "15"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subtract 2x from both sides: 3x + 3 = 18. Subtract 3: 3x = 15. So x = 5."
+  },
+  {
+    "id": "mat-n305",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "Solve for x: (2x)/3 - 1 = 5",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "Add 1: (2x)/3 = 6. Multiply by 3: 2x = 18. So x = 9."
+  },
+  {
+    "id": "mat-n306",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "Solve for x: 0.5x + 1.2 = 4.7",
+    "options": [
+      "3.5",
+      "5.9",
+      "14",
+      "7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Subtract 1.2: 0.5x = 3.5. Divide by 0.5: x = 7."
+  },
+  {
+    "id": "mat-n307",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "You are graphing y = (2/3)x + 1. You start at the y-intercept (0, 1) and use the slope. Which point do you reach by moving 3 right and 2 up?",
+    "options": [
+      "(3, 3)",
+      "(2, 3)",
+      "(3, 2)",
+      "(5, 3)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slope 2/3 means up 2 for every 3 right. From (0, 1), that gives (3, 3)."
+  },
+  {
+    "id": "mat-n308",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "A plumber charges $40 plus $25 per hour. A job cost $140 in total. How many hours did it take?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Solve 40 + 25h = 140. Then 25h = 100 and h = 4."
+  },
+  {
+    "id": "mat-n309",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "A line passes through (2, 5) and (6, 13). What is its equation?",
+    "options": [
+      "y = 2x + 5",
+      "y = 4x - 3",
+      "y = 2x + 1",
+      "y = 8x - 11"
+    ],
+    "correctIndex": 2,
+    "explanation": "The slope is (13 - 5)/(6 - 2) = 2. Using (2, 5): 5 = 2(2) + b, so b = 1 and y = 2x + 1."
+  },
+  {
+    "id": "mat-n310",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "Solve for x: 3(2x - 5) = 4x + 1",
+    "options": [
+      "3",
+      "7",
+      "8",
+      "16"
+    ],
+    "correctIndex": 2,
+    "explanation": "Distribute: 6x - 15 = 4x + 1. Subtract 4x and add 15: 2x = 16, so x = 8."
+  },
+  {
+    "id": "mat-n311",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "Solve for x: x/4 + 2 = x/2 - 1",
+    "options": [
+      "12",
+      "4",
+      "8",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subtract x/4 and add 1 to both sides: 3 = x/4. So x = 12."
+  },
+  {
+    "id": "mat-n312",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Linear Equations",
+    "question": "A candle is 20 cm tall and burns down 2 cm every hour. After how many hours is it 8 cm tall?",
+    "options": [
+      "4",
+      "10",
+      "12",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Height is 20 - 2h. Set 20 - 2h = 8, so 2h = 12 and h = 6."
+  },
+  {
+    "id": "mat-n313",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "How many different arrangements are there of the letters in the word LEVEL?",
+    "options": [
+      "30",
+      "60",
+      "10",
+      "120"
+    ],
+    "correctIndex": 0,
+    "explanation": "There are 5 letters with L repeated twice and E repeated twice: 5! / (2! x 2!) = 120 / 4 = 30."
+  },
+  {
+    "id": "mat-n314",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "How many different arrangements are there of the letters in the word BANANA?",
+    "options": [
+      "120",
+      "60",
+      "30",
+      "720"
+    ],
+    "correctIndex": 1,
+    "explanation": "There are 6 letters with A three times and N twice: 6! / (3! x 2!) = 720 / 12 = 60."
+  },
+  {
+    "id": "mat-n315",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "Six people sit in a row of 6 chairs. Two of them, Ben and Cara, insist on sitting next to each other. How many seating arrangements are possible?",
+    "options": [
+      "720",
+      "480",
+      "240",
+      "120"
+    ],
+    "correctIndex": 2,
+    "explanation": "Treat Ben and Cara as one block. Then 5 units can be arranged in 5! = 120 ways, and the pair can swap inside the block in 2 ways: 240."
+  },
+  {
+    "id": "mat-n316",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "Five runners are in a race and there are no ties. Ana must finish first. In how many ways can the other four runners finish in the remaining places?",
+    "options": [
+      "5",
+      "20",
+      "120",
+      "24"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ana's place is fixed, so the other 4 runners fill 4 places in 4! = 24 ways."
+  },
+  {
+    "id": "mat-n317",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "A 3-digit PIN can use digits 0 to 9, repeats allowed, but the first digit cannot be 0. How many PINs are possible?",
+    "options": [
+      "900",
+      "1000",
+      "720",
+      "810"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first digit has 9 choices and each of the other two has 10: 9 x 10 x 10 = 900."
+  },
+  {
+    "id": "mat-n318",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "What is the value of 7! / 5!?",
+    "options": [
+      "2",
+      "42",
+      "21",
+      "14"
+    ],
+    "correctIndex": 1,
+    "explanation": "7! / 5! = (7 x 6 x 5!) / 5! = 7 x 6 = 42."
+  },
+  {
+    "id": "mat-n319",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "How many 3-digit even numbers can be made from the digits 1, 2, 3, 4, 5 if no digit is used more than once?",
+    "options": [
+      "30",
+      "60",
+      "12",
+      "24"
+    ],
+    "correctIndex": 3,
+    "explanation": "The last digit must be 2 or 4 (2 choices). The first two digits then use the remaining 4 digits in order: 4 x 3 = 12. Total 2 x 12 = 24."
+  },
+  {
+    "id": "mat-n320",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "If P(n, 2) = 30, what is n?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "P(n, 2) = n(n - 1) = 30. Since 6 x 5 = 30, n = 6."
+  },
+  {
+    "id": "mat-n321",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "A relay team has 4 runners chosen from 6 students, and the running order matters. How many different teams with orders are possible?",
+    "options": [
+      "15",
+      "24",
+      "360",
+      "1296"
+    ],
+    "correctIndex": 2,
+    "explanation": "P(6, 4) = 6 x 5 x 4 x 3 = 360."
+  },
+  {
+    "id": "mat-n322",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "In how many different ways can 3 identical red flags and 2 identical blue flags be placed in a row?",
+    "options": [
+      "20",
+      "10",
+      "60",
+      "120"
+    ],
+    "correctIndex": 1,
+    "explanation": "5! / (3! x 2!) = 120 / 12 = 10."
+  },
+  {
+    "id": "mat-n323",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Permutations",
+    "question": "Five friends line up for a photo. The youngest must stand first and the oldest must stand last. In how many ways can the line be arranged?",
+    "options": [
+      "6",
+      "24",
+      "120",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two positions are fixed, so the other 3 friends fill the middle in 3! = 6 ways."
+  },
+  {
+    "id": "mat-n324",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Probability",
+    "question": "A coin is flipped and a standard six-sided die is rolled. How many outcomes are in the sample space?",
+    "options": [
+      "12",
+      "8",
+      "6",
+      "36"
+    ],
+    "correctIndex": 0,
+    "explanation": "The coin has 2 outcomes and the die has 6, so there are 2 x 6 = 12 outcomes."
+  },
+  {
+    "id": "mat-n325",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Probability",
+    "question": "A bag has 5 red and 3 blue marbles. Two marbles are drawn without replacement. What is the probability that one is red and one is blue?",
+    "options": [
+      "15/64",
+      "15/28",
+      "15/56",
+      "5/8"
+    ],
+    "correctIndex": 1,
+    "explanation": "Red then blue is (5/8)(3/7) = 15/56. Blue then red is the same, 15/56. Adding gives 30/56 = 15/28."
+  },
+  {
+    "id": "mat-n326",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Probability",
+    "question": "A fair spinner has 4 equal sections that pay $1, $2, $3 and $6. What is the expected payout of one spin?",
+    "options": [
+      "$2",
+      "$12",
+      "$3",
+      "$3.50"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each section has probability 1/4, so the expected value is (1 + 2 + 3 + 6) / 4 = 12 / 4 = $3."
+  },
+  {
+    "id": "mat-n327",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Probability",
+    "question": "Two cards are drawn without replacement from cards numbered 1 to 10. What is the probability that both are even?",
+    "options": [
+      "1/4",
+      "4/9",
+      "1/5",
+      "2/9"
+    ],
+    "correctIndex": 3,
+    "explanation": "There are 5 even cards. P = (5/10)(4/9) = 20/90 = 2/9."
+  },
+  {
+    "id": "mat-n328",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Probability",
+    "question": "A fair coin is flipped 3 times. What is the probability of getting at least one head?",
+    "options": [
+      "7/8",
+      "1/8",
+      "3/8",
+      "1/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use the complement. P(no heads) = (1/2)³ = 1/8, so P(at least one head) = 1 - 1/8 = 7/8."
+  },
+  {
+    "id": "mat-n329",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Probability",
+    "question": "The chance of rain today is 0.3 and the chance of rain tomorrow is 0.5. The two days are independent. What is the probability that it does not rain on either day?",
+    "options": [
+      "0.15",
+      "0.35",
+      "0.8",
+      "0.2"
+    ],
+    "correctIndex": 1,
+    "explanation": "P(no rain today) = 0.7 and P(no rain tomorrow) = 0.5. Multiply: 0.7 x 0.5 = 0.35."
+  },
+  {
+    "id": "mat-n330",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Probability",
+    "question": "Two standard dice are rolled. What is the probability that the sum is 10 or more?",
+    "options": [
+      "1/12",
+      "5/36",
+      "1/6",
+      "1/4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sum 10 has 3 ways, sum 11 has 2 ways and sum 12 has 1 way: 6 outcomes out of 36, which is 1/6."
+  },
+  {
+    "id": "mat-n331",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A 20-foot ladder leans against a wall. Its base is 12 feet from the wall. How high up the wall does the ladder reach?",
+    "options": [
+      "16 ft",
+      "8 ft",
+      "18 ft",
+      "24 ft"
+    ],
+    "correctIndex": 0,
+    "explanation": "Height² = 20² - 12² = 400 - 144 = 256, so the height is 16 ft."
+  },
+  {
+    "id": "mat-n332",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "What is the distance between the points (-2, 3) and (4, -5)?",
+    "options": [
+      "14",
+      "10",
+      "2",
+      "√28"
+    ],
+    "correctIndex": 1,
+    "explanation": "The horizontal change is 6 and the vertical change is 8. Distance = √(36 + 64) = √100 = 10."
+  },
+  {
+    "id": "mat-n333",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A right triangle has legs of length 4 and 6. What is the length of the hypotenuse?",
+    "options": [
+      "10",
+      "√20",
+      "√52",
+      "26"
+    ],
+    "correctIndex": 2,
+    "explanation": "c² = 4² + 6² = 16 + 36 = 52, so c = √52 (about 7.2)."
+  },
+  {
+    "id": "mat-n334",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A rectangular box is 3 units by 4 units by 12 units. What is the length of the longest straight rod that fits inside it, corner to opposite corner?",
+    "options": [
+      "19",
+      "12",
+      "√19",
+      "13"
+    ],
+    "correctIndex": 3,
+    "explanation": "The space diagonal is √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13."
+  },
+  {
+    "id": "mat-n335",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A hiker walks 6 km north and then 6 km east. About how far is she from her starting point, to the nearest tenth of a kilometer?",
+    "options": [
+      "8.5 km",
+      "12 km",
+      "6 km",
+      "72 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Distance = √(6² + 6²) = √72, which is about 8.5 km."
+  },
+  {
+    "id": "mat-n336",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "(5, 12, 13) is a Pythagorean triple. Which of these is also a Pythagorean triple?",
+    "options": [
+      "(15, 24, 26)",
+      "(15, 36, 39)",
+      "(15, 36, 38)",
+      "(8, 12, 13)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multiplying (5, 12, 13) by 3 gives (15, 36, 39). Check: 225 + 1296 = 1521 = 39²."
+  },
+  {
+    "id": "mat-n337",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A triangle has vertices at (0, 0), (6, 0) and (6, 8). What is its perimeter?",
+    "options": [
+      "24",
+      "14",
+      "48",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation": "The legs are 6 and 8, and the hypotenuse is √(36 + 64) = 10. The perimeter is 6 + 8 + 10 = 24."
+  },
+  {
+    "id": "mat-n338",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A square has a diagonal of length 12. What is its area?",
+    "options": [
+      "144",
+      "72",
+      "36",
+      "48"
+    ],
+    "correctIndex": 1,
+    "explanation": "If the side is s, then s² + s² = 12², so 2s² = 144. The area s² is 72."
+  },
+  {
+    "id": "mat-n339",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A right triangle has one leg of 6. The other leg is 2 units shorter than the hypotenuse. How long is the other leg?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let the other leg be b and the hypotenuse b + 2. Then 36 + b² = b² + 4b + 4, so 4b = 32 and b = 8 (the hypotenuse is 10)."
+  },
+  {
+    "id": "mat-n340",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "An isosceles triangle has a base of 10 and two equal sides of 13. What is its height from the base to the top corner?",
+    "options": [
+      "8",
+      "√69",
+      "11.5",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "The height splits the base into two parts of 5. Height² = 13² - 5² = 169 - 25 = 144, so the height is 12."
+  },
+  {
+    "id": "mat-n341",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "What are the solutions of x² + 2x - 15 = 0?",
+    "options": [
+      "x = 3 or x = -5",
+      "x = -3 or x = 5",
+      "x = 3 or x = 5",
+      "x = -3 or x = -5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Factor: (x + 5)(x - 3) = 0, so x = -5 or x = 3."
+  },
+  {
+    "id": "mat-n342",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "Use the quadratic formula to solve 2x² - 7x + 3 = 0. What are the solutions?",
+    "options": [
+      "-3 and -1/2",
+      "3 and 1/2",
+      "6 and 1",
+      "3 and 2"
+    ],
+    "correctIndex": 1,
+    "explanation": "The discriminant is 49 - 24 = 25. Then x = (7 ± 5) / 4, giving x = 3 or x = 1/2."
+  },
+  {
+    "id": "mat-n343",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "What is the discriminant of x² - 4x + 7, and what does it tell you?",
+    "options": [
+      "12; two real solutions",
+      "44; two real solutions",
+      "-12; two real solutions",
+      "-12; no real solutions"
+    ],
+    "correctIndex": 3,
+    "explanation": "b² - 4ac = 16 - 28 = -12. A negative discriminant means the equation has no real solutions."
+  },
+  {
+    "id": "mat-n344",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "The length of a rectangle is 3 more than its width, and its area is 40 square units. What is the length?",
+    "options": [
+      "4",
+      "8",
+      "5",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "w(w + 3) = 40 gives w² + 3w - 40 = 0, so (w + 8)(w - 5) = 0 and w = 5. The length is 5 + 3 = 8."
+  },
+  {
+    "id": "mat-n345",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "What is the vertex of y = 2x² - 8x + 3?",
+    "options": [
+      "(2, 3)",
+      "(-2, -5)",
+      "(2, -5)",
+      "(4, 3)"
+    ],
+    "correctIndex": 2,
+    "explanation": "The x-coordinate is -b / 2a = 8 / 4 = 2. Then y = 2(4) - 16 + 3 = -5, so the vertex is (2, -5)."
+  },
+  {
+    "id": "mat-n346",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "What are the solutions of (x - 2)² = 49?",
+    "options": [
+      "x = 9 or x = -5",
+      "x = 7 or x = -7",
+      "x = 5 or x = -9",
+      "x = 2 or x = 51"
+    ],
+    "correctIndex": 0,
+    "explanation": "Take square roots: x - 2 = 7 or x - 2 = -7. So x = 9 or x = -5."
+  },
+  {
+    "id": "mat-n347",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "The product of two consecutive positive integers is 42. What are the integers?",
+    "options": [
+      "5 and 6",
+      "6 and 7",
+      "7 and 8",
+      "6 and 8"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let the integers be n and n + 1. Then n² + n - 42 = 0, so (n + 7)(n - 6) = 0 and n = 6. The integers are 6 and 7."
+  },
+  {
+    "id": "mat-n348",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "What are the solutions of 3x² - 5x - 2 = 0?",
+    "options": [
+      "x = -2 or x = 1/3",
+      "x = 2 or x = 1/3",
+      "x = 1 or x = -2/3",
+      "x = 2 or x = -1/3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Factor: (3x + 1)(x - 2) = 0, so x = -1/3 or x = 2."
+  },
+  {
+    "id": "mat-n349",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "A ball's height in feet after t seconds is h = -2t² + 12t. What is the greatest height the ball reaches?",
+    "options": [
+      "36 ft",
+      "12 ft",
+      "18 ft",
+      "6 ft"
+    ],
+    "correctIndex": 2,
+    "explanation": "The maximum is at t = -b / 2a = 12 / 4 = 3 seconds. Then h = -2(9) + 12(3) = -18 + 36 = 18 ft."
+  },
+  {
+    "id": "mat-n350",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Quadratic Equations",
+    "question": "What is the axis of symmetry of the parabola y = (x - 1)(x + 5)?",
+    "options": [
+      "x = 2",
+      "x = -4",
+      "x = 3",
+      "x = -2"
+    ],
+    "correctIndex": 3,
+    "explanation": "The x-intercepts are 1 and -5. The axis of symmetry is halfway between them: (1 + (-5)) / 2 = -2."
+  },
+  {
+    "id": "mat-n351",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "A video game's price goes up from $40 to $50. What is the percent increase?",
+    "options": [
+      "20%",
+      "25%",
+      "10%",
+      "125%"
+    ],
+    "correctIndex": 1,
+    "explanation": "The increase is $10, and 10 / 40 = 0.25 = 25%."
+  },
+  {
+    "id": "mat-n352",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "A jacket costs $80. The price is reduced by 25%, and then the sale price is increased by 25%. What is the final price?",
+    "options": [
+      "$80",
+      "$70",
+      "$75",
+      "$85"
+    ],
+    "correctIndex": 2,
+    "explanation": "After the reduction, the price is 80 x 0.75 = $60. Then 60 x 1.25 = $75."
+  },
+  {
+    "id": "mat-n353",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "The cost of fabric varies directly with its length. If 3 meters cost $27, how much do 7 meters cost?",
+    "options": [
+      "$54",
+      "$21",
+      "$72",
+      "$63"
+    ],
+    "correctIndex": 3,
+    "explanation": "The price per meter is 27 / 3 = $9. Seven meters cost 7 x 9 = $63."
+  },
+  {
+    "id": "mat-n354",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "A cyclist rides 12 km in 40 minutes at a steady pace. What is her speed in kilometers per hour?",
+    "options": [
+      "18",
+      "16",
+      "30",
+      "9"
+    ],
+    "correctIndex": 0,
+    "explanation": "40 minutes is 2/3 of an hour. Speed = 12 / (2/3) = 18 km/h."
+  },
+  {
+    "id": "mat-n355",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "A driver goes to a town at 30 mph and returns along the same road at 60 mph. What is her average speed for the whole trip?",
+    "options": [
+      "45 mph",
+      "40 mph",
+      "50 mph",
+      "30 mph"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let the one-way distance be d. The total time is d/30 + d/60 = d/20. Average speed = 2d / (d/20) = 40 mph."
+  },
+  {
+    "id": "mat-n356",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "On a scale drawing, 1 cm represents 5 m. A rectangular room is drawn as 6 cm by 4 cm. What is the actual area of the room?",
+    "options": [
+      "24 m²",
+      "120 m²",
+      "600 m²",
+      "150 m²"
+    ],
+    "correctIndex": 2,
+    "explanation": "The real sides are 6 x 5 = 30 m and 4 x 5 = 20 m. The area is 30 x 20 = 600 m²."
+  },
+  {
+    "id": "mat-n357",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "Two rectangles are similar. The first is 6 cm by 10 cm. The shorter side of the second is 9 cm. How long is its longer side?",
+    "options": [
+      "15 cm",
+      "13 cm",
+      "12 cm",
+      "16 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "The scale factor is 9 / 6 = 1.5, so the longer side is 10 x 1.5 = 15 cm."
+  },
+  {
+    "id": "mat-n358",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "How much water must be added to 10 L of 20% juice to make a 10% juice mixture?",
+    "options": [
+      "5 L",
+      "10 L",
+      "15 L",
+      "20 L"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 10 L contain 2 L of juice. For 10% juice, the total must be 2 / 0.10 = 20 L, so add 10 L of water."
+  },
+  {
+    "id": "mat-n359",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "Nuts cost $4 per pound and raisins cost $2 per pound. A mix has 3 pounds of nuts and 1 pound of raisins. What is the cost per pound of the mix?",
+    "options": [
+      "$3.50",
+      "$3.00",
+      "$3.25",
+      "$4.50"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total cost is 3 x 4 + 1 x 2 = $14 for 4 pounds, so the cost is 14 / 4 = $3.50 per pound."
+  },
+  {
+    "id": "mat-n360",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Ratios – Advanced",
+    "question": "Which is the best buy, meaning the lowest price per ounce?",
+    "options": [
+      "12 oz for $3.00",
+      "20 oz for $5.20",
+      "8 oz for $2.20",
+      "16 oz for $3.60"
+    ],
+    "correctIndex": 3,
+    "explanation": "Price per ounce: $0.250, $0.260, $0.275 and $0.225 in that order. The 16 oz size is the cheapest per ounce."
+  },
+  {
+    "id": "mat-n361",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "What is 603,000 written in scientific notation?",
+    "options": [
+      "6.03 × 10⁴",
+      "6.03 × 10⁵",
+      "6.03 × 10⁶",
+      "6.03 × 10⁻⁵"
+    ],
+    "correctIndex": 1,
+    "explanation": "Move the decimal point 5 places left to get 6.03, so 603,000 = 6.03 x 10⁵."
+  },
+  {
+    "id": "mat-n362",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "What is 3.8 × 10⁻³ written as a decimal?",
+    "options": [
+      "0.038",
+      "0.00038",
+      "3800",
+      "0.0038"
+    ],
+    "correctIndex": 3,
+    "explanation": "A negative exponent of -3 moves the decimal point 3 places left: 0.0038."
+  },
+  {
+    "id": "mat-n363",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "What is (4 × 10⁵) × (3 × 10⁴) in scientific notation?",
+    "options": [
+      "1.2 × 10⁹",
+      "7 × 10⁹",
+      "1.2 × 10¹⁰",
+      "1.2 × 10²⁰"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multiply 4 x 3 = 12 and add exponents 5 + 4 = 9, giving 12 x 10⁹. In scientific notation that is 1.2 x 10¹⁰."
+  },
+  {
+    "id": "mat-n364",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "What is (6.4 × 10⁸) ÷ (1.6 × 10³)?",
+    "options": [
+      "4 × 10⁵",
+      "4 × 10¹¹",
+      "4 × 10⁴",
+      "4 × 10⁻⁵"
+    ],
+    "correctIndex": 0,
+    "explanation": "Divide 6.4 / 1.6 = 4 and subtract exponents 8 - 3 = 5, giving 4 x 10⁵."
+  },
+  {
+    "id": "mat-n365",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "How many times larger is 6 × 10⁹ than 3 × 10⁶?",
+    "options": [
+      "20,000",
+      "2,000",
+      "200",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Divide: (6 x 10⁹) / (3 x 10⁶) = 2 x 10³ = 2,000."
+  },
+  {
+    "id": "mat-n366",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "Which of these numbers is the smallest?",
+    "options": [
+      "4 × 10⁻⁵",
+      "3.9 × 10⁻⁴",
+      "1 × 10⁻⁵",
+      "9 × 10⁻⁶"
+    ],
+    "correctIndex": 3,
+    "explanation": "As decimals they are 0.00004, 0.00039, 0.00001 and 0.000009. The smallest is 9 x 10⁻⁶."
+  },
+  {
+    "id": "mat-n367",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "The Moon is about 3.84 × 10⁵ km from Earth. A spacecraft travels at 1.92 × 10⁴ km per hour. About how many hours does the trip take?",
+    "options": [
+      "2",
+      "200",
+      "20",
+      "0.05"
+    ],
+    "correctIndex": 2,
+    "explanation": "Time = distance / speed = (3.84 x 10⁵) / (1.92 x 10⁴) = 2 x 10¹ = 20 hours."
+  },
+  {
+    "id": "mat-n368",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "One grain of sand has a mass of 2 × 10⁻⁵ g. What is the mass of 5 × 10⁷ grains?",
+    "options": [
+      "1 × 10³ g",
+      "1 × 10² g",
+      "1 × 10¹² g",
+      "1 × 10⁻² g"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multiply: (2 x 5) x 10^(-5 + 7) = 10 x 10² = 1 x 10³ g."
+  },
+  {
+    "id": "mat-n369",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "What is (2.5 × 10⁴) + (5 × 10³)?",
+    "options": [
+      "7.5 × 10⁷",
+      "3 × 10⁴",
+      "3 × 10³",
+      "7.5 × 10⁴"
+    ],
+    "correctIndex": 1,
+    "explanation": "Write both as ordinary numbers: 25,000 + 5,000 = 30,000 = 3 x 10⁴."
+  },
+  {
+    "id": "mat-n370",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "How many zeros are in the standard form of 3.2 × 10⁷?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "3.2 x 10⁷ = 32,000,000, which has 6 zeros."
+  },
+  {
+    "id": "mat-n371",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "What is 10⁵ + 10⁵?",
+    "options": [
+      "10¹⁰",
+      "10⁶",
+      "2 × 10¹⁰",
+      "2 × 10⁵"
+    ],
+    "correctIndex": 3,
+    "explanation": "Adding two equal amounts doubles them: 10⁵ + 10⁵ = 2 x 10⁵. The exponent does not change."
+  },
+  {
+    "id": "mat-n372",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Scientific Notation",
+    "question": "Sunlight travels about 3 × 10⁵ km each second. The Sun is about 1.5 × 10⁸ km from Earth. About how many seconds does sunlight take to reach Earth?",
+    "options": [
+      "500 s",
+      "50 s",
+      "5,000 s",
+      "0.002 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Time = distance / speed = (1.5 x 10⁸) / (3 x 10⁵) = 0.5 x 10³ = 500 seconds."
+  },
+  {
+    "id": "mat-n373",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "Lena deposits $1,600 at 2.5% simple interest per year for 4 years. What is the total amount in the account at the end?",
+    "options": [
+      "$160",
+      "$1,640",
+      "$1,760",
+      "$2,240"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = 1600 x 0.025 x 4 = $160. The total is 1600 + 160 = $1,760."
+  },
+  {
+    "id": "mat-n374",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "An account earns 5% simple interest per year. After 4 years it holds $2,400 in total. What was the original principal?",
+    "options": [
+      "$1,920",
+      "$2,000",
+      "$480",
+      "$2,880"
+    ],
+    "correctIndex": 1,
+    "explanation": "The interest is 5% x 4 = 20% of P, so the total is 1.2P = 2400. Then P = 2400 / 1.2 = $2,000."
+  },
+  {
+    "id": "mat-n375",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "$600 earns $18 in simple interest in 6 months. What is the annual interest rate?",
+    "options": [
+      "6%",
+      "3%",
+      "9%",
+      "12%"
+    ],
+    "correctIndex": 0,
+    "explanation": "I = Prt gives 18 = 600 x r x 0.5, so 18 = 300r and r = 0.06 = 6%."
+  },
+  {
+    "id": "mat-n376",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "How many months does it take $1,200 at 6% simple interest per year to earn $54?",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "9"
+    ],
+    "correctIndex": 3,
+    "explanation": "One year earns 1200 x 0.06 = $72. Then 54 / 72 = 0.75 years, which is 9 months."
+  },
+  {
+    "id": "mat-n377",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "Loan A is $1,000 at 8% simple interest for 3 years. Loan B is $1,500 at 5% simple interest for 2 years. Which loan costs more interest, and by how much?",
+    "options": [
+      "Loan B, by $90",
+      "Loan A, by $240",
+      "They cost the same",
+      "Loan A, by $90"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loan A interest is 1000 x 0.08 x 3 = $240. Loan B interest is 1500 x 0.05 x 2 = $150. Loan A costs $90 more."
+  },
+  {
+    "id": "mat-n378",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "Sofia deposits $800 and has $896 after 3 years of simple interest. What is the annual interest rate?",
+    "options": [
+      "4%",
+      "3.2%",
+      "12%",
+      "8%"
+    ],
+    "correctIndex": 0,
+    "explanation": "The interest is 896 - 800 = $96. Then r = 96 / (800 x 3) = 0.04 = 4%."
+  },
+  {
+    "id": "mat-n379",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "At 10% simple interest per year, how many years does it take for an investment to triple in value?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "30"
+    ],
+    "correctIndex": 2,
+    "explanation": "To triple, the interest must equal 2P. At 10% per year that takes 2P / (0.1P) = 20 years."
+  },
+  {
+    "id": "mat-n380",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "A $3,000 loan at 6% simple interest for 2 years is repaid in 24 equal monthly payments. How much is each payment?",
+    "options": [
+      "$125",
+      "$140",
+      "$145",
+      "$150"
+    ],
+    "correctIndex": 1,
+    "explanation": "Interest is 3000 x 0.06 x 2 = $360, so the total repaid is $3,360. Divided by 24, each payment is $140."
+  },
+  {
+    "id": "mat-n381",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "Eli puts $2,000 in an account paying 4% simple interest and $3,000 in another paying 5% simple interest. How much total interest does he earn in 1 year?",
+    "options": [
+      "$450",
+      "$140",
+      "$115",
+      "$230"
+    ],
+    "correctIndex": 3,
+    "explanation": "The first account earns 2000 x 0.04 = $80 and the second earns 3000 x 0.05 = $150. The total is $230."
+  },
+  {
+    "id": "mat-n382",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "I = P × r × t. Which formula correctly gives the rate r?",
+    "options": [
+      "r = I × P × t",
+      "r = (P × t) / I",
+      "r = I / (P × t)",
+      "r = I / P + t"
+    ],
+    "correctIndex": 2,
+    "explanation": "Divide both sides of I = Prt by P x t to get r = I / (P x t)."
+  },
+  {
+    "id": "mat-n383",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "How much simple interest does $5,000 earn at 3.2% per year over 2.5 years?",
+    "options": [
+      "$400",
+      "$160",
+      "$320",
+      "$4,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "One year earns 5000 x 0.032 = $160. Over 2.5 years that is 160 x 2.5 = $400."
+  },
+  {
+    "id": "mat-n384",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Simple Interest",
+    "question": "$500 is invested at simple interest. Which earns more: 12% per year for 6 months, or 6% per year for 12 months?",
+    "options": [
+      "12% for 6 months",
+      "They earn the same",
+      "6% for 12 months",
+      "It cannot be determined"
+    ],
+    "correctIndex": 1,
+    "explanation": "500 x 0.12 x 0.5 = $30 and 500 x 0.06 x 1 = $30. Both earn the same."
+  },
+  {
+    "id": "mat-n385",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "What is √324?",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "correctIndex": 2,
+    "explanation": "18 x 18 = 324, so √324 = 18."
+  },
+  {
+    "id": "mat-n386",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "To the nearest whole number, what is √85?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "81 < 85 < 100, so √85 is between 9 and 10. Since 85 is much closer to 81, √85 is about 9.2, which rounds to 9."
+  },
+  {
+    "id": "mat-n387",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "Which is the simplified form of √180?",
+    "options": [
+      "5√6",
+      "18√10",
+      "9√20",
+      "6√5"
+    ],
+    "correctIndex": 3,
+    "explanation": "180 = 36 x 5, so √180 = √36 x √5 = 6√5."
+  },
+  {
+    "id": "mat-n388",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "What is the cube root of -8?",
+    "options": [
+      "-2",
+      "2",
+      "-4",
+      "There is no real value"
+    ],
+    "correctIndex": 0,
+    "explanation": "(-2)³ = -8, so the cube root of -8 is -2."
+  },
+  {
+    "id": "mat-n389",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "Solve for x: √(x + 5) = 4",
+    "options": [
+      "9",
+      "21",
+      "11",
+      "-1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Square both sides: x + 5 = 16, so x = 11. Check: √16 = 4."
+  },
+  {
+    "id": "mat-n390",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "A square garden has an area of 169 square meters. What is the perimeter of the garden?",
+    "options": [
+      "26 m",
+      "42.25 m",
+      "52 m",
+      "676 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "The side is √169 = 13 m. The perimeter is 4 x 13 = 52 m."
+  },
+  {
+    "id": "mat-n391",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "Which of these square roots is between 6 and 7?",
+    "options": [
+      "√30",
+      "√40",
+      "√50",
+      "√60"
+    ],
+    "correctIndex": 1,
+    "explanation": "6² = 36 and 7² = 49, so the number under the root must be between 36 and 49. Only 40 fits."
+  },
+  {
+    "id": "mat-n392",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "What is √98 ÷ √2?",
+    "options": [
+      "49",
+      "14",
+      "√96",
+      "7"
+    ],
+    "correctIndex": 3,
+    "explanation": "√98 / √2 = √(98 / 2) = √49 = 7."
+  },
+  {
+    "id": "mat-n393",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "Simplify: √27 + √3",
+    "options": [
+      "4√3",
+      "√30",
+      "3√3",
+      "2√6"
+    ],
+    "correctIndex": 0,
+    "explanation": "√27 = 3√3, so 3√3 + √3 = 4√3."
+  },
+  {
+    "id": "mat-n394",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "If √n = 0.7, what is n?",
+    "options": [
+      "0.7",
+      "0.49",
+      "0.07",
+      "49"
+    ],
+    "correctIndex": 1,
+    "explanation": "Square both sides: n = 0.7 x 0.7 = 0.49."
+  },
+  {
+    "id": "mat-n395",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "The time t in seconds for an object to fall h meters is about t = √(h / 5). How long does it take to fall 80 meters?",
+    "options": [
+      "4 s",
+      "8 s",
+      "16 s",
+      "2 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "t = √(80 / 5) = √16 = 4 seconds."
+  },
+  {
+    "id": "mat-n396",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "The numbers 8, 9, 10, 11 and 12 have a mean of 10. If the 12 is replaced by 52, what is the new mean?",
+    "options": [
+      "14",
+      "18",
+      "20",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "The new numbers add up to 8 + 9 + 10 + 11 + 52 = 90. Divide by 5: 90 / 5 = 18."
+  },
+  {
+    "id": "mat-n397",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "A student's mean score on 5 tests is 84. Four of the scores are 80, 90, 70 and 85. What is the fifth score?",
+    "options": [
+      "95",
+      "90",
+      "84",
+      "100"
+    ],
+    "correctIndex": 0,
+    "explanation": "The total must be 5 x 84 = 420. The four known scores add to 325, so the fifth is 420 - 325 = 95."
+  },
+  {
+    "id": "mat-n398",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "Data: 2, 4, 6, 8, 10, 12, 14, 16. What is the interquartile range (IQR)?",
+    "options": [
+      "6",
+      "10",
+      "14",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "The lower half is 2, 4, 6, 8 with median Q1 = 5. The upper half is 10, 12, 14, 16 with median Q3 = 13. IQR = 13 - 5 = 8."
+  },
+  {
+    "id": "mat-n399",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "A stem-and-leaf plot has stem 3 with leaves 2, 5, 7; stem 4 with leaves 0, 1, 1, 8; and stem 5 with leaf 3. What is the median of the data?",
+    "options": [
+      "41",
+      "37",
+      "40.5",
+      "40"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 8 values are 32, 35, 37, 40, 41, 41, 48, 53. The middle two are 40 and 41, so the median is 40.5."
+  },
+  {
+    "id": "mat-n400",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "A box plot shows a minimum of 10, Q1 of 20, median of 30, Q3 of 50 and maximum of 90. Which quarter of the data is spread over the widest range of values?",
+    "options": [
+      "The lowest quarter",
+      "The second quarter",
+      "The third quarter",
+      "The top quarter"
+    ],
+    "correctIndex": 3,
+    "explanation": "The quarters span 10 to 20 (width 10), 20 to 30 (10), 30 to 50 (20) and 50 to 90 (40). The top quarter is the widest."
+  },
+  {
+    "id": "mat-n401",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "A shoe store wants to know which shoe size to stock the most of. Which measure should the owner use?",
+    "options": [
+      "Mode",
+      "Mean",
+      "Median",
+      "Range"
+    ],
+    "correctIndex": 0,
+    "explanation": "The mode is the most common value, so it shows which size sells most often."
+  },
+  {
+    "id": "mat-n402",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "In a class of 10 students, 3 have no pets, 5 have 1 pet and 2 have 2 pets. What is the mean number of pets per student?",
+    "options": [
+      "1",
+      "0.9",
+      "1.5",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total pets = 0 + 5 + 4 = 9. The mean is 9 / 10 = 0.9."
+  },
+  {
+    "id": "mat-n403",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "The data set 4, 6, 8, 10, 12 has a median of 8. A value of 100 is added. What is the new median?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "23.3"
+    ],
+    "correctIndex": 2,
+    "explanation": "The new ordered set is 4, 6, 8, 10, 12, 100. The middle two values are 8 and 10, so the median is 9."
+  },
+  {
+    "id": "mat-n404",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Statistics",
+    "question": "The mean of 6 numbers is 15. The mean of 4 other numbers is 10. What is the mean of all 10 numbers?",
+    "options": [
+      "12.5",
+      "13",
+      "12",
+      "25"
+    ],
+    "correctIndex": 1,
+    "explanation": "The totals are 6 x 15 = 90 and 4 x 10 = 40. Together that is 130, and 130 / 10 = 13."
+  },
+  {
+    "id": "mat-n405",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Solve the system: y = 2x - 1 and 3x + y = 14. What is the solution (x, y)?",
+    "options": [
+      "(5, 3)",
+      "(3, 5)",
+      "(4, 7)",
+      "(2, 3)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Substitute: 3x + 2x - 1 = 14, so 5x = 15 and x = 3. Then y = 2(3) - 1 = 5."
+  },
+  {
+    "id": "mat-n406",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Solve by elimination: 2x + 3y = 12 and 4x - 3y = 6. What is (x, y)?",
+    "options": [
+      "(2, 3)",
+      "(6, 0)",
+      "(3, 2)",
+      "(3, -2)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Add the equations: 6x = 18, so x = 3. Then 6 + 3y = 12 gives y = 2."
+  },
+  {
+    "id": "mat-n407",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Solve the system: 3x + 2y = 19 and x + 4y = 13. What is y?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Multiply the first equation by 2: 6x + 4y = 38. Subtract x + 4y = 13 to get 5x = 25, so x = 5. Then 5 + 4y = 13 gives y = 2."
+  },
+  {
+    "id": "mat-n408",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "3 notebooks and 2 pens cost $13. 1 notebook and 2 pens cost $7. What is the price of one notebook?",
+    "options": [
+      "$3",
+      "$2",
+      "$2.50",
+      "$4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subtract the equations: 2 notebooks cost $6, so one notebook costs $3. (Each pen is then $2.)"
+  },
+  {
+    "id": "mat-n409",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "A father is 3 times as old as his son. In 4 years, their ages will add up to 48. How old is the son now?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "30"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let the son be s and the father 3s. In 4 years: (s + 4) + (3s + 4) = 48, so 4s = 40 and s = 10."
+  },
+  {
+    "id": "mat-n410",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "How many solutions does this system have? 2x + y = 7 and 4x + 2y = 10",
+    "options": [
+      "Exactly one",
+      "Exactly two",
+      "Infinitely many",
+      "No solution"
+    ],
+    "correctIndex": 3,
+    "explanation": "Doubling the first equation gives 4x + 2y = 14, which contradicts 4x + 2y = 10. The lines are parallel, so there is no solution."
+  },
+  {
+    "id": "mat-n411",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "A jar holds 20 coins, all nickels (5 cents) and dimes (10 cents), worth $1.55 in total. How many dimes are in the jar?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let d be dimes. Then 5(20 - d) + 10d = 155, so 100 + 5d = 155 and d = 11. (That is 9 nickels.)"
+  },
+  {
+    "id": "mat-n412",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "A rectangle's length is 3 more than twice its width, and its perimeter is 36. What is the length?",
+    "options": [
+      "13",
+      "11",
+      "15",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "The perimeter gives l + w = 18. With l = 2w + 3, we get 3w + 3 = 18, so w = 5 and l = 13."
+  },
+  {
+    "id": "mat-n413",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "One number is 5 less than twice another number, and their sum is 25. What is the larger number?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let the numbers be a and b with a = 2b - 5. Then 3b - 5 = 25, so b = 10 and a = 15."
+  },
+  {
+    "id": "mat-n414",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "A chemist mixes a 40% acid solution with a 10% acid solution to make 12 L of a 20% solution. How many liters of the 40% solution are needed?",
+    "options": [
+      "8 L",
+      "6 L",
+      "4 L",
+      "3 L"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let a be liters of 40% and b of 10%. Then a + b = 12 and 0.4a + 0.1b = 2.4. Substituting b = 12 - a gives 0.3a + 1.2 = 2.4, so a = 4."
+  },
+  {
+    "id": "mat-n415",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Solve the system: 5x - 2y = 4 and x + y = 5. What is y?",
+    "options": [
+      "2",
+      "5",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "From the second equation, y = 5 - x. Substitute: 5x - 10 + 2x = 4, so 7x = 14 and x = 2. Then y = 3."
+  },
+  {
+    "id": "mat-n416",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Train A leaves a station at 60 mph. One hour later, train B leaves the same station on the same track at 80 mph. How many hours after B leaves does B catch up to A?",
+    "options": [
+      "3 h",
+      "2 h",
+      "4 h",
+      "6 h"
+    ],
+    "correctIndex": 0,
+    "explanation": "When B starts, A is 60 miles ahead. B gains 20 mph, so it takes 60 / 20 = 3 hours."
+  },
+  {
+    "id": "mat-n417",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Two angles are supplementary (they add to 180 degrees). One angle is 20 degrees more than 3 times the other. What is the measure of the larger angle?",
+    "options": [
+      "140",
+      "120",
+      "160",
+      "40"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let the angles be x and 3x + 20. Then 4x + 20 = 180, so x = 40 and the larger angle is 3(40) + 20 = 140 degrees."
+  },
+  {
+    "id": "mat-n418",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "What is the volume of a cylinder with radius 6 and height 5, in terms of π?",
+    "options": [
+      "60π",
+      "180π",
+      "30π",
+      "360π"
+    ],
+    "correctIndex": 1,
+    "explanation": "V = πr²h = π x 36 x 5 = 180π."
+  },
+  {
+    "id": "mat-n419",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "A cone has radius 3 and height 4. Using π = 3.14, what is its volume?",
+    "options": [
+      "113.04",
+      "12.56",
+      "37.68",
+      "25.12"
+    ],
+    "correctIndex": 2,
+    "explanation": "V = (1/3)πr²h = (1/3)(3.14)(9)(4) = 37.68."
+  },
+  {
+    "id": "mat-n420",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "What is the volume of a sphere with radius 2, in terms of π?",
+    "options": [
+      "8π",
+      "16π/3",
+      "32π",
+      "32π/3"
+    ],
+    "correctIndex": 3,
+    "explanation": "V = (4/3)πr³ = (4/3)π x 8 = 32π/3."
+  },
+  {
+    "id": "mat-n421",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "A fish tank measures 50 cm by 40 cm by 30 cm. How many liters of water does it hold when full? (1 liter = 1,000 cm³)",
+    "options": [
+      "6 L",
+      "60 L",
+      "600 L",
+      "60,000 L"
+    ],
+    "correctIndex": 1,
+    "explanation": "Volume = 50 x 40 x 30 = 60,000 cm³. Dividing by 1,000 gives 60 liters."
+  },
+  {
+    "id": "mat-n422",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "A square pyramid has a base of 6 by 6 and a volume of 96 cubic units. What is its height?",
+    "options": [
+      "8",
+      "4",
+      "16",
+      "24"
+    ],
+    "correctIndex": 0,
+    "explanation": "V = (1/3)(36)h = 12h. Setting 12h = 96 gives h = 8."
+  },
+  {
+    "id": "mat-n423",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "A solid is a cylinder with radius 3 and height 10, with a hemisphere of radius 3 attached on top. What is its total volume, in terms of π?",
+    "options": [
+      "99π",
+      "126π",
+      "90π",
+      "108π"
+    ],
+    "correctIndex": 3,
+    "explanation": "The cylinder is π x 9 x 10 = 90π. The hemisphere is (2/3)π x 27 = 18π. Total 108π."
+  },
+  {
+    "id": "mat-n424",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "A solid block is 10 cm by 8 cm by 5 cm. A square hole 2 cm by 2 cm goes straight through the 5 cm thickness. What is the volume of the block that is left?",
+    "options": [
+      "400 cm³",
+      "380 cm³",
+      "360 cm³",
+      "340 cm³"
+    ],
+    "correctIndex": 1,
+    "explanation": "The full block is 10 x 8 x 5 = 400. The hole removes 2 x 2 x 5 = 20, leaving 380 cm³."
+  },
+  {
+    "id": "mat-n425",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "A can has a diameter of 10 cm and a height of 12 cm. Using π = 3.14, how many milliliters does it hold? (1 cm³ = 1 mL)",
+    "options": [
+      "942 mL",
+      "3,768 mL",
+      "314 mL",
+      "471 mL"
+    ],
+    "correctIndex": 0,
+    "explanation": "The radius is 5. V = 3.14 x 25 x 12 = 942 cm³, which is 942 mL."
+  },
+  {
+    "id": "mat-n426",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "A pyramid has a rectangular base of 5 by 6 and a height of 9. What is its volume?",
+    "options": [
+      "270",
+      "180",
+      "90",
+      "45"
+    ],
+    "correctIndex": 2,
+    "explanation": "V = (1/3) x base area x height = (1/3)(30)(9) = 90."
+  },
+  {
+    "id": "mat-n427",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Volume",
+    "question": "A cylindrical tank has radius 2 m and height 5 m. It is 3/4 full of water. What is the volume of the water, in terms of π?",
+    "options": [
+      "20π m³",
+      "10π m³",
+      "15π m³",
+      "5π m³"
+    ],
+    "correctIndex": 2,
+    "explanation": "The full tank is π x 4 x 5 = 20π. Three quarters of that is 15π m³."
   }
 ]
