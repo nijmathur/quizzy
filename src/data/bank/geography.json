@@ -11022,5 +11022,21 @@
     ],
     "correctIndex": 0,
     "explanation": "The Gobi covers parts of southern Mongolia and northern China."
+  },
+  {
+    "id": "geo-n-top1",
+    "subject": "geography",
+    "level": "JGB",
+    "gradeRange": "Grades K-3",
+    "topic": "Continents & Oceans",
+    "question": "Which continent is the coldest and is almost all covered in ice?",
+    "options": [
+      "Africa",
+      "Antarctica",
+      "Australia",
+      "South America"
+    ],
+    "correctIndex": 1,
+    "explanation": "Antarctica is at the bottom of the Earth around the South Pole. It is the coldest continent and is covered by a thick sheet of ice."
   }
 ]

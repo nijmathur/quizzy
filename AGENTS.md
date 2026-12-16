@@ -9,7 +9,7 @@ Longer-form docs: [README.md](README.md) · [docs/SRS.md](docs/SRS.md) (requirem
 spelling, computer science and neuroscience, grades K-8.
 
 - React 19 + TypeScript (strict) + Vite 7 + Tailwind CSS 4 + React Router 7; tests with Vitest + Testing Library.
-- **No backend, database, API or auth.** All 5,782 questions ship in the JS bundle (~2.2 MB). All user state (edited/custom
+- **No backend, database, API or auth.** All 8,370 questions ship as one JSON file per subject, downloaded only when that subject is opened. All user state (edited/custom
   questions, quiz history) lives in the browser's `localStorage`.
 - Hosted as a **Cloudflare Worker serving static assets** (the public address is in `README.md`). **Merging a PR to `main` deploys
   automatically** (Cloudflare builds from the connected GitHub repo). Nobody deploys by hand.
@@ -90,7 +90,7 @@ the largest data files; both are expected. `dist/` and `node_modules/` are gitig
         ├── bank/<subject>.json                   # the built-in questions, one file per subject (math and science ~1 MB)
         ├── bank/index.ts                         # loads a subject's file on demand (one download per subject)
         ├── topics.ts                             # the approved topic names per subject/level, and old names -> new
-        ├── questions.test.ts                     # data integrity tests (run on all 5,782 questions)
+        ├── questions.test.ts                     # data integrity tests (run on all 8,370 questions)
         ├── knownDataIssues.ts                    # ids with leaked authoring text; empty and must stay empty
         └── (no other files: the old temp_*.json batches and helper scripts were removed)
 ```
@@ -152,7 +152,7 @@ A required check name must match the CI job `name:` exactly; if you rename a job
 
 | File | Covers |
 |---|---|
-| `src/data/questions.test.ts` | all 5,782 questions, each in its own subject's file: unique ids, no holes, non-empty text, ≥ 2 distinct options, valid `correctIndex`, valid level/subject, grade-range format, no *new* leaked-reasoning explanations, `knownDataIssues.ts` not stale (the list is empty) |
+| `src/data/questions.test.ts` | all 8,370 questions, each in its own subject's file: unique ids, no holes, non-empty text, ≥ 2 distinct options, valid `correctIndex`, valid level/subject, grade-range format, no *new* leaked-reasoning explanations, at least 60 questions in every topic, `knownDataIssues.ts` not stale (the list is empty) |
 | `src/hooks/useQuestions.test.tsx` | per-subject loading, no bank copy in storage, add/edit/move/delete (deletes are permanent), reset, corrupt storage, one-time move from the old storage format |
 | `src/quizSelection.test.ts` | 15-question picking: no repeats until a topic is used up, oldest seen reused first, small topics, corrupt `quiz_seen` storage |
 | `src/hooks/useProgress.test.tsx` | save attempt, ordering, persistence, per-topic best/last/attempts, clear |
@@ -184,8 +184,8 @@ Manual smoke test: `npm run dev` -> complete a quiz -> results/history/progress 
 
 ## 8. Data (large dataset) and how questions are loaded
 
-The built-in bank is **5,782 questions** in `src/data/bank/<subject>.json`: science 1,908, math 3,159, geography 72, vocabulary 473,
-spelling 130, neuroscience 20, computer science 20; 119 topics (1-108 questions each; the target is at least 60, see issue #3). Each file is a JSON array of question objects.
+The built-in bank is **8,370 questions** in `src/data/bank/<subject>.json`: science 2,615, math 3,586, geography 690, vocabulary 572,
+spelling 130, neuroscience 378, computer science 399; 119 topics (60-118 questions each; a test fails if any topic drops below 60). Each file is a JSON array of question objects.
 The app downloads a subject's file only when that subject is opened, and never copies it into browser storage.
 
 ```ts

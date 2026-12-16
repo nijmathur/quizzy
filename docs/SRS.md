@@ -32,7 +32,7 @@ competitions, leaderboards, payments, analytics, authoring tools beyond the in-b
 | Subject | One of `science`, `math`, `geography`, `vocabulary`, `spelling`, `computerScience`, `brainBee` |
 | Level | Difficulty tier within a subject: JSC/ISC/SSC (science), MB1/MB2/MB3 (math), JGB/SGB (geography), JSB/SSB (vocabulary and spelling), CS, BB |
 | Topic | Free-text group of questions within a subject and level (e.g. "Plants"); 119 approved topics are listed in `src/data/topics.ts` |
-| Built-in bank | The questions shipped with the application, one file per subject (5,782 at the time of writing) |
+| Built-in bank | The questions shipped with the application, one file per subject (8,370 at the time of writing) |
 | Attempt | One completed quiz, stored with its score, answers and a copy of its questions |
 
 ### 1.4 Users

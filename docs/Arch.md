@@ -87,15 +87,15 @@ with a dynamic import, so Vite builds each subject as its own file and the brows
 
 | File | Questions | Download (gzip) |
 |---|---|---|
-| `math.json` | 3,159 | ~153 KB |
-| `science.json` | 1,908 | ~193 KB |
-| `vocabulary.json` | 473 | ~34 KB |
+| `math.json` | 3,586 | ~183 KB |
+| `science.json` | 2,615 | ~250 KB |
+| `vocabulary.json` | 572 | ~42 KB |
 | `spelling.json` | 130 | ~8 KB |
-| `geography.json` | 72 | ~7 KB |
-| `brainBee.json` (neuroscience) | 20 | ~3 KB |
-| `computerScience.json` | 20 | ~3 KB |
+| `geography.json` | 690 | ~53 KB |
+| `brainBee.json` (neuroscience) | 378 | ~42 KB |
+| `computerScience.json` | 399 | ~39 KB |
 
-Total **5,782** questions; 7 subjects, 14 subject/level pairs, 119 topics listed in `src/data/topics.ts` (1-108 questions per topic). The app itself is
+Total **8,370** questions; 7 subjects, 14 subject/level pairs, 119 topics listed in `src/data/topics.ts` (60-118 questions per topic, enforced by a test). The app itself is
 ~276 KB (~87 KB gzip) without any questions.
 
 ### 4.2 Integrity
@@ -205,7 +205,7 @@ this replaces the former `public/_redirects`.
 | Layer | Tooling | Covers |
 |---|---|---|
 | Static | `tsc -b` (strict), ESLint | types, hooks rules, sparse arrays in data files |
-| Data | `src/data/questions.test.ts` | integrity of all 5,782 questions |
+| Data | `src/data/questions.test.ts` | integrity of all 8,370 questions |
 | Unit | `useQuestions.test.tsx`, `useProgress.test.tsx` | storage, migration, CRUD, aggregation |
 | Component / flow | `QuizFlow.test.tsx`, `AppRoutes.test.tsx` | a full quiz, results, home flow, disclaimer |
 | Build | `vite build` | bundle compiles |
