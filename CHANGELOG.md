@@ -31,6 +31,7 @@ All notable changes to this project are listed here, newest first. The format fo
 - `SEED_VERSION` is now 3.
 
 ### Fixed
+- An audit of the 5,782 older questions found problems in 121. 14 had a wrong answer key and were corrected (for example the neuron question that marked "Muscle cell" and the longest US river question). 104 were removed because two options were correct, a fact was false or out of date, or the explanation was wrong. 42 new Math questions replace them where a topic would have fallen below 60. The bank is now 8,308 questions.
 - 40 questions that had wrong answer keys, broken wording or leftover working notes in the explanation.
 - A malformed link such as `/quiz/math/MB1/%E0%A4%A` no longer blanks the page.
 - Corrupt or full browser storage no longer breaks Progress and History.

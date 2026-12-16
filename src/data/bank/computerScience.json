@@ -192,22 +192,6 @@
     "explanation": "A firewall is a network security system that monitors and controls incoming and outgoing network traffic based on security rules, forming a barrier against unauthorized access."
   },
   {
-    "id": "cs-13",
-    "subject": "computerScience",
-    "level": "CS",
-    "gradeRange": "Grades 4-8",
-    "topic": "Programming",
-    "question": "What is debugging in programming?",
-    "options": [
-      "Writing new code",
-      "The process of finding and fixing errors in code",
-      "Deleting a program",
-      "Creating a database"
-    ],
-    "correctIndex": 1,
-    "explanation": "Debugging is the process of identifying, analyzing, and fixing bugs (errors) in a computer program. The term originated when a real moth caused an early computer malfunction."
-  },
-  {
     "id": "cs-14",
     "subject": "computerScience",
     "level": "CS",

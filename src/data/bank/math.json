@@ -112,22 +112,6 @@
     "explanation": "1/2 is larger than 1/4. When the numerators are the same, a larger denominator means a smaller fraction (you're dividing into more parts)."
   },
   {
-    "id": "m1-frac-3",
-    "subject": "math",
-    "level": "MB1",
-    "gradeRange": "Grades K-3",
-    "topic": "Fractions",
-    "question": "What is 1/2 + 1/2?",
-    "options": [
-      "1/4",
-      "2/4",
-      "1",
-      "2/2"
-    ],
-    "correctIndex": 2,
-    "explanation": "1/2 + 1/2 = 2/2 = 1 whole. When fractions have the same denominator, you add the numerators: 1+1=2, and 2/2 = 1."
-  },
-  {
     "id": "m1-geo-1",
     "subject": "math",
     "level": "MB1",
@@ -190,22 +174,6 @@
     ],
     "correctIndex": 1,
     "explanation": "15 − 12 = 3 cm. The pencil is 3 centimeters longer than the pen."
-  },
-  {
-    "id": "m2-frac-1",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "What is 3/4 + 1/4?",
-    "options": [
-      "4/8",
-      "2/4",
-      "1",
-      "4/4"
-    ],
-    "correctIndex": 2,
-    "explanation": "3/4 + 1/4 = 4/4 = 1. When denominators are the same, add the numerators: 3 + 1 = 4, and 4/4 = 1."
   },
   {
     "id": "m2-frac-2",
@@ -976,22 +944,6 @@
     "explanation": "The pattern adds 3 each time: 2, 5, 8, 11, 14."
   },
   {
-    "id": "m-mb1-18",
-    "subject": "math",
-    "level": "MB1",
-    "gradeRange": "Grades K-3",
-    "topic": "Number Patterns",
-    "question": "What is the missing number: 3, 6, ___, 12, 15?",
-    "options": [
-      "8",
-      "9",
-      "10",
-      "11"
-    ],
-    "correctIndex": 1,
-    "explanation": "The pattern multiplies by or adds 3 each time: 3, 6, 9, 12, 15. Missing number: 9."
-  },
-  {
     "id": "m-mb1-19",
     "subject": "math",
     "level": "MB1",
@@ -1134,22 +1086,6 @@
     ],
     "correctIndex": 1,
     "explanation": "LCD of 6 and 4 is 12. 5/6=10/12, 1/4=3/12. 10/12−3/12=7/12."
-  },
-  {
-    "id": "m-mb2-3",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "What is 2/3 × 3/4?",
-    "options": [
-      "5/7",
-      "6/12",
-      "1/2",
-      "2/4"
-    ],
-    "correctIndex": 2,
-    "explanation": "Multiply numerators: 2×3=6. Multiply denominators: 3×4=12. 6/12 simplified = 1/2."
   },
   {
     "id": "m-mb2-4",
@@ -1536,22 +1472,6 @@
     "explanation": "a² + 5² = 13² → a² = 169−25 = 144 → a = 12."
   },
   {
-    "id": "m-mb3-5",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Probability",
-    "question": "A bag has 4 red, 3 blue, and 5 green marbles. What is P(blue)?",
-    "options": [
-      "1/4",
-      "1/3",
-      "3/12",
-      "1/5"
-    ],
-    "correctIndex": 2,
-    "explanation": "Total = 12. P(blue) = 3/12 = 1/4."
-  },
-  {
     "id": "m-mb3-6",
     "subject": "math",
     "level": "MB3",
@@ -1614,22 +1534,6 @@
     ],
     "correctIndex": 0,
     "explanation": "Same base: add exponents. 2³ × 2⁴ = 2⁷ = 128."
-  },
-  {
-    "id": "m-mb3-10",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Exponents",
-    "question": "Simplify: (3²)³",
-    "options": [
-      "3⁵",
-      "3⁶",
-      "9³",
-      "27"
-    ],
-    "correctIndex": 1,
-    "explanation": "Power of a power: multiply exponents. (3²)³ = 3^(2×3) = 3⁶ = 729."
   },
   {
     "id": "m-mb3-11",
@@ -6288,22 +6192,6 @@
     "explanation": "3 out of 3 = 3/3 = 1 whole"
   },
   {
-    "id": "mb1mb2-new-278",
-    "subject": "math",
-    "level": "MB1",
-    "gradeRange": "Grades K-3",
-    "topic": "Fractions",
-    "question": "Which of these is one-half? A) 3/6 B) 2/6 C) 4/6",
-    "options": [
-      "2/6",
-      "3/6",
-      "4/6",
-      "None"
-    ],
-    "correctIndex": 1,
-    "explanation": "3/6 = 1/2"
-  },
-  {
     "id": "mb1mb2-new-279",
     "subject": "math",
     "level": "MB1",
@@ -9644,7 +9532,7 @@
       "$0.50",
       "$1.00"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "6 quarters = $1.50; $1.50 - $1.50 = $0.00 change"
   },
   {
@@ -12128,22 +12016,6 @@
     "explanation": "11² = 121."
   },
   {
-    "id": "mb3geo-new-147",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Exponents",
-    "question": "Simplify: 5² · 5⁰ · 5¹",
-    "options": [
-      "5",
-      "5²",
-      "5³",
-      "125"
-    ],
-    "correctIndex": 2,
-    "explanation": "5^(2+0+1) = 5³ = 125."
-  },
-  {
     "id": "mb3geo-new-148",
     "subject": "math",
     "level": "MB3",
@@ -13420,7 +13292,7 @@
       "71",
       "79"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "2(8) + 12 + 15 + 20 = 16 + 47 = 63."
   },
   {
@@ -13454,22 +13326,6 @@
     ],
     "correctIndex": 0,
     "explanation": "Total SA = 2πr² (two bases) + 2πrh (lateral)."
-  },
-  {
-    "id": "mb3geo-new-232",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Geometry – Surface Area",
-    "question": "The surface area of a rectangular prism doubles when you double:",
-    "options": [
-      "Only the length",
-      "All three dimensions",
-      "Only the height",
-      "The volume"
-    ],
-    "correctIndex": 1,
-    "explanation": "Doubling all 3 dimensions scales SA by 4, but doubling all linear dimensions doesn't just double. Actually, SA scales as the square. The correct answer: none of these exactly give double, but the question intends that doubling linear dimensions quadruples area, not doubles. Correct answer: none ideally — but within these options, 'only one dimension' could approximately double it in some configurations. This question is revised below for clarity."
   },
   {
     "id": "mb3geo-new-233",
@@ -13838,22 +13694,6 @@
     ],
     "correctIndex": 0,
     "explanation": "Vertical lines have undefined slope."
-  },
-  {
-    "id": "mb3geo-new-256",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Linear Equations",
-    "question": "Which ordered pair lies on y = 2x - 1?",
-    "options": [
-      "(2,3)",
-      "(3,5)",
-      "(1,3)",
-      "(0,1)"
-    ],
-    "correctIndex": 1,
-    "explanation": "y = 2(3)-1 = 5. (3,5) works."
   },
   {
     "id": "mb3geo-new-257",
@@ -15552,22 +15392,6 @@
     "explanation": "Multiples of 3: {3,6,9} = 3/10."
   },
   {
-    "id": "mb3geo-new-363",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Probability",
-    "question": "What is the probability of drawing a heart from a standard deck?",
-    "options": [
-      "1/4",
-      "1/2",
-      "1/13",
-      "13/52"
-    ],
-    "correctIndex": 0,
-    "explanation": "13 hearts out of 52 = 1/4."
-  },
-  {
     "id": "mb3geo-new-364",
     "subject": "math",
     "level": "MB3",
@@ -15790,22 +15614,6 @@
     ],
     "correctIndex": 2,
     "explanation": "Probability = 3/(3+7) = 3/10."
-  },
-  {
-    "id": "mb3geo-new-378",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Probability",
-    "question": "A coin is flipped 100 times and heads appears 60 times. What is the experimental probability of heads?",
-    "options": [
-      "6/10",
-      "1/2",
-      "2/5",
-      "3/5"
-    ],
-    "correctIndex": 3,
-    "explanation": "60/100 = 3/5."
   },
   {
     "id": "mb3geo-new-379",
@@ -16256,22 +16064,6 @@
     "explanation": "b² = 100-36 = 64; b = 8."
   },
   {
-    "id": "mb3geo-new-407",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "What is the diagonal of a rectangle 6 × 8?",
-    "options": [
-      "10",
-      "14",
-      "48",
-      "√100"
-    ],
-    "correctIndex": 0,
-    "explanation": "d = √(36+64) = √100 = 10."
-  },
-  {
     "id": "mb3geo-new-408",
     "subject": "math",
     "level": "MB3",
@@ -16350,22 +16142,6 @@
     ],
     "correctIndex": 1,
     "explanation": "a² + b² > c² means the triangle is acute."
-  },
-  {
-    "id": "mb3geo-new-413",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "A right triangle has legs 9 and 12. What is the hypotenuse?",
-    "options": [
-      "√225",
-      "21",
-      "15",
-      "3√13"
-    ],
-    "correctIndex": 2,
-    "explanation": "81+144 = 225; √225 = 15."
   },
   {
     "id": "mb3geo-new-414",
@@ -16448,22 +16224,6 @@
     "explanation": "1² + 1² = 2; √2."
   },
   {
-    "id": "mb3geo-new-419",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "A television screen is 20 in wide and 15 in tall. What is the screen's diagonal measure?",
-    "options": [
-      "25 in",
-      "35 in",
-      "√625 in",
-      "300 in"
-    ],
-    "correctIndex": 0,
-    "explanation": "√(400+225) = √625 = 25 in."
-  },
-  {
     "id": "mb3geo-new-420",
     "subject": "math",
     "level": "MB3",
@@ -16480,22 +16240,6 @@
     "explanation": "6²+8² = 36+64 = 100 = 10². Yes!"
   },
   {
-    "id": "mb3geo-new-421",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "The hypotenuse of a 45-45-90 triangle with leg 4 is:",
-    "options": [
-      "4",
-      "8",
-      "4√2",
-      "√32"
-    ],
-    "correctIndex": 2,
-    "explanation": "Hypotenuse = leg × √2 = 4√2."
-  },
-  {
     "id": "mb3geo-new-422",
     "subject": "math",
     "level": "MB3",
@@ -16510,22 +16254,6 @@
     ],
     "correctIndex": 3,
     "explanation": "Shorter leg = hypotenuse/2 = 5."
-  },
-  {
-    "id": "mb3geo-new-423",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "A right triangle has legs a and b and hypotenuse c = 17. If a = 8, find b.",
-    "options": [
-      "15",
-      "9",
-      "√225",
-      "√353"
-    ],
-    "correctIndex": 0,
-    "explanation": "b² = 289 - 64 = 225; b = 15."
   },
   {
     "id": "mb3geo-new-424",
@@ -16560,22 +16288,6 @@
     "explanation": "d = √((4-1)²+(5-1)²) = √(9+16) = 5."
   },
   {
-    "id": "mb3geo-new-426",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "An isosceles right triangle has legs of length 7. What is the hypotenuse?",
-    "options": [
-      "√98",
-      "14",
-      "49",
-      "7√2"
-    ],
-    "correctIndex": 3,
-    "explanation": "h = 7√2 (since 49+49 = 98 = (7√2)²)."
-  },
-  {
     "id": "mb3geo-new-427",
     "subject": "math",
     "level": "MB3",
@@ -16608,22 +16320,6 @@
     "explanation": "Side = diagonal/√2 = 10√2/√2 = 10 m."
   },
   {
-    "id": "mb3geo-new-429",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "A right triangle with legs 20 and 21 — what is the hypotenuse?",
-    "options": [
-      "√841",
-      "41",
-      "29",
-      "400"
-    ],
-    "correctIndex": 2,
-    "explanation": "400+441 = 841; √841 = 29."
-  },
-  {
     "id": "mb3geo-new-430",
     "subject": "math",
     "level": "MB3",
@@ -16638,22 +16334,6 @@
     ],
     "correctIndex": 3,
     "explanation": "Hypotenuse = 15; perimeter = 9+12+15 = 36."
-  },
-  {
-    "id": "mb3geo-new-431",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "Find the missing leg: hypotenuse = 26, one leg = 10.",
-    "options": [
-      "24",
-      "16",
-      "√576",
-      "√776"
-    ],
-    "correctIndex": 0,
-    "explanation": "b² = 676-100 = 576; b = 24."
   },
   {
     "id": "mb3geo-new-432",
@@ -16688,22 +16368,6 @@
     "explanation": "h = (√3/2)·2 = √3."
   },
   {
-    "id": "mb3geo-new-434",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "A 13-foot flagpole casts a shadow 5 ft long. How high up from the ground is the tip of the pole from directly beneath its shadow's end?",
-    "options": [
-      "√194 ft",
-      "8 ft",
-      "18 ft",
-      "12 ft"
-    ],
-    "correctIndex": 3,
-    "explanation": "This is a right triangle: 5² + h² = 13²; h² = 144; h = 12."
-  },
-  {
     "id": "mb3geo-new-435",
     "subject": "math",
     "level": "MB3",
@@ -16718,38 +16382,6 @@
     ],
     "correctIndex": 0,
     "explanation": "a² + b² < c² means it's an obtuse triangle."
-  },
-  {
-    "id": "mb3geo-new-436",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "What is the hypotenuse of a right triangle with legs √5 and √20?",
-    "options": [
-      "√25",
-      "5",
-      "√15",
-      "25"
-    ],
-    "correctIndex": 1,
-    "explanation": "(√5)²+(√20)² = 5+20 = 25; √25 = 5."
-  },
-  {
-    "id": "mb3geo-new-437",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "Find leg b: a = 6, c = 10.",
-    "options": [
-      "√136",
-      "4",
-      "8",
-      "√64"
-    ],
-    "correctIndex": 2,
-    "explanation": "b² = 100-36 = 64; b = 8."
   },
   {
     "id": "mb3geo-new-438",
@@ -16782,22 +16414,6 @@
     ],
     "correctIndex": 0,
     "explanation": "c = √(25+25) = √50 = 5√2."
-  },
-  {
-    "id": "mb3geo-new-440",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "A right triangle has sides 10, 24, and c. What is c?",
-    "options": [
-      "34",
-      "26",
-      "√676",
-      "100"
-    ],
-    "correctIndex": 1,
-    "explanation": "100+576 = 676; √676 = 26."
   },
   {
     "id": "mb3geo-new-441",
@@ -16878,22 +16494,6 @@
     ],
     "correctIndex": 2,
     "explanation": "The theorem is named after the ancient Greek mathematician Pythagoras."
-  },
-  {
-    "id": "mb3geo-new-446",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Pythagorean Theorem",
-    "question": "What is the hypotenuse of a right triangle with legs 1 and √3?",
-    "options": [
-      "√2",
-      "√4",
-      "1+√3",
-      "2"
-    ],
-    "correctIndex": 3,
-    "explanation": "c² = 1 + 3 = 4; c = 2."
   },
   {
     "id": "mb3geo-new-447",
@@ -17822,22 +17422,6 @@
     ],
     "correctIndex": 1,
     "explanation": "4/5 = 36/g; g = 45."
-  },
-  {
-    "id": "mb3geo-new-505",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Ratios – Advanced",
-    "question": "If a:b = 2:3 and b:c = 3:4, what is a:c?",
-    "options": [
-      "6:12",
-      "2:4",
-      "1:2",
-      "3:6"
-    ],
-    "correctIndex": 2,
-    "explanation": "a:b:c = 2:3:4; so a:c = 2:4 = 1:2."
   },
   {
     "id": "mb3geo-new-506",
@@ -18830,22 +18414,6 @@
     ],
     "correctIndex": 0,
     "explanation": "0.0043 = 4.3 × 10⁻³."
-  },
-  {
-    "id": "mb3geo-new-568",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Scientific Notation",
-    "question": "(6 × 10³) + (4 × 10²) = ?",
-    "options": [
-      "6.4 × 10³",
-      "6400",
-      "6.4 × 10²",
-      "10 × 10³"
-    ],
-    "correctIndex": 1,
-    "explanation": "6000 + 400 = 6400 = 6.4 × 10³."
   },
   {
     "id": "mb3geo-new-569",
@@ -20352,22 +19920,6 @@
     "explanation": "√(a²) = |a| (absolute value of a)."
   },
   {
-    "id": "mb3geo-new-664",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Square Roots",
-    "question": "What is √49 × √16?",
-    "options": [
-      "28",
-      "56",
-      "112",
-      "√784"
-    ],
-    "correctIndex": 0,
-    "explanation": "7 × 4 = 28."
-  },
-  {
     "id": "mb3geo-new-665",
     "subject": "math",
     "level": "MB3",
@@ -20464,22 +20016,6 @@
     "explanation": "20 × 20 = 400."
   },
   {
-    "id": "mb3geo-new-671",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Square Roots",
-    "question": "What is √3 × √12?",
-    "options": [
-      "√36",
-      "3√4",
-      "4√3",
-      "6"
-    ],
-    "correctIndex": 3,
-    "explanation": "√(3×12) = √36 = 6."
-  },
-  {
     "id": "mb3geo-new-672",
     "subject": "math",
     "level": "MB3",
@@ -20558,22 +20094,6 @@
     ],
     "correctIndex": 0,
     "explanation": "1.732+2.236=3.968 vs √8≈2.828. So √3+√5 is larger."
-  },
-  {
-    "id": "mb3geo-new-677",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Square Roots",
-    "question": "What is 3√2 × 2√8?",
-    "options": [
-      "12√10",
-      "24",
-      "6√16",
-      "8√6"
-    ],
-    "correctIndex": 1,
-    "explanation": "3×2=6; √2×√8=√16=4; 6×4=24."
   },
   {
     "id": "mb3geo-new-678",
@@ -20750,22 +20270,6 @@
     ],
     "correctIndex": 0,
     "explanation": "√a × √b = √(ab)."
-  },
-  {
-    "id": "mb3geo-new-689",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Square Roots",
-    "question": "What is √(16 × 25)?",
-    "options": [
-      "√41",
-      "20",
-      "80",
-      "4×5"
-    ],
-    "correctIndex": 1,
-    "explanation": "√400 = 20."
   },
   {
     "id": "mb3geo-new-690",
@@ -21072,22 +20576,6 @@
     "explanation": "If all values are distinct, there is no mode."
   },
   {
-    "id": "mb3geo-new-709",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Statistics",
-    "question": "Which measure is most affected by an outlier?",
-    "options": [
-      "Median",
-      "Mean",
-      "Mode",
-      "Range... no, mean"
-    ],
-    "correctIndex": 1,
-    "explanation": "The mean is most affected by extreme outliers."
-  },
-  {
     "id": "mb3geo-new-710",
     "subject": "math",
     "level": "MB3",
@@ -21118,22 +20606,6 @@
     ],
     "correctIndex": 3,
     "explanation": "IQR = Q3 - Q1, the range of the middle 50% of data."
-  },
-  {
-    "id": "mb3geo-new-712",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Statistics",
-    "question": "In a histogram, what does the height of each bar represent?",
-    "options": [
-      "Frequency",
-      "Class width",
-      "Relative frequency",
-      "Both A and C"
-    ],
-    "correctIndex": 0,
-    "explanation": "Bar height represents frequency of data in that interval."
   },
   {
     "id": "mb3geo-new-713",
@@ -21502,22 +20974,6 @@
     ],
     "correctIndex": 3,
     "explanation": "The IQR covers the middle 50% of data."
-  },
-  {
-    "id": "mb3geo-new-736",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Statistics",
-    "question": "The mean height of 4 students is 60 in. One more student (72 in) joins. New mean?",
-    "options": [
-      "62 in",
-      "60 in",
-      "64 in",
-      "66 in"
-    ],
-    "correctIndex": 0,
-    "explanation": "Total = 240+72 = 312; mean = 312/5 = 62.4 ≈ 62. Actually 62.4, nearest = 62.4."
   },
   {
     "id": "mb3geo-new-737",
@@ -21920,22 +21376,6 @@
     "explanation": "Add: 6x=18; x=3; y=14-12=2."
   },
   {
-    "id": "mb3geo-new-762",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Systems of Equations",
-    "question": "How many methods exist for solving a system of linear equations?",
-    "options": [
-      "Two",
-      "One",
-      "Three (graphing, substitution, elimination)",
-      "Four"
-    ],
-    "correctIndex": 2,
-    "explanation": "Graphing, substitution, and elimination are the three main methods."
-  },
-  {
     "id": "mb3geo-new-763",
     "subject": "math",
     "level": "MB3",
@@ -21966,22 +21406,6 @@
     ],
     "correctIndex": 0,
     "explanation": "5y=20; y=4. Solution: (0,4)."
-  },
-  {
-    "id": "mb3geo-new-765",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Systems of Equations",
-    "question": "A system of two linear equations in two variables has at most __ solution(s).",
-    "options": [
-      "2",
-      "1 (if not parallel)",
-      "3",
-      "Infinite always"
-    ],
-    "correctIndex": 1,
-    "explanation": "Two distinct non-parallel lines intersect at exactly one point."
   },
   {
     "id": "mb3geo-new-766",
@@ -22320,22 +21744,6 @@
     "explanation": "From eq1: y=8-2x. Sub: x+3(8-2x)=9; x+24-6x=9; -5x=-15; x=3; y=2."
   },
   {
-    "id": "mb3geo-new-787",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Systems of Equations",
-    "question": "Solve: 4x - 2y = 10 and 2x - y = 5",
-    "options": [
-      "(2.5, 0)",
-      "No solution",
-      "(5, 5)",
-      "Infinite solutions"
-    ],
-    "correctIndex": 3,
-    "explanation": "First eq is 2× second eq — same line, infinite solutions."
-  },
-  {
     "id": "mb3geo-new-788",
     "subject": "math",
     "level": "MB3",
@@ -22382,22 +21790,6 @@
     ],
     "correctIndex": 0,
     "explanation": "Add the equations: 3x = 15, so x = 5. Then 5 + 3y = 13, so 3y = 8 and y = 8/3. The solution is (5, 8/3)."
-  },
-  {
-    "id": "mb3geo-new-791",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Systems of Equations",
-    "question": "Solve: 9x + 3y = 21 and 3x + y = 7",
-    "options": [
-      "No solution",
-      "(7, 0)",
-      "(1, 4)",
-      "Infinite solutions"
-    ],
-    "correctIndex": 3,
-    "explanation": "First eq is 3× second — same line: infinite solutions."
   },
   {
     "id": "mb3geo-new-792",
@@ -22448,22 +21840,6 @@
     "explanation": "If one variable is isolated, substitution is most efficient."
   },
   {
-    "id": "mb3geo-new-795",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Systems of Equations",
-    "question": "Solve: 2x + 3y = 18 and 4x + 6y = 36",
-    "options": [
-      "(9, 0)",
-      "No solution",
-      "(3, 4)",
-      "Infinite solutions"
-    ],
-    "correctIndex": 3,
-    "explanation": "Second = 2× first: same line, infinite solutions."
-  },
-  {
     "id": "mb3geo-new-796",
     "subject": "math",
     "level": "MB3",
@@ -22494,22 +21870,6 @@
     ],
     "correctIndex": 1,
     "explanation": "To eliminate: make coefficients of one variable equal with opposite signs, then add."
-  },
-  {
-    "id": "mb3geo-new-798",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Systems of Equations",
-    "question": "Solve: y = -2x + 8 and 4x + 2y = 16",
-    "options": [
-      "No solution",
-      "(2, 4)",
-      "Infinite solutions",
-      "(4, 0)"
-    ],
-    "correctIndex": 2,
-    "explanation": "Substitute: 4x+2(-2x+8)=16; 4x-4x+16=16; 0=0 → infinite solutions."
   },
   {
     "id": "mb3geo-new-799",
@@ -23086,22 +22446,6 @@
     ],
     "correctIndex": 2,
     "explanation": "6s²=54; s=3; V=27 cm³."
-  },
-  {
-    "id": "mb3geo-new-835",
-    "subject": "math",
-    "level": "MB3",
-    "gradeRange": "Grades 6-8",
-    "topic": "Volume",
-    "question": "The volume of Earth is about 1.08 × 10¹² km³. Express this in cubic km.",
-    "options": [
-      "1.08 km³",
-      "1.08 × 10¹¹ km³",
-      "108 × 10¹⁰ km³",
-      "1,080,000,000,000 km³"
-    ],
-    "correctIndex": 3,
-    "explanation": "10¹² = 1 trillion; V = 1.08 trillion km³."
   },
   {
     "id": "mb3geo-new-836",
@@ -27504,22 +26848,6 @@
     "explanation": "1/3 is less because thirds are smaller pieces than halves."
   },
   {
-    "id": "mb1-bulk-261",
-    "subject": "math",
-    "level": "MB1",
-    "gradeRange": "Grades K-3",
-    "topic": "Fractions",
-    "question": "A pie has 6 equal slices. You eat 2. What fraction did you eat?",
-    "options": [
-      "1/3",
-      "1/6",
-      "2/3",
-      "2/6"
-    ],
-    "correctIndex": 3,
-    "explanation": "2 out of 6 slices = 2/6. (Also equal to 1/3, but 2/6 directly represents the situation.)"
-  },
-  {
     "id": "mb1-bulk-262",
     "subject": "math",
     "level": "MB1",
@@ -29212,7 +28540,7 @@
       "5",
       "3"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "12 ÷ 4 = 3 pieces."
   },
   {
@@ -29582,22 +28910,6 @@
     ],
     "correctIndex": 3,
     "explanation": "90 - 30 = 60 cm remaining."
-  },
-  {
-    "id": "mb1-bulk-391",
-    "subject": "math",
-    "level": "MB1",
-    "gradeRange": "Grades K-3",
-    "topic": "Measurement – Length",
-    "question": "Which is the best estimate for the length of a school bus?",
-    "options": [
-      "3 feet",
-      "40 feet",
-      "3 miles",
-      "30 feet"
-    ],
-    "correctIndex": 3,
-    "explanation": "A school bus is about 35 feet long, so 30 feet is the best estimate from these choices."
   },
   {
     "id": "mb1-bulk-392",
@@ -33840,22 +33152,6 @@
     "explanation": "In 265, the 6 is in the tens place. Its value is 60."
   },
   {
-    "id": "mb1-bulk-657",
-    "subject": "math",
-    "level": "MB1",
-    "gradeRange": "Grades K-3",
-    "topic": "Place Value",
-    "question": "How many ones are in 29?",
-    "options": [
-      "2",
-      "29",
-      "20",
-      "9"
-    ],
-    "correctIndex": 3,
-    "explanation": "29 has 9 in the ones place."
-  },
-  {
     "id": "mb1-bulk-658",
     "subject": "math",
     "level": "MB1",
@@ -34430,22 +33726,6 @@
     ],
     "correctIndex": 3,
     "explanation": "In 801, the 8 is in the hundreds place. Value = 800."
-  },
-  {
-    "id": "mb1-bulk-694",
-    "subject": "math",
-    "level": "MB1",
-    "gradeRange": "Grades K-3",
-    "topic": "Place Value",
-    "question": "In 360, how many tens are there?",
-    "options": [
-      "3",
-      "0",
-      "6",
-      "36"
-    ],
-    "correctIndex": 2,
-    "explanation": "In 360: 3 is in the hundreds place and 6 is in the tens place, so there are 6 tens."
   },
   {
     "id": "mb1-bulk-695",
@@ -37516,7 +36796,7 @@
       "1 each",
       "3 each (R2 left)"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "8 ÷ 3 = 2 remainder 2. Each gets 2 slices with 2 left over."
   },
   {
@@ -38350,22 +37630,6 @@
     ],
     "correctIndex": 1,
     "explanation": "2Q + Q = 90, 3Q = 90, Q = 30°. P = 2×30 = 60°."
-  },
-  {
-    "id": "mb2-bulk-39",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Angles",
-    "question": "Which pair of angles are supplementary?",
-    "options": [
-      "40° and 50°",
-      "35° and 145°",
-      "60° and 60°",
-      "45° and 135°"
-    ],
-    "correctIndex": 3,
-    "explanation": "45 + 135 = 180°, so they are supplementary. Note: 35+145=180 is also correct, but only option D (45+135) is listed correctly."
   },
   {
     "id": "mb2-bulk-40",
@@ -40704,22 +39968,6 @@
     "explanation": "1.2 × 0.04 = 0.048."
   },
   {
-    "id": "mb2-bulk-186",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Decimals",
-    "question": "The price of apples is $2.49 per kg. What is the cost of 3.5 kg?",
-    "options": [
-      "$8.72",
-      "$7.47",
-      "$8.47",
-      "$8.715"
-    ],
-    "correctIndex": 0,
-    "explanation": "2.49 × 3.5 = 8.715 ≈ $8.72 (to the nearest cent). Since the question expects exact: 2.49×3.5 = 8.715. The closest answer is $8.72."
-  },
-  {
     "id": "mb2-bulk-187",
     "subject": "math",
     "level": "MB2",
@@ -41200,22 +40448,6 @@
     "explanation": "Since 6 = 2 × 3, every number divisible by both 2 and 3 is also divisible by 6."
   },
   {
-    "id": "mb2-bulk-217",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Divisibility",
-    "question": "Which number is divisible by 11?",
-    "options": [
-      "12,342",
-      "12,354",
-      "13,431",
-      "12,244"
-    ],
-    "correctIndex": 2,
-    "explanation": "For 13,431: alternating digit sum = 1-3+4-3+1 = 0, which is divisible by 11."
-  },
-  {
     "id": "mb2-bulk-218",
     "subject": "math",
     "level": "MB2",
@@ -41246,22 +40478,6 @@
     ],
     "correctIndex": 1,
     "explanation": "5+2+5=12, and 12 is divisible by 3, so 525 is divisible by 3."
-  },
-  {
-    "id": "mb2-bulk-220",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Divisibility",
-    "question": "Which two-digit number is divisible by 2, 3, and 5?",
-    "options": [
-      "15",
-      "30",
-      "45",
-      "60"
-    ],
-    "correctIndex": 1,
-    "explanation": "30 is divisible by 2 (even), 3 (3+0=3), and 5 (ends in 0)."
   },
   {
     "id": "mb2-bulk-221",
@@ -41310,22 +40526,6 @@
     ],
     "correctIndex": 2,
     "explanation": "Ending in 00 means divisible by 100 = 4×25 = 2²×5². So divisible by 2, 4, 5, 10, 20, 25, 50, 100. Of the options, 2,4,5,10,25 all work."
-  },
-  {
-    "id": "mb2-bulk-224",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Divisibility",
-    "question": "Is 2,016 divisible by 8?",
-    "options": [
-      "No",
-      "No, 16÷8 has remainder",
-      "Yes, because 016÷8=2",
-      "Yes, because 16÷8=2"
-    ],
-    "correctIndex": 3,
-    "explanation": "For divisibility by 8, check last 3 digits: 016=16. 16÷8=2. So 2016 is divisible by 8."
   },
   {
     "id": "mb2-bulk-225",
@@ -41632,22 +40832,6 @@
     "explanation": "0 ÷ n = 0 with remainder 0 for any nonzero n. So yes, 0 is divisible by every nonzero integer."
   },
   {
-    "id": "mb2-bulk-244",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Divisibility",
-    "question": "Which 3-digit number is divisible by 2, 3, 5, and 9?",
-    "options": [
-      "360",
-      "270",
-      "450",
-      "630"
-    ],
-    "correctIndex": 1,
-    "explanation": "270: even ✓, 2+7+0=9 (div by 9 and 3) ✓, ends in 0 (div by 5) ✓."
-  },
-  {
     "id": "mb2-bulk-245",
     "subject": "math",
     "level": "MB2",
@@ -41776,38 +40960,6 @@
     "explanation": "1/3 = 2/6. 5/6 - 2/6 = 3/6 = 1/2."
   },
   {
-    "id": "mb2-bulk-253",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "What is 2/3 × 3/4?",
-    "options": [
-      "6/12",
-      "1/2",
-      "5/7",
-      "2/7"
-    ],
-    "correctIndex": 1,
-    "explanation": "(2×3)/(3×4) = 6/12 = 1/2."
-  },
-  {
-    "id": "mb2-bulk-254",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "What is 3/4 ÷ 1/2?",
-    "options": [
-      "3/8",
-      "3/2",
-      "6/4",
-      "1/2"
-    ],
-    "correctIndex": 1,
-    "explanation": "3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 3/2."
-  },
-  {
     "id": "mb2-bulk-255",
     "subject": "math",
     "level": "MB2",
@@ -41934,22 +41086,6 @@
     ],
     "correctIndex": 0,
     "explanation": "Borrow: 4 1/4 = 3 5/4. 3 5/4 - 1 3/4 = 2 2/4 = 2 1/2."
-  },
-  {
-    "id": "mb2-bulk-263",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "What is 2/3 × 9?",
-    "options": [
-      "18/3",
-      "6",
-      "9/3",
-      "2/27"
-    ],
-    "correctIndex": 1,
-    "explanation": "2/3 × 9 = 18/3 = 6."
   },
   {
     "id": "mb2-bulk-264",
@@ -42094,38 +41230,6 @@
     ],
     "correctIndex": 1,
     "explanation": "1 1/2 = 3/2. 2 2/3 = 8/3. (3/2)×(8/3) = 24/6 = 4."
-  },
-  {
-    "id": "mb2-bulk-273",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "Sam has 3/4 kg of nuts and buys 1/3 kg more. How many kg does he have?",
-    "options": [
-      "4/7 kg",
-      "1 1/12 kg",
-      "13/12 kg",
-      "1 1/4 kg"
-    ],
-    "correctIndex": 1,
-    "explanation": "3/4+1/3: LCD=12. 9/12+4/12=13/12=1 1/12 kg."
-  },
-  {
-    "id": "mb2-bulk-274",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "What is 5/8 × 4/15?",
-    "options": [
-      "20/120",
-      "1/6",
-      "5/30",
-      "4/24"
-    ],
-    "correctIndex": 1,
-    "explanation": "(5×4)/(8×15) = 20/120 = 1/6."
   },
   {
     "id": "mb2-bulk-275",
@@ -42368,22 +41472,6 @@
     "explanation": "4 ÷ (1/2) = 4 × 2 = 8 halves."
   },
   {
-    "id": "mb2-bulk-290",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "What is 2/5 × 5/6 × 3/4?",
-    "options": [
-      "1/4",
-      "1/2",
-      "30/120",
-      "1/3"
-    ],
-    "correctIndex": 0,
-    "explanation": "(2×5×3)/(5×6×4) = 30/120 = 1/4."
-  },
-  {
     "id": "mb2-bulk-291",
     "subject": "math",
     "level": "MB2",
@@ -42478,22 +41566,6 @@
     ],
     "correctIndex": 1,
     "explanation": "LCD=6. 3/6+2/6+1/6=6/6=1."
-  },
-  {
-    "id": "mb2-bulk-297",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Fractions",
-    "question": "What is 9 × 2/3?",
-    "options": [
-      "6",
-      "18/3",
-      "18",
-      "2/27"
-    ],
-    "correctIndex": 0,
-    "explanation": "9 × 2/3 = 18/3 = 6."
   },
   {
     "id": "mb2-bulk-298",
@@ -44400,22 +43472,6 @@
     "explanation": "Multiply: 6×3=18. Divide: 10÷2=5. Subtract: 18-5=13."
   },
   {
-    "id": "mb2-bulk-417",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Order of Operations",
-    "question": "Which expression equals 20? Choose the correct one.",
-    "options": [
-      "2 + 3 × 4",
-      "(2 + 3) × 4",
-      "8 × 3 - 4",
-      "10 ÷ 2 + 15"
-    ],
-    "correctIndex": 1,
-    "explanation": "(2+3)×4 = 5×4 = 20."
-  },
-  {
     "id": "mb2-bulk-418",
     "subject": "math",
     "level": "MB2",
@@ -45408,22 +44464,6 @@
     "explanation": "20% of n = 8. n = 8 ÷ 0.20 = 40 students."
   },
   {
-    "id": "mb2-bulk-480",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Percentages",
-    "question": "A sweater is sold for $54 after a 10% price increase. What was the original price?",
-    "options": [
-      "$49",
-      "$45",
-      "$48",
-      "$50"
-    ],
-    "correctIndex": 0,
-    "explanation": "110% of original = $54. Original = $54 ÷ 1.10 ≈ $49.09 ≈ $49."
-  },
-  {
     "id": "mb2-bulk-481",
     "subject": "math",
     "level": "MB2",
@@ -46224,22 +45264,6 @@
     "explanation": "A number with exactly two factors (1 and itself) is by definition a prime number."
   },
   {
-    "id": "mb2-bulk-531",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Prime Numbers",
-    "question": "Which group contains only prime numbers?",
-    "options": [
-      "2, 3, 5, 7, 9",
-      "2, 3, 5, 7, 11",
-      "3, 5, 7, 9, 11",
-      "2, 5, 7, 11, 13"
-    ],
-    "correctIndex": 3,
-    "explanation": "2, 5, 7, 11, 13 are all prime. 9=3×3 is in option A and C. Option B has all prime (11 is prime). Both B and D work, but D is unambiguous."
-  },
-  {
     "id": "mb2-bulk-532",
     "subject": "math",
     "level": "MB2",
@@ -46270,22 +45294,6 @@
     ],
     "correctIndex": 0,
     "explanation": "41 is prime. 45=9×5, 48=16×3, 49=7×7."
-  },
-  {
-    "id": "mb2-bulk-534",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Prime Numbers",
-    "question": "What is the prime factorization of 50?",
-    "options": [
-      "5×10",
-      "2×5²",
-      "2×25",
-      "5²×2"
-    ],
-    "correctIndex": 1,
-    "explanation": "50=2×25=2×5². Same as option D, but standard form: 2×5²."
   },
   {
     "id": "mb2-bulk-535",
@@ -46494,22 +45502,6 @@
     ],
     "correctIndex": 1,
     "explanation": "210=2×3×5×7. Largest prime factor is 7."
-  },
-  {
-    "id": "mb2-bulk-548",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Prime Numbers",
-    "question": "Which of the following can be expressed as the sum of two primes?",
-    "options": [
-      "14",
-      "15",
-      "17",
-      "19"
-    ],
-    "correctIndex": 0,
-    "explanation": "14 = 3+11 = 7+7. Both pairs are prime. (15=2+13 ✓, 17=prime itself not sum of 2 primes simply, 14 simplest example)"
   },
   {
     "id": "mb2-bulk-549",
@@ -47440,22 +46432,6 @@
     "explanation": "Hundredths digit is 7 ≥ 5, so round up: 12.4."
   },
   {
-    "id": "mb2-bulk-607",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Rounding Decimals",
-    "question": "Round 9.995 to the nearest hundredth.",
-    "options": [
-      "9.99",
-      "10.00",
-      "9.90",
-      "10"
-    ],
-    "correctIndex": 1,
-    "explanation": "Thousandths digit is 5, so round up hundredths: 9.995 → 10.00."
-  },
-  {
     "id": "mb2-bulk-608",
     "subject": "math",
     "level": "MB2",
@@ -47888,22 +46864,6 @@
     "explanation": "2.04 has a hundredths digit of 4, so it rounds down to 2.0. 1.94 rounds to 1.9, 1.05 rounds to 1.1 and 2.15 rounds to 2.2."
   },
   {
-    "id": "mb2-bulk-635",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Rounding Decimals",
-    "question": "Round 8.095 to the nearest hundredth.",
-    "options": [
-      "8.09",
-      "8.10",
-      "8.0",
-      "8.1"
-    ],
-    "correctIndex": 1,
-    "explanation": "Thousandths digit is 5 ≥ 5, round up: 8.10."
-  },
-  {
     "id": "mb2-bulk-636",
     "subject": "math",
     "level": "MB2",
@@ -47918,22 +46878,6 @@
     ],
     "correctIndex": 1,
     "explanation": "$3.47→$3, $2.89→$3, $1.73→$2. Estimate: $3+$3+$2=$8."
-  },
-  {
-    "id": "mb2-bulk-637",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Rounding Decimals",
-    "question": "Round 0.9999 to the nearest thousandth.",
-    "options": [
-      "0.999",
-      "1.000",
-      "0.9",
-      "1"
-    ],
-    "correctIndex": 1,
-    "explanation": "Ten-thousandths digit is 9 ≥ 5, round up: 0.9999 → 1.000."
   },
   {
     "id": "mb2-bulk-638",
@@ -48032,22 +46976,6 @@
     "explanation": "5.7 rounds to 6 and 4.3 rounds to 4, so the estimate is 6 × 4 = 24."
   },
   {
-    "id": "mb2-bulk-644",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Rounding Decimals",
-    "question": "Round 29.999 to the nearest tenth.",
-    "options": [
-      "29.9",
-      "30.0",
-      "29.99",
-      "30"
-    ],
-    "correctIndex": 1,
-    "explanation": "Hundredths=9 ≥ 5, round up tenths: 29.999 → 30.0."
-  },
-  {
     "id": "mb2-bulk-645",
     "subject": "math",
     "level": "MB2",
@@ -48094,22 +47022,6 @@
     ],
     "correctIndex": 1,
     "explanation": "Tenths digit is 5 ≥ 5, round up: 8."
-  },
-  {
-    "id": "mb2-bulk-648",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Rounding Decimals",
-    "question": "Round 3.9999 to the nearest hundredth.",
-    "options": [
-      "3.99",
-      "4.00",
-      "3.9",
-      "4"
-    ],
-    "correctIndex": 1,
-    "explanation": "Thousandths=9 ≥ 5, round up hundredths: 3.9999 → 4.00."
   },
   {
     "id": "mb2-bulk-649",
@@ -48350,22 +47262,6 @@
     ],
     "correctIndex": 1,
     "explanation": "Perimeter = 3 × 9 = 27 cm."
-  },
-  {
-    "id": "mb2-bulk-664",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Triangles",
-    "question": "An exterior angle of a triangle is 110°. The adjacent interior angle is 70°. What are the other two interior angles?",
-    "options": [
-      "70° and 40°",
-      "55° and 55°",
-      "60° and 50°",
-      "40° and 70°"
-    ],
-    "correctIndex": 2,
-    "explanation": "The exterior angle = sum of the two non-adjacent interior angles. 110° = x + y. Also x + y + 70° = 180°, so x+y=110°. One arrangement: 60° and 50°."
   },
   {
     "id": "mb2-bulk-665",
@@ -48734,22 +47630,6 @@
     ],
     "correctIndex": 2,
     "explanation": "The hypotenuse is always the longest side of a right triangle, as it is opposite the largest angle (90°)."
-  },
-  {
-    "id": "mb2-bulk-688",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Triangles",
-    "question": "A triangle with sides 10, 10, and 14: what is the area if the height from the 14-cm base is 6 cm?",
-    "options": [
-      "42 cm²",
-      "60 cm²",
-      "84 cm²",
-      "120 cm²"
-    ],
-    "correctIndex": 0,
-    "explanation": "Area = ½ × 14 × 6 = 42 cm²."
   },
   {
     "id": "mb2-bulk-689",
@@ -49792,22 +48672,6 @@
     "explanation": "Total pencils = 15×24 = 360. Per student = 360÷360 = 1."
   },
   {
-    "id": "mb2-bulk-754",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Word Problems",
-    "question": "A pool is filled at 400 liters per hour. After 2.5 hours, it has 1200 liters. How many more hours to fill it to 2600 liters?",
-    "options": [
-      "3 hours",
-      "3.5 hours",
-      "4 hours",
-      "4.5 hours"
-    ],
-    "correctIndex": 1,
-    "explanation": "Need 2600-1200=1400 more liters. Time=1400÷400=3.5 hours."
-  },
-  {
     "id": "mb2-bulk-755",
     "subject": "math",
     "level": "MB2",
@@ -50398,22 +49262,6 @@
     ],
     "correctIndex": 0,
     "explanation": "Week1=x, Week2=2x, Week3=2x, Week4=x. Total: x+2x+2x+x=6x=480. x=80."
-  },
-  {
-    "id": "mb2-bulk-792",
-    "subject": "math",
-    "level": "MB2",
-    "gradeRange": "Grades 4-5",
-    "topic": "Word Problems",
-    "question": "A cyclist rides at 15 km/h. A runner runs at 5 km/h. They start at the same point. After 2 hours, how far apart are they?",
-    "options": [
-      "10 km",
-      "20 km",
-      "30 km",
-      "40 km"
-    ],
-    "correctIndex": 1,
-    "explanation": "Cyclist: 15×2=30 km. Runner: 5×2=10 km. Distance apart=30-10=20 km."
   },
   {
     "id": "mb2-bulk-793",
@@ -57374,5 +56222,677 @@
     ],
     "correctIndex": 2,
     "explanation": "The full tank is π x 4 x 5 = 20π. Three quarters of that is 15π m³."
+  },
+  {
+    "id": "mat-n428",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "Which number makes this true: 7/8 = ?/32",
+    "options": [
+      "31",
+      "24",
+      "35",
+      "28"
+    ],
+    "correctIndex": 3,
+    "explanation": "8 x 4 = 32, so multiply the top by 4 as well: 7 x 4 = 28."
+  },
+  {
+    "id": "mat-n429",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "Which statement is true?",
+    "options": [
+      "7/12 > 5/8",
+      "7/12 = 5/8",
+      "7/12 < 5/8",
+      "7/12 > 3/4"
+    ],
+    "correctIndex": 2,
+    "explanation": "With a denominator of 24, 7/12 = 14/24 and 5/8 = 15/24. Since 14/24 is less than 15/24, 7/12 < 5/8."
+  },
+  {
+    "id": "mat-n430",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "What is 2/9 + 1/6?",
+    "options": [
+      "7/18",
+      "3/15",
+      "1/3",
+      "5/18"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use a common denominator of 18: 2/9 = 4/18 and 1/6 = 3/18. Then 4/18 + 3/18 = 7/18."
+  },
+  {
+    "id": "mat-n431",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "What is 2 3/5 + 1 4/5?",
+    "options": [
+      "3 2/5",
+      "4 1/5",
+      "3 7/10",
+      "4 2/5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Add the wholes: 2 + 1 = 3. Add the fractions: 3/5 + 4/5 = 7/5 = 1 2/5. So the total is 3 + 1 2/5 = 4 2/5."
+  },
+  {
+    "id": "mat-n432",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "What is the difference between 3/4 of 20 and 2/3 of 18?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "27"
+    ],
+    "correctIndex": 1,
+    "explanation": "3/4 of 20 is 15, and 2/3 of 18 is 12. The difference is 15 - 12 = 3."
+  },
+  {
+    "id": "mat-n433",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "Which of these fractions is already in simplest form?",
+    "options": [
+      "14/21",
+      "10/25",
+      "15/28",
+      "21/35"
+    ],
+    "correctIndex": 2,
+    "explanation": "14/21 can be divided by 7, 10/25 by 5, and 21/35 by 7. 15 = 3 x 5 and 28 = 2 x 2 x 7 share no factor except 1, so 15/28 is in simplest form."
+  },
+  {
+    "id": "mat-n434",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "Write 2 10/15 in simplest form.",
+    "options": [
+      "2 2/3",
+      "2 1/3",
+      "2 3/4",
+      "3 2/3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keep the whole number 2 and divide the top and bottom of 10/15 by 5 to get 2/3. So 2 10/15 = 2 2/3."
+  },
+  {
+    "id": "mat-n435",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "Which fraction is closest to 1/2?",
+    "options": [
+      "3/10",
+      "5/8",
+      "4/7",
+      "1/6"
+    ],
+    "correctIndex": 2,
+    "explanation": "4/7 is 1/14 more than 1/2, and 5/8 is 1/8 more than 1/2. 3/10 is 1/5 less and 1/6 is 1/3 less, so 4/7 is the closest."
+  },
+  {
+    "id": "mat-n436",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Fractions",
+    "question": "What is 11/12 - 2/3?",
+    "options": [
+      "3/4",
+      "1/4",
+      "1/3",
+      "5/12"
+    ],
+    "correctIndex": 1,
+    "explanation": "2/3 = 8/12, so 11/12 - 8/12 = 3/12, which simplifies to 1/4."
+  },
+  {
+    "id": "mat-n437",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "What is the sum of the two smallest prime numbers that are greater than 20?",
+    "options": [
+      "50",
+      "52",
+      "54",
+      "56"
+    ],
+    "correctIndex": 1,
+    "explanation": "The primes after 20 are 23 and 29, since 21, 22, 24, 25, 26, 27 and 28 are all composite. 23 + 29 = 52."
+  },
+  {
+    "id": "mat-n438",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Prime Numbers",
+    "question": "How many different factor pairs does 24 have?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "The factor pairs are 1 x 24, 2 x 12, 3 x 8 and 4 x 6. That makes 4 pairs."
+  },
+  {
+    "id": "mat-n439",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "Gum costs $1.19 a pack. If you round the price to the nearest ten cents, what is the estimated cost of 5 packs?",
+    "options": [
+      "$6.00",
+      "$5.00",
+      "$5.95",
+      "$6.50"
+    ],
+    "correctIndex": 0,
+    "explanation": "$1.19 rounds to $1.20 to the nearest ten cents. Then 5 x $1.20 = $6.00."
+  },
+  {
+    "id": "mat-n440",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "What is 0.0951 rounded to the nearest tenth?",
+    "options": [
+      "0.0",
+      "0.09",
+      "0.1",
+      "1.0"
+    ],
+    "correctIndex": 2,
+    "explanation": "The hundredths digit is 9, which is 5 or more, so the tenths digit rounds up from 0 to 1. The answer is 0.1."
+  },
+  {
+    "id": "mat-n441",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "What is 63.499 rounded to the nearest whole number?",
+    "options": [
+      "64",
+      "63",
+      "63.5",
+      "60"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only the tenths digit decides this. It is 4, which is less than 5, so 63.499 rounds down to 63."
+  },
+  {
+    "id": "mat-n442",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Rounding Decimals",
+    "question": "What is 12.0049 rounded to the nearest hundredth?",
+    "options": [
+      "12.01",
+      "12.10",
+      "12.05",
+      "12.00"
+    ],
+    "correctIndex": 3,
+    "explanation": "The hundredths digit is 0 and the next digit is 4, which is less than 5. So it rounds down to 12.00."
+  },
+  {
+    "id": "mat-n443",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which digit can replace the box so that the number 5□2 is divisible by 6?",
+    "options": [
+      "0",
+      "3",
+      "5",
+      "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "The number is even, so it only needs to be divisible by 3. With 5, the digit sum is 5 + 5 + 2 = 12, which is divisible by 3. The digits 0, 3 and 7 give sums of 7, 10 and 14."
+  },
+  {
+    "id": "mat-n444",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "A number is divisible by both 4 and 6. Which of these numbers must also divide it?",
+    "options": [
+      "8",
+      "18",
+      "24",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "The smallest number divisible by both 4 and 6 is 12, so every such number is a multiple of 12. For example, 12 is divisible by 4 and 6 but not by 8, 18 or 24."
+  },
+  {
+    "id": "mat-n445",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "How many of these numbers are divisible by 9: 135, 246, 378, 450, 512?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "The digit sums are 9, 12, 18, 9 and 8. Only 135, 378 and 450 have digit sums divisible by 9, so the count is 3."
+  },
+  {
+    "id": "mat-n446",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "What is the largest factor of 45 that is smaller than 45?",
+    "options": [
+      "15",
+      "9",
+      "22",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "The factors of 45 are 1, 3, 5, 9, 15 and 45. The largest one below 45 is 15. 22 is not a factor of 45."
+  },
+  {
+    "id": "mat-n447",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "Which of these numbers is NOT divisible by 4?",
+    "options": [
+      "316",
+      "826",
+      "524",
+      "712"
+    ],
+    "correctIndex": 1,
+    "explanation": "Check the last two digits. 16, 24 and 12 are all divisible by 4, but 26 is not, so 826 is not divisible by 4."
+  },
+  {
+    "id": "mat-n448",
+    "subject": "math",
+    "level": "MB2",
+    "gradeRange": "Grades 4-5",
+    "topic": "Divisibility",
+    "question": "What is the smallest 4-digit number that is divisible by both 5 and 9?",
+    "options": [
+      "1008",
+      "1040",
+      "1035",
+      "1080"
+    ],
+    "correctIndex": 2,
+    "explanation": "A number divisible by 5 and 9 is a multiple of 45. 45 x 22 = 990 is too small and 45 x 23 = 1035 is the first 4-digit multiple. 1008 is not divisible by 5, 1040 is not divisible by 9, and 1080 is larger."
+  },
+  {
+    "id": "mat-n449",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "What is the cube root of 216?",
+    "options": [
+      "8",
+      "6",
+      "12",
+      "36"
+    ],
+    "correctIndex": 1,
+    "explanation": "6 × 6 × 6 = 36 × 6 = 216, so the cube root of 216 is 6."
+  },
+  {
+    "id": "mat-n450",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "Simplify √45.",
+    "options": [
+      "5√3",
+      "9√5",
+      "3√5",
+      "15√3"
+    ],
+    "correctIndex": 2,
+    "explanation": "45 = 9 × 5, so √45 = √9 × √5 = 3√5."
+  },
+  {
+    "id": "mat-n451",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Square Roots",
+    "question": "Which whole number is closest to √140?",
+    "options": [
+      "10",
+      "11",
+      "14",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "11² = 121 and 12² = 144. Since 140 is very close to 144, √140 is about 11.8, which is closest to 12."
+  },
+  {
+    "id": "mat-n452",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A right triangle has legs of 15 and 20. What is the length of the hypotenuse?",
+    "options": [
+      "25",
+      "35",
+      "30",
+      "18"
+    ],
+    "correctIndex": 0,
+    "explanation": "15² + 20² = 225 + 400 = 625, and √625 = 25."
+  },
+  {
+    "id": "mat-n453",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A right triangle has a hypotenuse of 41 and one leg of 9. What is the length of the other leg?",
+    "options": [
+      "32",
+      "40",
+      "38",
+      "50"
+    ],
+    "correctIndex": 1,
+    "explanation": "The other leg is √(41² − 9²) = √(1681 − 81) = √1600 = 40."
+  },
+  {
+    "id": "mat-n454",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A right triangle has a hypotenuse of 35 and one leg of 21. What is the other leg?",
+    "options": [
+      "14",
+      "56",
+      "28",
+      "24"
+    ],
+    "correctIndex": 2,
+    "explanation": "35² − 21² = 1225 − 441 = 784, and √784 = 28."
+  },
+  {
+    "id": "mat-n455",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "What is the distance between the points (2, -1) and (7, 11)?",
+    "options": [
+      "17",
+      "12",
+      "11",
+      "13"
+    ],
+    "correctIndex": 3,
+    "explanation": "The horizontal change is 5 and the vertical change is 12. The distance is √(5² + 12²) = √169 = 13."
+  },
+  {
+    "id": "mat-n456",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A ladder must reach a window that is 15 ft above the ground. The base of the ladder is placed 8 ft from the wall. How long must the ladder be?",
+    "options": [
+      "17 ft",
+      "23 ft",
+      "7 ft",
+      "16 ft"
+    ],
+    "correctIndex": 0,
+    "explanation": "The ladder is the hypotenuse: √(15² + 8²) = √(225 + 64) = √289 = 17 ft."
+  },
+  {
+    "id": "mat-n457",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A triangle has sides of length 6, 7 and 9. What kind of triangle is it?",
+    "options": [
+      "Right",
+      "Acute",
+      "Obtuse",
+      "Not a triangle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Compare the two shorter sides squared with the longest side squared: 6² + 7² = 36 + 49 = 85, which is greater than 9² = 81. So the largest angle is less than 90 degrees and the triangle is acute."
+  },
+  {
+    "id": "mat-n458",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A rectangle is 9 cm wide and has a diagonal of 15 cm. What is its perimeter?",
+    "options": [
+      "21 cm",
+      "48 cm",
+      "42 cm",
+      "36 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "The length is √(15² − 9²) = √(225 − 81) = √144 = 12 cm. The perimeter is 2 × (9 + 12) = 42 cm."
+  },
+  {
+    "id": "mat-n459",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A boat sails 16 km west and then 12 km south. How far is it from where it started?",
+    "options": [
+      "28 km",
+      "14 km",
+      "4 km",
+      "20 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "The two legs are at a right angle, so the distance is √(16² + 12²) = √(256 + 144) = √400 = 20 km."
+  },
+  {
+    "id": "mat-n460",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "(12, 35, c) is a Pythagorean triple with c as the largest number. What is c?",
+    "options": [
+      "37",
+      "36",
+      "47",
+      "38"
+    ],
+    "correctIndex": 0,
+    "explanation": "c² = 12² + 35² = 144 + 1225 = 1369, and 37 × 37 = 1369, so c = 37."
+  },
+  {
+    "id": "mat-n461",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A right triangle has a hypotenuse of 13 and one leg of 12. What is its area?",
+    "options": [
+      "60",
+      "30",
+      "78",
+      "65"
+    ],
+    "correctIndex": 1,
+    "explanation": "The other leg is √(13² − 12²) = √25 = 5. The area is (1/2) × 12 × 5 = 30."
+  },
+  {
+    "id": "mat-n462",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A 24 m tall pole is held up by a straight wire fixed to the top of the pole and to the ground 10 m from its base. How long is the wire?",
+    "options": [
+      "34 m",
+      "14 m",
+      "26 m",
+      "22 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "The wire is the hypotenuse: √(24² + 10²) = √(576 + 100) = √676 = 26 m."
+  },
+  {
+    "id": "mat-n463",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A baseball diamond is a square with sides of 90 ft. Using √2 ≈ 1.414, about how far is it in a straight line from home plate to second base, to the nearest foot?",
+    "options": [
+      "180 ft",
+      "135 ft",
+      "120 ft",
+      "127 ft"
+    ],
+    "correctIndex": 3,
+    "explanation": "Home to second base is the diagonal of the square, which is 90 × √2 ≈ 90 × 1.414 ≈ 127 ft."
+  },
+  {
+    "id": "mat-n464",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Pythagorean Theorem",
+    "question": "A carpenter marks 60 cm along one edge of a corner and 80 cm along the other edge. How far apart should the two marks be if the corner is exactly a right angle?",
+    "options": [
+      "100 cm",
+      "140 cm",
+      "70 cm",
+      "120 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "For a right angle, the distance between the marks is √(60² + 80²) = √(3600 + 6400) = √10000 = 100 cm."
+  },
+  {
+    "id": "mat-n465",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Solve the system 2x + y = 11 and 3x - y = 9. What is the solution (x, y)?",
+    "options": [
+      "(3, 4)",
+      "(4, 3)",
+      "(5, 1)",
+      "(2, 7)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adding the equations gives 5x = 20, so x = 4. Then y = 11 - 2(4) = 3. Check: 3(4) - 3 = 9."
+  },
+  {
+    "id": "mat-n466",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Solve the system x = 2y - 1 and 3x + 2y = 13. What is x?",
+    "options": [
+      "1",
+      "5",
+      "3",
+      "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "Substitute x = 2y - 1 into the second equation: 3(2y - 1) + 2y = 13, so 8y - 3 = 13 and y = 2. Then x = 2(2) - 1 = 3."
+  },
+  {
+    "id": "mat-n467",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Two numbers have a sum of 31 and a difference of 9. What is the larger number?",
+    "options": [
+      "22",
+      "18",
+      "25",
+      "20"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let the numbers be x and y. Adding x + y = 31 and x - y = 9 gives 2x = 40, so x = 20. The other number is 11."
+  },
+  {
+    "id": "mat-n468",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "Two sandwiches and three juices cost $12. Three sandwiches and one juice cost $11. How much does one juice cost?",
+    "options": [
+      "$2.00",
+      "$1.50",
+      "$2.50",
+      "$3.00"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let s be the sandwich price and j the juice price. From 3s + j = 11, j = 11 - 3s. Then 2s + 3(11 - 3s) = 12 gives 33 - 7s = 12, so s = 3 and j = 2."
+  },
+  {
+    "id": "mat-n469",
+    "subject": "math",
+    "level": "MB3",
+    "gradeRange": "Grades 6-8",
+    "topic": "Systems of Equations",
+    "question": "A farm has chickens and cows. Together they have 20 heads and 56 legs. How many cows are there?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let c be chickens and w be cows. c + w = 20 and 2c + 4w = 56. Doubling the first equation gives 2c + 2w = 40, and subtracting gives 2w = 16, so w = 8."
   }
 ]
