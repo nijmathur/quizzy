@@ -7566,5 +7566,1589 @@
     ],
     "correctIndex": 1,
     "explanation": "'Magn' (large) + '-ify' (make) = to make something appear larger."
+  },
+  {
+    "id": "voc-n1",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'The new classroom was so spacious that all thirty desks fit with room left over for a reading corner.' What does 'spacious' mean?",
+    "options": [
+      "Having a lot of room",
+      "Very dark",
+      "Very noisy",
+      "Too small"
+    ],
+    "correctIndex": 0,
+    "explanation": "All the desks fit and there was still room left over, so spacious means having plenty of room."
+  },
+  {
+    "id": "voc-n2",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'It was scorching at noon, and the sand burned our feet so we ran to the water.' What does 'scorching' mean?",
+    "options": [
+      "Very wet",
+      "Extremely hot",
+      "Slightly cool",
+      "Very windy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The sand burned their feet, which is a clue that the day was extremely hot."
+  },
+  {
+    "id": "voc-n3",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'The table was sturdy, and even when four children climbed on it, it did not wobble.' What does 'sturdy' mean?",
+    "options": [
+      "Old and worn out",
+      "Colorful",
+      "Strong and solid",
+      "Light and thin"
+    ],
+    "correctIndex": 2,
+    "explanation": "The table held four children without wobbling, so sturdy means strong and solid."
+  },
+  {
+    "id": "voc-n4",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'Mia felt anxious before the spelling bee; her hands shook and her stomach felt full of butterflies.' What does 'anxious' mean?",
+    "options": [
+      "Bored",
+      "Sleepy",
+      "Proud",
+      "Worried and nervous"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shaking hands and a fluttery stomach are signs of feeling worried and nervous."
+  },
+  {
+    "id": "voc-n5",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'Apples were plentiful this year; every tree was loaded with fruit and the baskets overflowed.' What does 'plentiful' mean?",
+    "options": [
+      "Available in large amounts",
+      "Hard to find",
+      "Very sweet",
+      "Old and rotten"
+    ],
+    "correctIndex": 0,
+    "explanation": "Loaded trees and overflowing baskets show that there were a lot of apples."
+  },
+  {
+    "id": "voc-n6",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'Late for the bus, Omar hastily threw his books into his bag and dashed out the door.' What does 'hastily' mean?",
+    "options": [
+      "Slowly",
+      "Quickly",
+      "Carefully",
+      "Quietly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Omar was late and dashed out, so he threw his books in quickly."
+  },
+  {
+    "id": "voc-n7",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'The house had been abandoned; its windows were broken, weeds filled the yard, and nobody had lived there for years.' What does 'abandoned' mean?",
+    "options": [
+      "Newly built",
+      "Brightly painted",
+      "Left empty and unused",
+      "Full of visitors"
+    ],
+    "correctIndex": 2,
+    "explanation": "Broken windows, weeds and no one living there show that the house was left empty."
+  },
+  {
+    "id": "voc-n8",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'Her room was tidy: the books were lined up on the shelf, the bed was made, and no clothes were on the floor.' What does 'tidy' mean?",
+    "options": [
+      "Dirty",
+      "Crowded",
+      "Small",
+      "Neat and in order"
+    ],
+    "correctIndex": 3,
+    "explanation": "Books lined up, a made bed and a clear floor are all signs of a neat room."
+  },
+  {
+    "id": "voc-n9",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'The hungry wolf cubs began to devour the meat, and in only a few minutes it was all gone.' What does 'devour' mean?",
+    "options": [
+      "Eat quickly and hungrily",
+      "Carry away",
+      "Hide",
+      "Smell"
+    ],
+    "correctIndex": 0,
+    "explanation": "The cubs were hungry and the meat was gone in minutes, so devour means to eat quickly and hungrily."
+  },
+  {
+    "id": "voc-n10",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'The cunning fox tricked the crow into dropping its cheese by praising the crow's singing.' What does 'cunning' mean?",
+    "options": [
+      "Clumsy",
+      "Clever at tricking others",
+      "Friendly",
+      "Lazy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The fox used a trick to get the cheese, so cunning means clever at tricking others."
+  },
+  {
+    "id": "voc-n11",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'During the drought, no rain fell for months, the river dried up, and the farmers' crops died.' What does 'drought' mean?",
+    "options": [
+      "A heavy storm",
+      "A strong wind",
+      "A long time with no rain",
+      "A flood"
+    ],
+    "correctIndex": 2,
+    "explanation": "No rain for months and a dried-up river are clues that a drought is a long time without rain."
+  },
+  {
+    "id": "voc-n12",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Context Clues",
+    "question": "Read the sentence: 'The two teams were rivals, and each one wanted to beat the other to win the trophy.' What does 'rivals' mean?",
+    "options": [
+      "Close friends",
+      "Brothers",
+      "Relatives",
+      "People who compete against each other"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each team wanted to beat the other, so rivals are people or teams who compete against each other."
+  },
+  {
+    "id": "voc-n13",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'Dad will season the soup with a little salt and pepper,' what does the word 'season' mean?",
+    "options": [
+      "To add flavor to food",
+      "A part of the year",
+      "A set of TV shows",
+      "To make colder"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salt and pepper are added to soup for flavor, so season here means to add flavor to food."
+  },
+  {
+    "id": "voc-n14",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'Grandpa wears a gold watch on his wrist,' what does the word 'watch' mean?",
+    "options": [
+      "To look at something carefully",
+      "A small clock worn on the wrist",
+      "To take care of someone",
+      "A long wait"
+    ],
+    "correctIndex": 1,
+    "explanation": "The watch is worn on the wrist, so it is a small clock."
+  },
+  {
+    "id": "voc-n15",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'Please park the car beside the green fence,' what does the word 'park' mean?",
+    "options": [
+      "A grassy place to play",
+      "To drive very fast",
+      "To stop and leave a vehicle in one place",
+      "To wash a car"
+    ],
+    "correctIndex": 2,
+    "explanation": "You park a car by stopping it and leaving it in a spot, such as beside a fence."
+  },
+  {
+    "id": "voc-n16",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'Press down firmly to seal the envelope before you mail it,' what does the word 'seal' mean?",
+    "options": [
+      "A sea animal with flippers",
+      "To open wide",
+      "A mark on a coin",
+      "To close tightly"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pressing down on an envelope closes it tightly, so seal means to close tightly."
+  },
+  {
+    "id": "voc-n17",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'She joined the chess club after school,' what does the word 'club' mean?",
+    "options": [
+      "A group of people who meet for a shared interest",
+      "A heavy stick",
+      "One of the suits in a deck of cards",
+      "A small shop"
+    ],
+    "correctIndex": 0,
+    "explanation": "People join a chess club to play chess together, so club means a group with a shared interest."
+  },
+  {
+    "id": "voc-n18",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'The coin sat in the palm of my hand,' what does the word 'palm' mean?",
+    "options": [
+      "A tree with large leaves",
+      "The inside surface of the hand",
+      "A kind of fruit",
+      "The back of the hand"
+    ],
+    "correctIndex": 1,
+    "explanation": "A coin can rest on the flat inside of the hand, which is called the palm."
+  },
+  {
+    "id": "voc-n19",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'I will train my puppy to sit and stay,' what does the word 'train' mean?",
+    "options": [
+      "A vehicle that runs on tracks",
+      "To feed",
+      "To teach with practice",
+      "To wash"
+    ],
+    "correctIndex": 2,
+    "explanation": "Teaching a puppy to sit and stay takes practice, so train here means to teach."
+  },
+  {
+    "id": "voc-n20",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'We pulled a bucket of cool water up from the well,' what does the word 'well' mean?",
+    "options": [
+      "In a good way",
+      "Feeling healthy",
+      "A tall building",
+      "A deep hole dug to reach water"
+    ],
+    "correctIndex": 3,
+    "explanation": "A bucket of water is pulled up from a well, which is a deep hole dug to reach water."
+  },
+  {
+    "id": "voc-n21",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'A fan in the window kept the room cool,' what does the word 'fan' mean?",
+    "options": [
+      "A machine with blades that moves air",
+      "A person who loves a sports team",
+      "A bright light",
+      "A loud noise"
+    ],
+    "correctIndex": 0,
+    "explanation": "Something that keeps a room cool by moving air is a fan with spinning blades."
+  },
+  {
+    "id": "voc-n22",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'The long hike will tire the little children,' what does the word 'tire' mean?",
+    "options": [
+      "The rubber ring on a wheel",
+      "To make someone weary",
+      "To get excited",
+      "To stop moving"
+    ],
+    "correctIndex": 1,
+    "explanation": "A long hike makes small children feel weary, so tire here means to make someone weary."
+  },
+  {
+    "id": "voc-n23",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'She painted each nail on her fingers bright blue,' what does the word 'nail' mean?",
+    "options": [
+      "A thin metal spike hammered into wood",
+      "A small coin",
+      "The hard covering on the end of a finger",
+      "To fasten with a hammer"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nails painted on fingers are the hard coverings at the ends of the fingers."
+  },
+  {
+    "id": "voc-n24",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'The boy will bowl the ball down the lane to knock over the pins,' what does the word 'bowl' mean?",
+    "options": [
+      "A deep round dish",
+      "To drink",
+      "A kind of hat",
+      "To roll a ball along a surface"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sending a ball down a lane to hit pins is called bowling, so bowl here means to roll a ball."
+  },
+  {
+    "id": "voc-n25",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Multiple Meanings",
+    "question": "In the sentence 'Please point to the word you do not know,' what does the word 'point' mean?",
+    "options": [
+      "To show something with a finger",
+      "A sharp tip",
+      "A score in a game",
+      "A dot at the end of a sentence"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pointing to a word means showing which word you mean, usually with your finger."
+  },
+  {
+    "id": "voc-n26",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'inexpensive' mean?",
+    "options": [
+      "Costing a lot",
+      "Not costing much",
+      "Costing nothing",
+      "Made of gold"
+    ],
+    "correctIndex": 1,
+    "explanation": "The prefix 'in-' means not, so inexpensive means not expensive, or costing little."
+  },
+  {
+    "id": "voc-n27",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'impatient' mean?",
+    "options": [
+      "Very calm",
+      "Waiting happily",
+      "Not willing to wait calmly",
+      "Waiting again"
+    ],
+    "correctIndex": 2,
+    "explanation": "The prefix 'im-' means not, so impatient means not patient."
+  },
+  {
+    "id": "voc-n28",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'nonliving' mean?",
+    "options": [
+      "Living again",
+      "Alive",
+      "Living longer",
+      "Not alive"
+    ],
+    "correctIndex": 3,
+    "explanation": "The prefix 'non-' means not, so nonliving means not alive, like a rock."
+  },
+  {
+    "id": "voc-n29",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'oversleep' mean?",
+    "options": [
+      "To sleep too long",
+      "To sleep too little",
+      "To sleep again",
+      "To sleep under the ground"
+    ],
+    "correctIndex": 0,
+    "explanation": "The prefix 'over-' can mean too much, so oversleep means to sleep longer than you should."
+  },
+  {
+    "id": "voc-n30",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'undercooked' mean?",
+    "options": [
+      "Cooked too long",
+      "Cooked again",
+      "Cooked in water",
+      "Not cooked enough"
+    ],
+    "correctIndex": 3,
+    "explanation": "The prefix 'under-' can mean not enough, so undercooked food has not been cooked enough."
+  },
+  {
+    "id": "voc-n31",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "The weather report said the morning will be subzero. What does 'subzero' mean?",
+    "options": [
+      "Below zero",
+      "Above zero",
+      "Exactly zero",
+      "Close to zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "The prefix 'sub-' means below, so subzero means below zero degrees."
+  },
+  {
+    "id": "voc-n32",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "A supersonic plane flies faster than the speed of sound. What does the prefix 'super-' mean?",
+    "options": [
+      "Slower than",
+      "Beyond or greater than",
+      "Below",
+      "Again"
+    ],
+    "correctIndex": 1,
+    "explanation": "The prefix 'super-' means above or beyond, so supersonic means beyond the speed of sound."
+  },
+  {
+    "id": "voc-n33",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'preheat' mean in 'Preheat the oven before baking'?",
+    "options": [
+      "To heat again",
+      "To heat too much",
+      "To heat beforehand",
+      "To heat slowly"
+    ],
+    "correctIndex": 2,
+    "explanation": "The prefix 'pre-' means before, so preheat means to heat the oven before you use it."
+  },
+  {
+    "id": "voc-n34",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'dishonest' mean?",
+    "options": [
+      "Very honest",
+      "Honest again",
+      "Not honest",
+      "Honest before"
+    ],
+    "correctIndex": 2,
+    "explanation": "The prefix 'dis-' can mean not, so dishonest means not honest."
+  },
+  {
+    "id": "voc-n35",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'misunderstand' mean?",
+    "options": [
+      "To understand wrongly",
+      "To understand well",
+      "To understand again",
+      "To understand before"
+    ],
+    "correctIndex": 0,
+    "explanation": "The prefix 'mis-' means wrongly, so misunderstand means to get the meaning wrong."
+  },
+  {
+    "id": "voc-n36",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'reappear' mean?",
+    "options": [
+      "To disappear",
+      "To appear too much",
+      "To appear below",
+      "To appear again"
+    ],
+    "correctIndex": 3,
+    "explanation": "The prefix 're-' means again, so reappear means to appear again."
+  },
+  {
+    "id": "voc-n37",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Prefixes",
+    "question": "What does 'unfold' mean in 'Please unfold the map'?",
+    "options": [
+      "To fold again",
+      "To open something that was folded",
+      "To fold tightly",
+      "To fold wrongly"
+    ],
+    "correctIndex": 1,
+    "explanation": "The prefix 'un-' here means to undo an action, so unfold means to open something that was folded."
+  },
+  {
+    "id": "voc-n38",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "If you say you feel 'under the weather,' how do you feel?",
+    "options": [
+      "A little sick",
+      "Very happy",
+      "Cold from the rain",
+      "Too busy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the weather is a common saying that means feeling a little sick."
+  },
+  {
+    "id": "voc-n39",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "If a test is 'a piece of cake,' what is it?",
+    "options": [
+      "Sweet",
+      "Very easy",
+      "Very long",
+      "Very hard"
+    ],
+    "correctIndex": 1,
+    "explanation": "A piece of cake is a saying for something that is very easy to do."
+  },
+  {
+    "id": "voc-n40",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "What does it mean to 'spill the beans'?",
+    "options": [
+      "To drop some food",
+      "To cook dinner",
+      "To tell a secret",
+      "To plant a garden"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spill the beans is a saying that means to give away a secret."
+  },
+  {
+    "id": "voc-n41",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "What does the suffix '-less' mean in the word 'careless'?",
+    "options": [
+      "Full of",
+      "More than",
+      "Again",
+      "Without"
+    ],
+    "correctIndex": 3,
+    "explanation": "The suffix '-less' means without, so careless means without care."
+  },
+  {
+    "id": "voc-n42",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "What does the suffix '-ful' mean in the word 'thankful'?",
+    "options": [
+      "Full of",
+      "Without",
+      "Not",
+      "Before"
+    ],
+    "correctIndex": 0,
+    "explanation": "The suffix '-ful' means full of, so thankful means full of thanks."
+  },
+  {
+    "id": "voc-n43",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "What does the suffix '-er' mean in the word 'farmer'?",
+    "options": [
+      "More than",
+      "Without",
+      "A person who does an activity",
+      "Not"
+    ],
+    "correctIndex": 2,
+    "explanation": "In 'farmer' the suffix '-er' names a person who does something, so a farmer is a person who farms."
+  },
+  {
+    "id": "voc-n44",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "What is a 'habitat'?",
+    "options": [
+      "A kind of tool",
+      "A hard shell",
+      "A daily routine",
+      "The natural home of an animal or plant"
+    ],
+    "correctIndex": 3,
+    "explanation": "A habitat is the place in nature where an animal or plant normally lives, like a pond for a frog."
+  },
+  {
+    "id": "voc-n45",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "What does it mean to 'volunteer' for a job?",
+    "options": [
+      "To be forced to do it",
+      "To offer to do it without being made to",
+      "To be paid for it",
+      "To refuse to do it"
+    ],
+    "correctIndex": 1,
+    "explanation": "A volunteer offers to help by choice, without being made to."
+  },
+  {
+    "id": "voc-n46",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "What does the word 'genuine' mean?",
+    "options": [
+      "Real, not fake",
+      "Very old",
+      "Very costly",
+      "Very small"
+    ],
+    "correctIndex": 0,
+    "explanation": "Genuine means real and not copied or fake."
+  },
+  {
+    "id": "voc-n47",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Word Meanings",
+    "question": "What does it mean to 'hesitate'?",
+    "options": [
+      "To rush ahead",
+      "To shout loudly",
+      "To pause because you are not sure",
+      "To fall down"
+    ],
+    "correctIndex": 2,
+    "explanation": "When you hesitate, you stop for a moment because you are unsure what to do."
+  },
+  {
+    "id": "voc-n48",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Advanced Words",
+    "question": "The sand castle was ephemeral, washed away by the first wave of the evening tide. What does \"ephemeral\" mean?",
+    "options": [
+      "Extremely beautiful",
+      "Lasting only a very short time",
+      "Built with great skill",
+      "Easy to break with a hand"
+    ],
+    "correctIndex": 1,
+    "explanation": "Something ephemeral lasts for a very short time, like a sand castle that the tide erases within minutes."
+  },
+  {
+    "id": "voc-n49",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Advanced Words",
+    "question": "Nadia was reluctant to speak in front of the whole school. What does \"reluctant\" mean?",
+    "options": [
+      "Eager and excited",
+      "Skilled and well practiced",
+      "Angry and loud",
+      "Unwilling and hesitant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reluctant means unwilling or hesitant to do something, which fits someone who does not want to speak in front of a crowd."
+  },
+  {
+    "id": "voc-n50",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Advanced Words",
+    "question": "Which word best completes the sentence? A fair referee must be ___, favoring neither team.",
+    "options": [
+      "impartial",
+      "gullible",
+      "boisterous",
+      "sullen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Impartial means treating all sides equally without favoring anyone, which is what a fair referee must do."
+  },
+  {
+    "id": "voc-n51",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Advanced Words",
+    "question": "The millionaire's ostentatious party featured gold fountains and a parade of sports cars. What does \"ostentatious\" mean?",
+    "options": [
+      "Quiet and private",
+      "Cheap and badly planned",
+      "Showy in a way meant to impress others",
+      "Strict and formal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ostentatious describes a display of wealth or style that is meant to attract attention and impress people."
+  },
+  {
+    "id": "voc-n52",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Advanced Words",
+    "question": "Although his ankle hurt badly, Leo stayed stoic and kept walking without a word of complaint. What does \"stoic\" mean?",
+    "options": [
+      "Easily frightened",
+      "Showing little emotion when facing pain or trouble",
+      "Cheerful and talkative",
+      "Careless about safety"
+    ],
+    "correctIndex": 1,
+    "explanation": "A stoic person endures pain or hardship calmly, without showing strong feelings or complaining."
+  },
+  {
+    "id": "voc-n53",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Advanced Words",
+    "question": "It was an audacious plan: the tiny team would build a working rocket from scratch. What does \"audacious\" mean?",
+    "options": [
+      "Boring and ordinary",
+      "Secret and hidden",
+      "Boldly daring and willing to take risks",
+      "Cheap and simple"
+    ],
+    "correctIndex": 2,
+    "explanation": "Audacious means bold and daring, often willing to take big risks, which suits a small team trying to build a rocket."
+  },
+  {
+    "id": "voc-n54",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Rapid is to swift as gloomy is to ___.",
+    "options": [
+      "dismal",
+      "cheerful",
+      "bright",
+      "noisy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rapid and swift are synonyms, and gloomy and dismal are synonyms too."
+  },
+  {
+    "id": "voc-n55",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Ascend is to descend as expand is to ___.",
+    "options": [
+      "enlarge",
+      "contract",
+      "stretch",
+      "climb"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ascend and descend are opposites, and the opposite of expand is contract."
+  },
+  {
+    "id": "voc-n56",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Petal is to flower as spoke is to ___.",
+    "options": [
+      "pedal",
+      "speed",
+      "wheel",
+      "road"
+    ],
+    "correctIndex": 2,
+    "explanation": "A petal is a part of a flower, and a spoke is a part of a wheel."
+  },
+  {
+    "id": "voc-n57",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Shovel is to dig as broom is to ___.",
+    "options": [
+      "carry",
+      "wash",
+      "paint",
+      "sweep"
+    ],
+    "correctIndex": 3,
+    "explanation": "A shovel is the tool used to dig, and a broom is the tool used to sweep."
+  },
+  {
+    "id": "voc-n58",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Violin is to string instrument as trumpet is to ___.",
+    "options": [
+      "brass instrument",
+      "woodwind instrument",
+      "percussion instrument",
+      "keyboard instrument"
+    ],
+    "correctIndex": 0,
+    "explanation": "A violin belongs to the string family of instruments, and a trumpet belongs to the brass family."
+  },
+  {
+    "id": "voc-n59",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Vaccination is to immunity as exercise is to ___.",
+    "options": [
+      "injury",
+      "fitness",
+      "illness",
+      "boredom"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vaccination leads to immunity as its result, and regular exercise leads to fitness."
+  },
+  {
+    "id": "voc-n60",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Glad is to ecstatic as nervous is to ___.",
+    "options": [
+      "relaxed",
+      "curious",
+      "panicked",
+      "sleepy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ecstatic is a much stronger degree of glad, and panicked is a much stronger degree of nervous."
+  },
+  {
+    "id": "voc-n61",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Meager is to scanty as plentiful is to ___.",
+    "options": [
+      "rare",
+      "tiny",
+      "fragile",
+      "abundant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Meager and scanty are synonyms meaning very small in amount, and plentiful and abundant are synonyms meaning a large amount."
+  },
+  {
+    "id": "voc-n62",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Victory is to defeat as arrival is to ___.",
+    "options": [
+      "journey",
+      "departure",
+      "destination",
+      "luggage"
+    ],
+    "correctIndex": 1,
+    "explanation": "Victory and defeat are opposites, and the opposite of arrival is departure."
+  },
+  {
+    "id": "voc-n63",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Umbrella is to rain as sunscreen is to ___.",
+    "options": [
+      "beach",
+      "summer",
+      "sunburn",
+      "lotion"
+    ],
+    "correctIndex": 2,
+    "explanation": "An umbrella protects you from rain, and sunscreen protects you from sunburn."
+  },
+  {
+    "id": "voc-n64",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Analogies",
+    "question": "Branch is to tree as tributary is to ___.",
+    "options": [
+      "rain",
+      "ocean",
+      "mountain",
+      "river"
+    ],
+    "correctIndex": 3,
+    "explanation": "A branch is a part of a tree, and a tributary is a smaller stream that is part of a river system."
+  },
+  {
+    "id": "voc-n65",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The roots \"tele\" (far) and \"graph\" (write) combine in \"telegraph.\" What was a telegraph used for?",
+    "options": [
+      "Taking photographs of distant stars",
+      "Drawing maps of far-off lands",
+      "Sending written messages over long distances",
+      "Measuring how far a sound travels"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tele means far and graph means write, so a telegraph sends written messages across a distance."
+  },
+  {
+    "id": "voc-n66",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The root \"auto\" means \"self.\" What does \"autonomy\" mean?",
+    "options": [
+      "The freedom to govern or decide for oneself",
+      "A device that works without a person",
+      "The ability to write about oneself",
+      "A strong dislike of one's own work"
+    ],
+    "correctIndex": 0,
+    "explanation": "Autonomy is built from auto (self) and means the freedom to govern yourself and make your own decisions."
+  },
+  {
+    "id": "voc-n67",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The root \"micro\" means \"small\" and \"phon\" means \"sound.\" What does a \"microphone\" do?",
+    "options": [
+      "Magnifies very small objects",
+      "Measures the speed of sound",
+      "Plays music from a recording",
+      "Picks up sound so it can be made louder or recorded"
+    ],
+    "correctIndex": 3,
+    "explanation": "A microphone is a device that picks up sound, often small sounds, so it can be amplified or recorded."
+  },
+  {
+    "id": "voc-n68",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The root \"pend\" means \"hang.\" What is a \"pendulum\"?",
+    "options": [
+      "A spring that stretches when pulled",
+      "A weight hanging from a fixed point that swings back and forth",
+      "A pointer that always shows north",
+      "A wheel that spins in one direction"
+    ],
+    "correctIndex": 1,
+    "explanation": "A pendulum hangs from a fixed point, which is where the root pend comes from, and swings back and forth."
+  },
+  {
+    "id": "voc-n69",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The root \"vert\" means \"turn.\" What does \"invert\" mean?",
+    "options": [
+      "To turn upside down or reverse the order",
+      "To change into a different form",
+      "To turn away and avoid",
+      "To spin in a circle"
+    ],
+    "correctIndex": 0,
+    "explanation": "To invert something is to turn it upside down or reverse its order or position."
+  },
+  {
+    "id": "voc-n70",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The roots \"mis\" (hate) and \"anthrop\" (human) combine in \"misanthrope.\" What is a misanthrope?",
+    "options": [
+      "A person who studies ancient cultures",
+      "A person who gives money to help others",
+      "A person who dislikes and avoids other people",
+      "A person who loves animals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mis means hate and anthrop means human, so a misanthrope is someone who dislikes people."
+  },
+  {
+    "id": "voc-n71",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The root \"photo\" means \"light\" and \"synthesis\" means \"putting together.\" Photosynthesis is the process by which:",
+    "options": [
+      "a camera records an image",
+      "plants use light to make their own food",
+      "the eye adjusts to bright rooms",
+      "stars give off heat"
+    ],
+    "correctIndex": 1,
+    "explanation": "In photosynthesis, plants use light to put together sugars, which is their food."
+  },
+  {
+    "id": "voc-n72",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The root \"ject\" means \"throw\" and \"inter\" means \"between.\" What does \"interject\" mean?",
+    "options": [
+      "To end a conversation",
+      "To agree with everyone",
+      "To repeat someone's words exactly",
+      "To add a remark suddenly while others are speaking"
+    ],
+    "correctIndex": 3,
+    "explanation": "To interject is to throw a remark in between other people's words."
+  },
+  {
+    "id": "voc-n73",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The root \"bell\" means \"war.\" What does \"belligerent\" mean?",
+    "options": [
+      "Hostile and ready to fight",
+      "Friendly and welcoming",
+      "Shy and easily embarrassed",
+      "Wise and well informed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Belligerent comes from the Latin root for war and describes someone who is hostile and eager to fight."
+  },
+  {
+    "id": "voc-n74",
+    "subject": "vocabulary",
+    "level": "SSB",
+    "gradeRange": "Grades 6-8",
+    "topic": "Word Roots",
+    "question": "The root \"omni\" means \"all\" and \"sci\" means \"know.\" What does \"omniscient\" mean?",
+    "options": [
+      "Eating all kinds of food",
+      "Present everywhere at once",
+      "Knowing everything",
+      "Having unlimited power"
+    ],
+    "correctIndex": 2,
+    "explanation": "Omni (all) plus sci (know) gives omniscient, meaning knowing everything."
+  },
+  {
+    "id": "voc-n75",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'arrive'?",
+    "options": [
+      "Reach",
+      "Come",
+      "Leave",
+      "Appear"
+    ],
+    "correctIndex": 2,
+    "explanation": "To arrive is to get to a place, and to leave is to go away from it, so they are opposites."
+  },
+  {
+    "id": "voc-n76",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'polite'?",
+    "options": [
+      "Rude",
+      "Kind",
+      "Quiet",
+      "Shy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Polite means having good manners. Rude means having bad manners, so it is the opposite."
+  },
+  {
+    "id": "voc-n77",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'shallow'?",
+    "options": [
+      "Narrow",
+      "Deep",
+      "Flat",
+      "Wide"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shallow water does not go down far, and deep water goes down a long way."
+  },
+  {
+    "id": "voc-n78",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'accept'?",
+    "options": [
+      "Take",
+      "Agree",
+      "Receive",
+      "Refuse"
+    ],
+    "correctIndex": 3,
+    "explanation": "To accept is to say yes and take something, and to refuse is to say no, so they are opposites."
+  },
+  {
+    "id": "voc-n79",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'always'?",
+    "options": [
+      "Often",
+      "Never",
+      "Sometimes",
+      "Usually"
+    ],
+    "correctIndex": 1,
+    "explanation": "Always means every time. Never means not at any time, so it is the opposite."
+  },
+  {
+    "id": "voc-n80",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'cheap'?",
+    "options": [
+      "Small",
+      "Slow",
+      "Expensive",
+      "Heavy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cheap means costing little money. Expensive means costing a lot, so it is the opposite."
+  },
+  {
+    "id": "voc-n81",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'borrow'?",
+    "options": [
+      "Take",
+      "Keep",
+      "Find",
+      "Lend"
+    ],
+    "correctIndex": 3,
+    "explanation": "When you borrow, you take something for a while. When you lend, you give it to someone for a while, so the words are opposites."
+  },
+  {
+    "id": "voc-n82",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'increase'?",
+    "options": [
+      "Decrease",
+      "Grow",
+      "Gather",
+      "Rise"
+    ],
+    "correctIndex": 0,
+    "explanation": "To increase is to get bigger or more, and to decrease is to get smaller or less."
+  },
+  {
+    "id": "voc-n83",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'lazy'?",
+    "options": [
+      "Sleepy",
+      "Hardworking",
+      "Slow",
+      "Tired"
+    ],
+    "correctIndex": 1,
+    "explanation": "A lazy person does not like to work. A hardworking person works with a lot of effort, so the words are opposites."
+  },
+  {
+    "id": "voc-n84",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'ceiling'?",
+    "options": [
+      "Wall",
+      "Door",
+      "Floor",
+      "Window"
+    ],
+    "correctIndex": 2,
+    "explanation": "The ceiling is the top surface of a room and the floor is the bottom surface, so they are opposites."
+  },
+  {
+    "id": "voc-n85",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Antonyms",
+    "question": "Which word is an antonym for 'ancient'?",
+    "options": [
+      "Old",
+      "Dusty",
+      "Broken",
+      "Modern"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ancient means from a very long time ago. Modern means of the present time, so it is the opposite."
+  },
+  {
+    "id": "voc-n86",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'gift'?",
+    "options": [
+      "Present",
+      "Prize",
+      "Card",
+      "Toy"
+    ],
+    "correctIndex": 0,
+    "explanation": "A gift and a present both mean something given to a person."
+  },
+  {
+    "id": "voc-n87",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'end'?",
+    "options": [
+      "Start",
+      "Finish",
+      "Middle",
+      "Pause"
+    ],
+    "correctIndex": 1,
+    "explanation": "End and finish both mean to come to a stop or to be done."
+  },
+  {
+    "id": "voc-n88",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'trip'?",
+    "options": [
+      "Home",
+      "Rest",
+      "Map",
+      "Journey"
+    ],
+    "correctIndex": 3,
+    "explanation": "A trip and a journey both mean travel from one place to another."
+  },
+  {
+    "id": "voc-n89",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'tidy'?",
+    "options": [
+      "Neat",
+      "Loud",
+      "Crowded",
+      "Dusty"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tidy and neat both describe things that are in good order."
+  },
+  {
+    "id": "voc-n90",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'build'?",
+    "options": [
+      "Break",
+      "Construct",
+      "Paint",
+      "Clean"
+    ],
+    "correctIndex": 1,
+    "explanation": "To build and to construct both mean to make something by putting parts together."
+  },
+  {
+    "id": "voc-n91",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'grab'?",
+    "options": [
+      "Drop",
+      "Toss",
+      "Hide",
+      "Snatch"
+    ],
+    "correctIndex": 3,
+    "explanation": "Grab and snatch both mean to take hold of something quickly."
+  },
+  {
+    "id": "voc-n92",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'gather'?",
+    "options": [
+      "Collect",
+      "Scatter",
+      "Spend",
+      "Hide"
+    ],
+    "correctIndex": 0,
+    "explanation": "To gather things and to collect them both mean to bring them together."
+  },
+  {
+    "id": "voc-n93",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'pal'?",
+    "options": [
+      "Enemy",
+      "Teacher",
+      "Friend",
+      "Stranger"
+    ],
+    "correctIndex": 2,
+    "explanation": "A pal is another word for a friend."
+  },
+  {
+    "id": "voc-n94",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'rest'?",
+    "options": [
+      "Run",
+      "Work",
+      "Climb",
+      "Relax"
+    ],
+    "correctIndex": 3,
+    "explanation": "To rest and to relax both mean to stop working and take it easy."
+  },
+  {
+    "id": "voc-n95",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'reply'?",
+    "options": [
+      "Answer",
+      "Ask",
+      "Wonder",
+      "Forget"
+    ],
+    "correctIndex": 0,
+    "explanation": "To reply and to answer both mean to say something back to a person."
+  },
+  {
+    "id": "voc-n96",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'silly'?",
+    "options": [
+      "Sad",
+      "Foolish",
+      "Careful",
+      "Angry"
+    ],
+    "correctIndex": 1,
+    "explanation": "Silly and foolish both describe acting in a way that is not sensible."
+  },
+  {
+    "id": "voc-n97",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'ruin'?",
+    "options": [
+      "Fix",
+      "Build",
+      "Destroy",
+      "Save"
+    ],
+    "correctIndex": 2,
+    "explanation": "To ruin something and to destroy it both mean to damage it so badly that it is spoiled."
+  },
+  {
+    "id": "voc-n98",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'calm'?",
+    "options": [
+      "Loud",
+      "Busy",
+      "Angry",
+      "Peaceful"
+    ],
+    "correctIndex": 3,
+    "explanation": "Calm and peaceful both describe being quiet and relaxed."
+  },
+  {
+    "id": "voc-n99",
+    "subject": "vocabulary",
+    "level": "JSB",
+    "gradeRange": "Grades 1-5",
+    "topic": "Synonyms",
+    "question": "Which word is a synonym for 'enjoy'?",
+    "options": [
+      "Fear",
+      "Forget",
+      "Like",
+      "Avoid"
+    ],
+    "correctIndex": 2,
+    "explanation": "To enjoy something and to like it both mean it gives you pleasure."
   }
 ]
