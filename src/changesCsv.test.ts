@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { changesToCsv, csvToChanges, mergeChanges, parseCsv } from './changesCsv';
+import { changesToCsv, csvToChanges, mergeChanges, normalizeImport, parseCsv } from './changesCsv';
 import type { UserChanges } from './hooks/useQuestions';
 import type { Question } from './types';
 
@@ -73,5 +73,35 @@ describe('CSV export and import of the user changes', () => {
     expect(merged.custom.find(c => c.id === 'c1')?.question).toBe('Changed?');
     expect(Object.keys(merged.edited).sort()).toEqual(['e1', 'e2']);
     expect(merged.deleted.sort()).toEqual(['c2', 'd1', 'd2']);
+  });
+});
+
+describe('normalizeImport', () => {
+  const builtIn = [q('b1'), q('b2', { subject: 'science', level: 'JSC', gradeRange: 'Grades 1-3' })];
+
+  it('turns an "added" row that reuses a built-in id into an edit of that question', () => {
+    const r = normalizeImport({ ...none, custom: [q('b1', { question: 'New wording?' })] }, none, builtIn);
+    expect(r.changes.custom).toEqual([]);
+    expect(r.changes.edited.b1.question).toBe('New wording?');
+  });
+
+  it('treats a built-in id moved to another subject like the Admin move: keep the copy, hide the original', () => {
+    const r = normalizeImport({ ...none, custom: [q('b1', { subject: 'science', level: 'JSC' })] }, none, builtIn);
+    expect(r.changes.custom.map(c => c.id)).toEqual(['b1']);
+    expect(r.changes.deleted).toEqual(['b1']);
+  });
+
+  it('keeps ordinary added rows as added', () => {
+    const r = normalizeImport({ ...none, custom: [q('new-1')] }, none, builtIn);
+    expect(r.changes.custom.map(c => c.id)).toEqual(['new-1']);
+    expect(r.ignored).toBe(0);
+  });
+
+  it('applies an "edited" row to a question the user added earlier, and ignores ones that exist nowhere', () => {
+    const current: UserChanges = { ...none, custom: [q('mine')] };
+    const r = normalizeImport({ ...none, edited: { mine: q('mine', { question: 'Changed?' }), ghost: q('ghost'), b2: q('b2') } }, current, builtIn);
+    expect(r.changes.custom.map(c => c.question)).toEqual(['Changed?']);
+    expect(Object.keys(r.changes.edited)).toEqual(['b2']);
+    expect(r.ignored).toBe(1);
   });
 });

@@ -1,7 +1,9 @@
 import { Link, useLocation } from 'react-router-dom';
+import { useStorageProblem } from '../storage';
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   const location = useLocation();
+  const storageProblem = useStorageProblem();
 
   const navLinks = [
     { to: '/', label: 'Home' },
@@ -35,6 +37,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           </div>
         </div>
       </nav>
+      {storageProblem && (
+        <div role="alert" className="bg-amber-100 text-amber-900 text-sm px-4 py-2 text-center">
+          Your browser could not save your latest progress or Admin changes. Its storage may be full, or private
+          browsing is on. Clear old History, or use Admin to export your changes as a CSV backup.
+        </div>
+      )}
       <main className="max-w-4xl mx-auto px-4 py-8">{children}</main>
       <footer className="max-w-4xl mx-auto px-4 pb-8 text-center text-xs text-slate-500">
         Practice tool only, provided “as is”, without warranty. Questions may contain errors. Not affiliated with

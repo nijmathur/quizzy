@@ -19,6 +19,11 @@ All notable changes to this project are listed here, newest first. The format fo
 - GitHub secret scanning, push protection and Dependabot alerts turned on.
 
 ### Changed
+- Quiz history keeps the 100 most recent attempts. Before, it grew without limit and could fill the browser's storage, after which progress and Admin changes silently stopped being saved.
+- A yellow warning now shows when the browser could not save something (storage full or private browsing).
+- Stored questions and history are checked more strictly, so a damaged or hand-edited entry is dropped instead of crashing the quiz or Admin.
+- Importing a CSV row that uses a built-in question's id now edits that question instead of creating a duplicate id. Edited rows for questions that do not exist are ignored and counted.
+- Dependabot now opens weekly update PRs (grouped, versions at least 14 days old). The branch name check accepts `dependabot/...` from Dependabot only.
 - The Admin list shows 200 questions at a time (use the filters or search to find others), because showing all 8,000 made the page slow.
 - Topics were tidied up: 191 topics, many of them tiny duplicates, became 119. 263 questions moved, each checked for its new topic; a few went to a better-fitting topic or level. Old progress and history links to a renamed topic still open the new one.
 - Each subject's questions now download only when that subject is opened. The app itself shrank from about 2.2 MB to about 280 KB (87 KB compressed).

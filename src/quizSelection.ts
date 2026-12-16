@@ -1,4 +1,5 @@
 import type { Question } from './types';
+import { writeStorage } from './storage';
 
 export const QUESTIONS_PER_QUIZ = 15;
 export const SEEN_KEY = 'quiz_seen';
@@ -62,9 +63,6 @@ export function markSeen(key: string, ids: readonly string[]): void {
   const all = readSeen();
   const shown = new Set(ids);
   all[key] = [...(all[key] ?? []).filter(id => !shown.has(id)), ...ids];
-  try {
-    localStorage.setItem(SEEN_KEY, JSON.stringify(all));
-  } catch {
-    // storage full or unavailable: the quiz still works, questions may just repeat sooner
-  }
+  // If storage is full or unavailable the quiz still works; questions may just repeat sooner.
+  writeStorage(SEEN_KEY, JSON.stringify(all));
 }

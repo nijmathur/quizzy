@@ -24,12 +24,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - name: Require feature/ or hotfix/ prefix
+      - name: Require feature/ or hotfix/ prefix (Dependabot may use dependabot/)
         env:
           HEAD_REF: ${{ github.head_ref }}
+          ACTOR: ${{ github.actor }}
         run: |
           if [[ "$HEAD_REF" =~ ^(feature|hotfix)/[a-z0-9][a-z0-9._/-]*$ ]]; then
             echo "OK: branch '$HEAD_REF'"
+          elif [[ "$ACTOR" == "dependabot[bot]" && "$HEAD_REF" =~ ^dependabot/[A-Za-z0-9._/-]+$ ]]; then
+            echo "OK: dependency update branch '$HEAD_REF' from Dependabot"
           else
             echo "::error::Branch '$HEAD_REF' is not allowed. Use 'feature/<short-description>' for normal work or 'hotfix/<short-description>' for urgent production fixes (lowercase letters, digits, '.', '_', '-', '/')."
             exit 1
