@@ -196,7 +196,7 @@ this replaces the former `public/_redirects`.
 | Change control | protected `main`, required checks, mandatory PRs ([section 5.1](#section-5-1)) |
 | Untrusted input | stored questions and history are validated on load (`isQuestion`, `isAttempt`, try/catch), URL parameters go through `safeDecode`, and storage failures are tolerated |
 | Response headers | `public/_headers`: strict Content-Security-Policy (same-origin scripts, no framing, no plugins), `nosniff`, no referrer, restricted Permissions-Policy, HSTS, long cache for hashed assets. Tested in a real browser against the production build |
-| Repository settings | secret scanning and push protection on, Dependabot alerts on, read-only workflow token, approval needed for outside contributors' workflows, no deploy keys, webhooks or Actions secrets |
+| Repository settings | secret scanning and push protection on, Dependabot alerts and weekly update PRs on, read-only workflow token, approval needed for outside contributors' workflows, no deploy keys, webhooks or Actions secrets |
 | Dependencies | `npm audit` is clean for production dependencies. Remaining advisories are in Wrangler's local dev server only |
 | Legal and privacy | disclaimer and privacy notice linked from every page ([DISCLAIMER.md](../DISCLAIMER.md), [PRIVACY.md](../PRIVACY.md)); `src/privacy.test.ts` fails if code adds cookies, network calls or tracking |
 

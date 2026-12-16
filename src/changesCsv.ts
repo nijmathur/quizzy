@@ -145,6 +145,34 @@ export function mergeChanges(current: UserChanges, incoming: UserChanges): UserC
   return { custom: [...custom.values()], edited, deleted: [...new Set([...current.deleted, ...incoming.deleted])] };
 }
 
+export type ImportResult = { changes: UserChanges; ignored: number };
+
+/**
+ * Makes imported rows fit how the app stores changes. A row marked "added" that uses a built-in question's id is
+ * really an edit of that question. An "edited" row only makes sense for a built-in question or one the user added;
+ * any other id is ignored and counted.
+ */
+export function normalizeImport(incoming: UserChanges, current: UserChanges, builtIn: Question[]): ImportResult {
+  const original = new Map(builtIn.map(q => [q.id, q]));
+  const customIds = new Set([...current.custom, ...incoming.custom].map(q => q.id));
+  const custom: Question[] = [];
+  const edited: Record<string, Question> = {};
+  const deleted = [...incoming.deleted];
+  let ignored = 0;
+  for (const q of incoming.custom) {
+    const base = original.get(q.id);
+    if (!base) custom.push(q);
+    else if (base.subject === q.subject) edited[q.id] = q;
+    else { custom.push(q); deleted.push(q.id); } // moved to another subject: same rule as editing in Admin
+  }
+  for (const [id, q] of Object.entries(incoming.edited)) {
+    if (original.has(id)) edited[id] = q;
+    else if (customIds.has(id)) custom.push(q);
+    else ignored++;
+  }
+  return { changes: { custom, edited, deleted }, ignored };
+}
+
 export function countChanges(c: UserChanges): number {
   return c.custom.length + Object.keys(c.edited).length + c.deleted.length;
 }

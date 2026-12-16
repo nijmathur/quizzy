@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import { v4 as uuidv4 } from 'uuid';
 import type { Question } from '../types';
 import { isQuestion, loadBuiltIn, SUBJECT_IDS, type Subject } from '../data/bank';
-import { mergeChanges } from '../changesCsv';
+import { mergeChanges, normalizeImport, type ImportResult } from '../changesCsv';
+import { writeStorage } from '../storage';
 
 /**
  * Built-in questions are NOT kept in browser storage. They are loaded from the site (one file per subject)
@@ -79,11 +80,8 @@ function readChanges(): UserChanges {
 }
 
 function writeChanges(changes: UserChanges) {
-  try {
-    localStorage.setItem(CHANGES_KEY, JSON.stringify(changes));
-  } catch {
-    // storage full or unavailable: changes last for this visit only
-  }
+  // If storage is full or unavailable, changes last for this visit only and the page shows a warning.
+  writeStorage(CHANGES_KEY, JSON.stringify(changes));
 }
 
 export function mergeQuestions(builtIn: Question[], changes: UserChanges, scope: Subject | 'all'): Question[] {
@@ -156,8 +154,10 @@ export function useQuestions(scope?: Subject | 'all') {
   }
 
   /** Adds changes read from an imported file to the user's current changes. */
-  function importChanges(incoming: UserChanges) {
-    setChanges(c => mergeChanges(c, incoming));
+  function importChanges(incoming: UserChanges): ImportResult {
+    const result = normalizeImport(incoming, changes, builtIn);
+    setChanges(c => mergeChanges(c, result.changes));
+    return result;
   }
 
   function resetToDefaults() {

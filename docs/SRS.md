@@ -115,8 +115,9 @@ in the browser. See [Arch.md](Arch.md) for the design.
 | FR-40 | The built-in questions shall be loaded from the site per subject, only when that subject is needed, and never copied into browser storage. | M | `useQuestions.test.tsx`, browser check |
 | FR-41 | Corrections, removals and new built-in questions shall reach every visitor after the next deploy, without any version number, and without losing the visitor's own changes. | M | `useQuestions.test.tsx` |
 | FR-42 | Browser storage shall hold only the user's own changes (added questions, edited copies, deleted ids). Data in the old format (a full copy of the bank) shall be converted once: added and edited questions kept, the copy removed. | M | `useQuestions.test.tsx` |
-| FR-43 | The application shall tolerate corrupt or malformed stored data (invalid JSON, `null`/non-question entries) by falling back to the built-in bank rather than crashing. | M | `useQuestions.test.tsx` |
-| FR-44 | The application shall keep working in memory if the browser refuses to store data (quota exceeded, storage disabled) for the question bank. | S | design, manual |
+| FR-43 | The application shall tolerate corrupt or malformed stored data (invalid JSON, `null`, entries that are not complete questions, history attempts with broken questions) by dropping the bad entries and falling back to the built-in bank rather than crashing. | M | `useQuestions.test.tsx`, `dataSafety.test.tsx` |
+| FR-44 | The application shall keep working in memory if the browser refuses to store data (quota exceeded, storage disabled), and shall show a warning that recent progress or Admin changes may not be saved. | S | `storage.test.tsx` |
+| FR-45 | Quiz history shall keep only the 100 most recent attempts, so it cannot fill the browser's storage. | S | `dataSafety.test.tsx` |
 
 ### 3.6 Legal notice
 | ID | Requirement | Pri | Test |
@@ -177,7 +178,7 @@ These rules are enforced automatically by `src/data/questions.test.ts` (**NFR-30
 | ID | Requirement |
 |---|---|
 | PR-01 | `main` is protected: **no direct commits or force-pushes**; all changes arrive through a pull request. |
-| PR-02 | Development happens on branches named **`feature/<description>`**; urgent production fixes on **`hotfix/<description>`**. Other names are rejected by CI. |
+| PR-02 | Development happens on branches named **`feature/<description>`**; urgent production fixes on **`hotfix/<description>`**. Other names are rejected by CI, except `dependabot/...` branches opened by Dependabot itself. |
 | PR-03 | A PR can only be merged when the required checks pass: **Branch name** and **Lint, test and build** (lint + all tests + type-check + production build). |
 | PR-04 | Hotfixes follow PR-01…PR-03 unchanged; there is no bypass. |
 | PR-05 | Merging to `main` **automatically deploys** to production via Cloudflare. No manual or local deployment, and no deployment credentials in GitHub. |

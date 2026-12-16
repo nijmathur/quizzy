@@ -89,11 +89,12 @@ export default function AdminPage() {
       setFileMessage(`Import failed: ${result.error}`);
       return;
     }
-    importChanges(result.changes);
+    const imported = importChanges(result.changes);
     const shown = result.skipped.slice(0, 5).map(s => `row ${s.row}: ${s.reason}`).join('; ');
     const more = result.skipped.length > 5 ? ` and ${result.skipped.length - 5} more` : '';
     setFileMessage(
-      `Imported ${countChanges(result.changes)} changes.` +
+      `Imported ${countChanges(imported.changes)} changes.` +
+        (imported.ignored ? ` Ignored ${imported.ignored} edited rows for questions that do not exist.` : '') +
         (result.skipped.length ? ` Skipped ${result.skipped.length} rows (${shown}${more}).` : ''),
     );
   }

@@ -2,7 +2,24 @@ import { useState, useEffect } from 'react';
 import { v4 as uuidv4 } from 'uuid';
 import type { QuizAttempt, TopicProgress } from '../types';
 
+import { writeStorage } from '../storage';
+
 const HISTORY_KEY = 'quiz_history';
+// Each attempt keeps its 15 questions (about 6 KB). Without a limit the browser's storage would fill up
+// after a few hundred quizzes and later saves, including Admin changes, would fail.
+export const MAX_HISTORY = 100;
+
+// Lenient on purpose: old attempts may hold questions from earlier versions of the bank. They only need to be
+// shaped well enough for the results page to show them.
+function isStoredQuestion(q: unknown): boolean {
+  if (typeof q !== 'object' || q === null) return false;
+  const x = q as Record<string, unknown>;
+  return (
+    typeof x.question === 'string' && typeof x.explanation === 'string' &&
+    Array.isArray(x.options) && x.options.every(o => typeof o === 'string') &&
+    Number.isInteger(x.correctIndex)
+  );
+}
 
 function isAttempt(a: unknown): a is QuizAttempt {
   if (typeof a !== 'object' || a === null) return false;
@@ -16,8 +33,8 @@ function isAttempt(a: unknown): a is QuizAttempt {
     typeof x.score === 'number' &&
     typeof x.total === 'number' &&
     x.total > 0 &&
-    Array.isArray(x.answers) &&
-    Array.isArray(x.questions)
+    Array.isArray(x.answers) && x.answers.every(a => typeof a === 'number') &&
+    Array.isArray(x.questions) && x.questions.every(isStoredQuestion)
   );
 }
 
@@ -28,18 +45,15 @@ function loadHistory(): QuizAttempt[] {
     const stored = localStorage.getItem(HISTORY_KEY);
     if (!stored) return [];
     const parsed: unknown = JSON.parse(stored);
-    return Array.isArray(parsed) ? parsed.filter(isAttempt) : [];
+    return Array.isArray(parsed) ? parsed.filter(isAttempt).slice(0, MAX_HISTORY) : [];
   } catch {
     return [];
   }
 }
 
 function saveHistory(history: QuizAttempt[]) {
-  try {
-    localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
-  } catch {
-    // Storage is full or unavailable. History stays in memory for this session.
-  }
+  // If storage is full or unavailable, history stays in memory for this session and the page shows a warning.
+  writeStorage(HISTORY_KEY, JSON.stringify(history));
 }
 
 export function useProgress() {
@@ -55,7 +69,7 @@ export function useProgress() {
       id: uuidv4(),
       date: new Date().toISOString(),
     };
-    setHistory(prev => [full, ...prev]);
+    setHistory(prev => [full, ...prev].slice(0, MAX_HISTORY));
     return full;
   }
 
